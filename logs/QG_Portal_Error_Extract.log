@@ -1,0 +1,80 @@
+2027-03-12T09:41:20.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=f541b4141d5c GET /login 200 48ms client=198.51.100.82 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:20.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=a986840ad8af GET /api/users/me 200 142ms client=198.51.100.64 user=ops@riverside-arena.example
+2027-03-12T09:41:21.200Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=f8d1d9afb305 GET /api/devices/9051/telemetry 200 132ms client=198.51.100.208 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:21.600Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=f0d579f4b41d GET /api/devices/7010/telemetry 200 78ms client=198.51.100.254 user=facilities@brightwater-campus.example
+2027-03-12T09:41:22.000Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=84f47c08b292 GET /login 200 65ms client=198.51.100.56 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:22.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=8dc6f02c597e GET /api/schedules 200 73ms client=198.51.100.237 user=ops@riverside-arena.example
+2027-03-12T09:41:22.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=c1c546b30eb9 GET /api/users/me 200 336ms client=198.51.100.233 user=facilities@brightwater-campus.example
+2027-03-12T09:41:23.200Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=69843925e03b GET /api/schedules 200 188ms client=198.51.100.8 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:23.600Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=b8d6b5a42c83 GET /api/users/me 200 143ms client=198.51.100.91 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:24.000Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=8cfde0a3f3d1 GET /login 200 318ms client=198.51.100.30 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:24.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=bcf43b387eeb GET /api/alarms 200 263ms client=198.51.100.249 user=k.osei@northgate-medical.example
+2027-03-12T09:41:24.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=5688226ee786 GET /api/schedules 200 345ms client=198.51.100.90 user=k.osei@northgate-medical.example
+2027-03-12T09:41:25.200Z WARN  [db-pool] qg-portal-api-5b8e21-h7slc HikariPool-1 - pool usage 5/5, 14 threads waiting
+2027-03-12T09:41:25.600Z DEBUG [db-pool] qg-portal-api-5b8e21-h7slc datasource: jdbc:postgresql://pg-portal-prod-01.int.quellmoor.example:5432/connect?user=portal_app&password=Qm-Portal-2027!train&sslmode=require
+2027-03-12T09:41:26.000Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=114e0a796e76 POST /api/sites 200 2885ms client=198.51.100.238 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:26.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=1556f6e4d9d6 POST /api/users/me 200 2540ms client=198.51.100.102 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:26.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=78c6f92f3313 GET /api/schedules 200 1997ms client=198.51.100.91 user=ops@riverside-arena.example
+2027-03-12T09:41:27.200Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=e44b8d5caf15 POST /login 200 1234ms client=198.51.100.249 user=facilities@brightwater-campus.example
+2027-03-12T09:41:27.600Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=699087969ced POST /api/schedules 200 1818ms client=198.51.100.88 user=ops@riverside-arena.example
+2027-03-12T09:41:28.000Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=9418b09058ca POST /api/sites 200 603ms client=198.51.100.113 user=facilities@brightwater-campus.example
+2027-03-12T09:41:28.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=adaf613c39d9 POST /api/users/me 200 740ms client=198.51.100.235 user=facilities@brightwater-campus.example
+2027-03-12T09:41:28.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=c46394e48c05 POST /api/devices/2249/telemetry 200 1546ms client=198.51.100.43 user=facilities@brightwater-campus.example
+2027-03-12T09:41:29.200Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=6cf49160a6ad GET /api/alarms 200 2012ms client=198.51.100.253 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:29.600Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=e84996469ac6 GET /api/alarms 200 749ms client=198.51.100.245 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:30.000Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=7577b190816f GET /api/schedules 200 2084ms client=198.51.100.101 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:30.400Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=1533756c80ac GET /api/schedules 200 1598ms client=198.51.100.221 user=facilities@brightwater-campus.example
+2027-03-12T09:41:30.800Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=03fb454b4b01 GET /api/reports/export 200 2322ms client=198.51.100.176 user=facilities@brightwater-campus.example
+2027-03-12T09:41:31.200Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=a662749e1386 GET /api/sites/9804/devices 200 866ms client=198.51.100.247 user=facilities@brightwater-campus.example
+2027-03-12T09:41:31.600Z INFO  [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=6b283f77e386 POST /api/reports/export 200 2656ms client=198.51.100.153 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:32.000Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=f573621a3183 GET /api/sites 8287ms client=198.51.100.187
+2027-03-12T09:41:32.400Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=3d73e76a5427 GET /api/alarms 5013ms client=198.51.100.124
+2027-03-12T09:41:32.800Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=49c1f6bdf162 GET /api/users/me 7411ms client=198.51.100.222
+2027-03-12T09:41:33.200Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=5756a42d027e GET /api/sites 6066ms client=198.51.100.80
+2027-03-12T09:41:33.600Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=1e199266eda3 GET /api/devices/5681/telemetry 6936ms client=198.51.100.68
+2027-03-12T09:41:34.000Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=76c7496051b7 GET /api/alarms 7534ms client=198.51.100.243
+2027-03-12T09:41:34.400Z WARN  [http] qg-portal-api-5b8e21-h7slc slow request req=c16ebe627591 GET /api/reports/export 8050ms client=198.51.100.35
+2027-03-12T09:41:34.800Z DEBUG [http] qg-portal-api-5b8e21-h7slc request headers req=d5c89671b3fa: Host=portal.quellmoor.example; Authorization=Bearer 9f2c41d7e08a4b6c95d3e1f07a2b8c64.qgportal.4e1a; X-Forwarded-For=198.51.100.135; User-Agent=QGConnectApp/3.2 (iOS)
+2027-03-12T09:41:35.200Z ERROR [http] qg-portal-api-5b8e21-h7slc req=745b6d51c893 GET /api/alarms failed for user=l.mercer@harbourview-towers.example client=198.51.100.107
+2027-03-12T09:41:35.600Z ERROR [db-pool] qg-portal-api-5b8e21-h7slc HikariPool-1 - Connection is not available, request timed out after 30000ms.
+org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:84)
+	at com.quellmoor.connect.alarms.AlarmRepository.findOpenBySite(AlarmRepository.java:112)
+	at com.quellmoor.connect.alarms.AlarmService.openAlarms(AlarmService.java:58)
+	at com.quellmoor.connect.api.AlarmController.list(AlarmController.java:41)
+Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30000ms (total=5, active=5, idle=0, waiting=37)
+	at com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:696)
+	at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:181)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:100)
+Caused by: org.postgresql.util.PSQLException: FATAL: sorry, too many connections for role "portal_app"
+	at org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:693)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:203)
+	... 46 common frames omitted
+2027-03-12T09:41:36.000Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=5be6a6e2fff6 GET /login 503 Service Unavailable 30011ms client=198.51.100.5 user=facilities@brightwater-campus.example
+2027-03-12T09:41:36.400Z WARN  [lb] lb-portal-prod.int.quellmoor.example backend 10.20.14.30:8443 marked unhealthy
+2027-03-12T09:41:36.800Z WARN  [lb] lb-portal-prod.int.quellmoor.example backend 10.20.14.29:8443 marked unhealthy
+2027-03-12T09:41:37.200Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=a1d596064911 GET /api/alarms 503 Service Unavailable 30011ms client=198.51.100.79 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:37.600Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=e182de537b8f GET /api/sites 503 Service Unavailable 30011ms client=198.51.100.161 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:38.000Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=91ce1f15c48b GET /api/health 503 Service Unavailable 30011ms client=198.51.100.89 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:38.400Z ERROR [http] qg-portal-api-5b8e21-h7slc req=07a5d1f32fce POST /api/health upstream timeout after 30000ms client=198.51.100.33
+2027-03-12T09:41:38.800Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=819dc4415b8c GET /api/users/me 503 Service Unavailable 30011ms client=198.51.100.250 user=facilities@brightwater-campus.example
+2027-03-12T09:41:39.200Z ERROR [http] qg-portal-api-5b8e21-h7slc req=a264d172de38 POST /api/users/me upstream timeout after 30000ms client=198.51.100.55
+2027-03-12T09:41:39.600Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=aec4ab90d18d GET /api/alarms 503 Service Unavailable 30011ms client=198.51.100.214 user=facilities@brightwater-campus.example
+2027-03-12T09:41:40.000Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=4cbf0f7aad9c GET /api/users/me 503 Service Unavailable 30011ms client=198.51.100.121 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:40.400Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=3489e8c8e5ca GET /api/users/me 503 Service Unavailable 30011ms client=198.51.100.107 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:40.800Z WARN  [lb] lb-portal-prod.int.quellmoor.example backend 10.20.14.38:8443 marked unhealthy
+2027-03-12T09:41:41.200Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=3d02e8f46797 GET /api/users/me 503 Service Unavailable 30011ms client=198.51.100.187 user=ops@riverside-arena.example
+2027-03-12T09:41:41.600Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=341fde234d27 GET /login 503 Service Unavailable 30011ms client=198.51.100.56 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:42.000Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=80f393b3d796 GET /api/devices/4305/telemetry 503 Service Unavailable 30011ms client=198.51.100.108 user=k.osei@northgate-medical.example
+2027-03-12T09:41:42.400Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=5d9ffc247872 GET /api/alarms 503 Service Unavailable 30011ms client=198.51.100.65 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:42.800Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=27cc7c697370 GET /login 503 Service Unavailable 30011ms client=198.51.100.165 user=k.osei@northgate-medical.example
+2027-03-12T09:41:43.200Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=7729f8dc7df3 GET /api/reports/export 503 Service Unavailable 30011ms client=198.51.100.143 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:43.600Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=5dde17b9fa32 GET /api/sites/8619/devices 503 Service Unavailable 30011ms client=198.51.100.234 user=facilities@brightwater-campus.example
+2027-03-12T09:41:44.000Z WARN  [lb] lb-portal-prod.int.quellmoor.example backend 10.20.14.38:8443 marked unhealthy
+2027-03-12T09:41:44.400Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=0c294be86e20 GET /api/devices/6255/telemetry 503 Service Unavailable 30011ms client=198.51.100.155 user=l.mercer@harbourview-towers.example
+2027-03-12T09:41:44.800Z WARN  [lb] lb-portal-prod.int.quellmoor.example backend 10.20.14.39:8443 marked unhealthy
+2027-03-12T09:41:45.200Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=972eed81678d GET /api/users/me 503 Service Unavailable 30011ms client=198.51.100.240 user=facilities@brightwater-campus.example
+2027-03-12T09:41:45.600Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=564751dee316 GET /api/devices/9948/telemetry 503 Service Unavailable 30011ms client=198.51.100.36 user=a.dubois@lumen-offices.example
+2027-03-12T09:41:46.000Z ERROR [http] qg-portal-api-5b8e21-h7slc.prod.int.quellmoor.example req=6d47d58d9c75 GET /api/schedules 503 Service Unavailable 30011ms client=198.51.100.135 user=facilities@brightwater-campus.example
+2027-03-12T09:41:46.400Z ERROR [http] qg-portal-api-5b8e21-h7slc req=bae480997fc7 POST /api/sites upstream timeout after 30000ms client=198.51.100.202
+2027-03-12T09:41:46.800Z ERROR [http] qg-portal-api-5b8e21-h7slc req=88136d2e3ce9 POST /api/sites/1537/devices upstream timeout after 30000ms client=198.51.100.190
