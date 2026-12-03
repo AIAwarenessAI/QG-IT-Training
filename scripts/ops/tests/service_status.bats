@@ -7,4 +7,5 @@ load helpers
     [ "$status" -eq 0 ]
     [ "${#lines[@]}" -eq 2 ]
     [[ "${lines[0]}" == "qg-portal-api: active"* ]]
+    assert_json_log qg_service_status.sh info
 }
