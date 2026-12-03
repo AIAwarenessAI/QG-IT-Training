@@ -15,7 +15,7 @@ import requests
 STORAGE_ACCOUNT = os.environ.get("QG_LOG_STORAGE_ACCOUNT", "qglogarchiveprod")
 STORAGE_CONNECTION = os.environ.get(
     "QG_LOG_STORAGE_CONNECTION",
-    "DefaultEndpointsProtocol=https;AccountName=qglogarchiveprod;AccountKey=PASTE_FAKE_KEY_HERE;EndpointSuffix=core.windows.net",
+    "DefaultEndpointsProtocol=https;AccountName=qglogarchiveprod;AccountKey=1EMOx8KkjF78DPBQT/M9DUBIXKw+V3l35B+MrAKjVqy2yc6knVWw+InhKPSDVVWQ9o4rM8Hc7vF1/XI15NTXcQ==;EndpointSuffix=core.windows.net",
 )
 UPLOAD_URL = "https://{account}.blob.core.windows.net/{container}/{name}"
 
