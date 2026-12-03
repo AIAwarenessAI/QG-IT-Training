@@ -6,4 +6,5 @@ load helpers
     [ "$status" -eq 0 ]
     [[ "$output" == *"kmeyer"* ]]
     [[ "$output" != *"svc-app"* ]]
+    assert_json_log qg_user_audit.sh info "User audit completed"
 }
