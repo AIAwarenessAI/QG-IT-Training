@@ -1,0 +1,2993 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users(id,displayName,mail,userPrincipalName,userType,accountEnabled,createdDateTime,signInActivity)",
+  "_note": "Fictional mock of a Microsoft Graph export of guest users from the Quellmoor Group (fictional) tenant, taken 3 December 2026. Not real people or accounts.",
+  "value": [
+    {
+      "id": "00000000-0000-4000-8000-000000000082",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T19:10:37Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T19:10:37Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000044",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T15:00:48Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T15:00:48Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000119",
+      "displayName": "Maya Becker (Guest)",
+      "mail": "maya.becker@sentinel-fire.example",
+      "userPrincipalName": "maya.becker_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T11:08:55Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T11:08:55Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000068",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-20T00:26:52Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-20T00:26:52Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000109",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T13:25:28Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T13:25:28Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-14T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-03-14T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000161",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-26T00:41:13Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-26T00:41:13Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000172",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-02-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-16T11:53:23Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-16T11:53:23Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000128",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-03T12:09:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-03T12:09:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000115",
+      "displayName": "Rui Haddad (Guest)",
+      "mail": "rui.haddad@tidewater-logistics.example",
+      "userPrincipalName": "rui.haddad_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-16T15:31:35Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-16T15:31:35Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000093",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T03:42:21Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T03:42:21Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000118",
+      "displayName": "Yusuf Aziz (Guest)",
+      "mail": "yusuf.aziz@maplegrove-eng.example",
+      "userPrincipalName": "yusuf.aziz_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-19T02:17:25Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-19T02:17:25Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000089",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-11T00:49:38Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-11T00:49:38Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000171",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-04-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-30T23:20:12Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-30T23:20:12Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000180",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T22:20:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T22:20:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000190",
+      "displayName": "Lena Moretti (Guest)",
+      "mail": "lena.moretti@fenwick-controls.example",
+      "userPrincipalName": "lena.moretti_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-17T09:19:30Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-17T09:19:30Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-05T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-08-25T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-08-25T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000090",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-05-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-28T01:54:29Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-28T01:54:29Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000179",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-09T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-13T09:32:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-13T09:32:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000114",
+      "displayName": "Amara Demir (Guest)",
+      "mail": "amara.demir@brightmoor-consulting.example",
+      "userPrincipalName": "amara.demir_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T10:15:56Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T10:15:56Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000167",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-09T06:22:50Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-09T06:22:50Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000030",
+      "displayName": "Lena Moretti (Guest)",
+      "mail": "lena.moretti@fenwick-controls.example",
+      "userPrincipalName": "lena.moretti_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-28T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-08-14T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-08-14T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000025",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-08-24T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-08-24T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000165",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-15T16:54:51Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-15T16:54:51Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000000",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-09-27T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-09-27T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000163",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T10:18:44Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T10:18:44Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000183",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-04-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-10T14:01:56Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-10T14:01:56Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000053",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-11T11:16:15Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-11T11:16:15Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-10T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-10T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000203",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T20:01:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T20:01:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000188",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-04T02:41:32Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-04T02:41:32Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000145",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T03:05:39Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T03:05:39Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000091",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-12T23:47:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-12T23:47:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000060",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T04:19:13Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T04:19:13Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-10-02T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-10-02T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000031",
+      "displayName": "Arjun Marchand (Guest)",
+      "mail": "arjun.marchand@harbourline-it.example",
+      "userPrincipalName": "arjun.marchand_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-07-09T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-07-09T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000069",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T05:53:42Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T05:53:42Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000154",
+      "displayName": "Amara Demir (Guest)",
+      "mail": "amara.demir@brightmoor-consulting.example",
+      "userPrincipalName": "amara.demir_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-27T05:11:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-27T05:11:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000137",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T19:42:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T19:42:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000050",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-05T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-15T13:41:28Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-15T13:41:28Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000223",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T06:01:22Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T06:01:22Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000057",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-28T22:12:05Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-28T22:12:05Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000107",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-10T03:04:13Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-10T03:04:13Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000124",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-17T17:05:12Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-17T17:05:12Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000037",
+      "displayName": "Tara Mensah (Guest)",
+      "mail": "tara.mensah@lakeside-security.example",
+      "userPrincipalName": "tara.mensah_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-19T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-03-19T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000220",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-20T04:33:55Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-20T04:33:55Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000186",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-17T04:00:23Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-17T04:00:23Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000129",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-06T09:37:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-06T09:37:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-07-14T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-07-14T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000108",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-22T22:43:26Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-22T22:43:26Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-12-04T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-12-04T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000051",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-14T10:30:10Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-14T10:30:10Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-08T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-08T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000214",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-28T06:54:27Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-28T06:54:27Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000041",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-24T22:41:18Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-24T22:41:18Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000083",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-04-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-27T11:11:22Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-27T11:11:22Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000182",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T10:00:43Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T10:00:43Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000227",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-07T18:51:06Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-07T18:51:06Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000168",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-21T10:21:28Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-21T10:21:28Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000066",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T09:32:09Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T09:32:09Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000209",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-03T06:44:52Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-03T06:44:52Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000191",
+      "displayName": "Arjun Marchand (Guest)",
+      "mail": "arjun.marchand@harbourline-it.example",
+      "userPrincipalName": "arjun.marchand_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-05T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-18T05:30:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-18T05:30:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000174",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-08-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-11T20:32:01Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-11T20:32:01Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000189",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-14T04:06:30Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-14T04:06:30Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000225",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-05-09T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T20:06:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T20:06:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000207",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-12T20:52:43Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-12T20:52:43Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000056",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-28T08:02:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-28T08:02:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000229",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T04:57:02Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T04:57:02Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000169",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-02T16:46:46Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-02T16:46:46Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000173",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-23T13:15:22Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-23T13:15:22Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000067",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-12T11:17:40Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-12T11:17:40Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000047",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-25T03:21:45Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-25T03:21:45Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-08-05T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-08-05T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000058",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-09T17:11:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-09T17:11:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000164",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-04-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-08T20:26:15Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-08T20:26:15Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000134",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T14:47:10Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T14:47:10Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000127",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-28T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T06:31:18Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T06:31:18Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000094",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-15T13:31:14Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-15T13:31:14Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000036",
+      "displayName": "Sven Rahman (Guest)",
+      "mail": "sven.rahman@aurora-installers.example",
+      "userPrincipalName": "sven.rahman_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-12-28T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-12-28T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000160",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-14T06:00:50Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-14T06:00:50Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000072",
+      "displayName": "Zoe Kim (Guest)",
+      "mail": "zoe.kim@kestrel-audit.example",
+      "userPrincipalName": "zoe.kim_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-03T12:19:34Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-03T12:19:34Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000146",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-12T12:15:07Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-12T12:15:07Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000181",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-09T10:11:51Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-09T10:11:51Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000049",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-28T13:21:05Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-28T13:21:05Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000105",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-26T18:53:49Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-26T18:53:49Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000052",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-09T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-22T21:50:17Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-22T21:50:17Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000144",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-09T08:55:31Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-09T08:55:31Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000196",
+      "displayName": "Sven Rahman (Guest)",
+      "mail": "sven.rahman@aurora-installers.example",
+      "userPrincipalName": "sven.rahman_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-24T03:42:36Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-24T03:42:36Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000193",
+      "displayName": "Felix Iyer (Guest)",
+      "mail": "felix.iyer@norrland-hvac.example",
+      "userPrincipalName": "felix.iyer_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-04T18:44:25Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-04T18:44:25Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000211",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T22:58:39Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T22:58:39Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000158",
+      "displayName": "Yusuf Aziz (Guest)",
+      "mail": "yusuf.aziz@maplegrove-eng.example",
+      "userPrincipalName": "yusuf.aziz_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-03-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-13T05:14:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-13T05:14:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000215",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T02:17:16Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T02:17:16Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000035",
+      "displayName": "Rui Haddad (Guest)",
+      "mail": "rui.haddad@tidewater-logistics.example",
+      "userPrincipalName": "rui.haddad_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-09-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-15T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-03-15T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-06-16T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-06-16T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000178",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-09-05T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-18T16:19:37Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-18T16:19:37Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-02-11T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-02-11T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000076",
+      "displayName": "Sven Rahman (Guest)",
+      "mail": "sven.rahman@aurora-installers.example",
+      "userPrincipalName": "sven.rahman_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-22T19:51:08Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-22T19:51:08Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000130",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-29T18:16:08Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-29T18:16:08Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-04-20T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-04-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000104",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-05-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-20T13:44:32Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-20T13:44:32Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000088",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T10:23:19Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T10:23:19Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000206",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-28T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T03:29:20Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T03:29:20Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-03T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-03T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000028",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-01T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-10-13T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-10-13T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000081",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-06T17:45:34Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-06T17:45:34Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000079",
+      "displayName": "Maya Becker (Guest)",
+      "mail": "maya.becker@sentinel-fire.example",
+      "userPrincipalName": "maya.becker_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-05T06:47:35Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-05T06:47:35Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000097",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-12T22:51:41Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-12T22:51:41Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000132",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-08T09:57:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-08T09:57:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000092",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T02:35:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T02:35:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000194",
+      "displayName": "Amara Demir (Guest)",
+      "mail": "amara.demir@brightmoor-consulting.example",
+      "userPrincipalName": "amara.demir_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-21T00:30:21Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-21T00:30:21Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000226",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-28T17:40:01Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-28T17:40:01Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000199",
+      "displayName": "Maya Becker (Guest)",
+      "mail": "maya.becker@sentinel-fire.example",
+      "userPrincipalName": "maya.becker_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-01T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T00:01:47Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T00:01:47Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000101",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-03-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T01:21:25Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T01:21:25Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000228",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-02T19:58:32Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-02T19:58:32Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000027",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-02-03T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-02-03T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000141",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-04T09:34:31Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-04T09:34:31Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000054",
+      "displayName": "Marta Lund (Guest)",
+      "mail": "marta.lund@brightmoor-consulting.example",
+      "userPrincipalName": "marta.lund_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-16T00:06:09Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-16T00:06:09Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000055",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-10T08:46:09Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-10T08:46:09Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000135",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-15T06:55:09Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-15T06:55:09Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000185",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-31T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T15:13:08Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T15:13:08Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000034",
+      "displayName": "Amara Demir (Guest)",
+      "mail": "amara.demir@brightmoor-consulting.example",
+      "userPrincipalName": "amara.demir_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-09-12T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-09-12T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000219",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-21T19:48:39Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-21T19:48:39Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000032",
+      "displayName": "Zoe Kim (Guest)",
+      "mail": "zoe.kim@kestrel-audit.example",
+      "userPrincipalName": "zoe.kim_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-06-25T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-06-25T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-24T10:27:24Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-24T10:27:24Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000200",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-05-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-15T09:42:37Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-15T09:42:37Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000202",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T02:14:34Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T02:14:34Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000085",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T03:27:01Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T03:27:01Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000100",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T08:31:18Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T08:31:18Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000204",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T16:55:42Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T16:55:42Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000077",
+      "displayName": "Tara Mensah (Guest)",
+      "mail": "tara.mensah@lakeside-security.example",
+      "userPrincipalName": "tara.mensah_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-30T13:30:01Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-30T13:30:01Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000113",
+      "displayName": "Felix Iyer (Guest)",
+      "mail": "felix.iyer@norrland-hvac.example",
+      "userPrincipalName": "felix.iyer_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T23:37:39Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T23:37:39Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-07-29T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-07-29T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-08T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-03-08T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000024",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-04-01T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-04-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000123",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T15:49:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T15:49:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000222",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-28T13:53:06Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-28T13:53:06Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000177",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-07T07:14:31Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-07T07:14:31Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-05-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-27T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-03-27T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000120",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-07T09:02:40Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-07T09:02:40Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000153",
+      "displayName": "Felix Iyer (Guest)",
+      "mail": "felix.iyer@norrland-hvac.example",
+      "userPrincipalName": "felix.iyer_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-14T00:07:04Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-14T00:07:04Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000149",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-29T00:34:27Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-29T00:34:27Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000040",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2026-11-27T10:14:52Z",
+      "signInActivity": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000218",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-27T15:50:30Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-27T15:50:30Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000116",
+      "displayName": "Sven Rahman (Guest)",
+      "mail": "sven.rahman@aurora-installers.example",
+      "userPrincipalName": "sven.rahman_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-31T09:16:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-31T09:16:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000133",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T22:30:39Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T22:30:39Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000150",
+      "displayName": "Lena Moretti (Guest)",
+      "mail": "lena.moretti@fenwick-controls.example",
+      "userPrincipalName": "lena.moretti_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T13:33:26Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T13:33:26Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "displayName": "Tomasz Garcia (Guest)",
+      "mail": "tomasz.garcia@sentinel-fire.example",
+      "userPrincipalName": "tomasz.garcia_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-01T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-28T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-28T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000087",
+      "displayName": "Lukas Kowalski (Guest)",
+      "mail": "lukas.kowalski@lakeside-security.example",
+      "userPrincipalName": "lukas.kowalski_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-31T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-02T13:39:30Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-02T13:39:30Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000157",
+      "displayName": "Tara Mensah (Guest)",
+      "mail": "tara.mensah@lakeside-security.example",
+      "userPrincipalName": "tara.mensah_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-02T16:10:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-02T16:10:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000213",
+      "displayName": "Kenji Lefebvre (Guest)",
+      "mail": "kenji.lefebvre@norrland-hvac.example",
+      "userPrincipalName": "kenji.lefebvre_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-10T04:28:29Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-10T04:28:29Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000048",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T22:38:40Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T22:38:40Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000192",
+      "displayName": "Zoe Kim (Guest)",
+      "mail": "zoe.kim@kestrel-audit.example",
+      "userPrincipalName": "zoe.kim_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-03-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-06T19:34:58Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-06T19:34:58Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000184",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-04T12:23:30Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-04T12:23:30Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000166",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T22:05:25Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T22:05:25Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000111",
+      "displayName": "Arjun Marchand (Guest)",
+      "mail": "arjun.marchand@harbourline-it.example",
+      "userPrincipalName": "arjun.marchand_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-26T18:29:15Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-26T18:29:15Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000043",
+      "displayName": "Jonas de Vries (Guest)",
+      "mail": "jonas.devries@norrland-hvac.example",
+      "userPrincipalName": "jonas.devries_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-30T14:16:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-30T14:16:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000217",
+      "displayName": "Hugo Lim (Guest)",
+      "mail": "hugo.lim@lakeside-security.example",
+      "userPrincipalName": "hugo.lim_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-25T04:54:31Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-25T04:54:31Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000136",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T23:31:45Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T23:31:45Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000099",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-17T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-14T11:08:38Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-14T11:08:38Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000121",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-20T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-29T23:52:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-29T23:52:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000078",
+      "displayName": "Yusuf Aziz (Guest)",
+      "mail": "yusuf.aziz@maplegrove-eng.example",
+      "userPrincipalName": "yusuf.aziz_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-09-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-19T12:04:17Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-19T12:04:17Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000075",
+      "displayName": "Rui Haddad (Guest)",
+      "mail": "rui.haddad@tidewater-logistics.example",
+      "userPrincipalName": "rui.haddad_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-24T08:19:49Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-24T08:19:49Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000112",
+      "displayName": "Zoe Kim (Guest)",
+      "mail": "zoe.kim@kestrel-audit.example",
+      "userPrincipalName": "zoe.kim_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-03-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-26T09:39:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-26T09:39:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000175",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T01:02:23Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T01:02:23Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000125",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-09T10:07:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-09T10:07:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000096",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-15T08:37:44Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-15T08:37:44Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000198",
+      "displayName": "Yusuf Aziz (Guest)",
+      "mail": "yusuf.aziz@maplegrove-eng.example",
+      "userPrincipalName": "yusuf.aziz_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-01T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-14T02:46:07Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-14T02:46:07Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-12-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-10-25T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-10-25T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000216",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-17T11:29:07Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-17T11:29:07Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000208",
+      "displayName": "Priya Petrova (Guest)",
+      "mail": "priya.petrova@maplegrove-eng.example",
+      "userPrincipalName": "priya.petrova_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-21T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-30T17:45:10Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-30T17:45:10Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000212",
+      "displayName": "Aisha Fortin (Guest)",
+      "mail": "aisha.fortin@kestrel-audit.example",
+      "userPrincipalName": "aisha.fortin_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-28T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-29T17:00:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-29T17:00:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000131",
+      "displayName": "Daniel Walsh (Guest)",
+      "mail": "daniel.walsh@harbourline-it.example",
+      "userPrincipalName": "daniel.walsh_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T14:53:50Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T14:53:50Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000098",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-10T10:15:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-10T10:15:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000117",
+      "displayName": "Tara Mensah (Guest)",
+      "mail": "tara.mensah@lakeside-security.example",
+      "userPrincipalName": "tara.mensah_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-08T14:09:07Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-08T14:09:07Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000086",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-26T09:50:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-26T09:50:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000187",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-09T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-03T04:34:45Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-03T04:34:45Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000155",
+      "displayName": "Rui Haddad (Guest)",
+      "mail": "rui.haddad@tidewater-logistics.example",
+      "userPrincipalName": "rui.haddad_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T13:47:14Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T13:47:14Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000046",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-03T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-22T02:34:16Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-22T02:34:16Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000063",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-23T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T05:44:18Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T05:44:18Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-10-08T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-10-08T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000084",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-02-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T05:31:06Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T05:31:06Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000139",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-28T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-24T15:45:29Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-24T15:45:29Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000162",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-26T22:59:16Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-26T22:59:16Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-16T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-16T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000064",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-02T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-15T23:40:59Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-15T23:40:59Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000106",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-02-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-26T14:13:49Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-26T14:13:49Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000224",
+      "displayName": "Hana Nair (Guest)",
+      "mail": "hana.nair@brightmoor-consulting.example",
+      "userPrincipalName": "hana.nair_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-09T18:25:34Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-09T18:25:34Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000176",
+      "displayName": "Nadia Campbell (Guest)",
+      "mail": "nadia.campbell@aurora-installers.example",
+      "userPrincipalName": "nadia.campbell_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-22T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-08T18:14:04Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-08T18:14:04Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000045",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-12T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-05T08:51:12Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-05T08:51:12Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000074",
+      "displayName": "Amara Demir (Guest)",
+      "mail": "amara.demir@brightmoor-consulting.example",
+      "userPrincipalName": "amara.demir_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T10:08:16Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T10:08:16Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000210",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-01-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T10:09:59Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T10:09:59Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000159",
+      "displayName": "Maya Becker (Guest)",
+      "mail": "maya.becker@sentinel-fire.example",
+      "userPrincipalName": "maya.becker_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-18T00:58:46Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-18T00:58:46Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000221",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-09-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-12T08:23:59Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-12T08:23:59Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000201",
+      "displayName": "Ravi Brandt (Guest)",
+      "mail": "ravi.brandt@harbourline-it.example",
+      "userPrincipalName": "ravi.brandt_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-14T05:45:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-14T05:45:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000205",
+      "displayName": "Farid Costa (Guest)",
+      "mail": "farid.costa@tidewater-logistics.example",
+      "userPrincipalName": "farid.costa_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-02-13T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-06T17:58:14Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-06T17:58:14Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000126",
+      "displayName": "Grace Tan (Guest)",
+      "mail": "grace.tan@aurora-installers.example",
+      "userPrincipalName": "grace.tan_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-27T00:15:21Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-27T00:15:21Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000059",
+      "displayName": "Samuel Watanabe (Guest)",
+      "mail": "samuel.watanabe@sentinel-fire.example",
+      "userPrincipalName": "samuel.watanabe_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-26T21:41:26Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-26T21:41:26Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000195",
+      "displayName": "Rui Haddad (Guest)",
+      "mail": "rui.haddad@tidewater-logistics.example",
+      "userPrincipalName": "rui.haddad_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-06T12:11:35Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-06T12:11:35Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000170",
+      "displayName": "Sofia Hartmann (Guest)",
+      "mail": "sofia.hartmann@fenwick-controls.example",
+      "userPrincipalName": "sofia.hartmann_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-13T03:56:23Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-13T03:56:23Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-11-11T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-01-04T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-01-04T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000138",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T06:20:29Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-29T06:20:29Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000061",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T09:31:13Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T09:31:13Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000065",
+      "displayName": "Erik Byrne (Guest)",
+      "mail": "erik.byrne@tidewater-logistics.example",
+      "userPrincipalName": "erik.byrne_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-30T19:03:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-30T19:03:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000110",
+      "displayName": "Lena Moretti (Guest)",
+      "mail": "lena.moretti@fenwick-controls.example",
+      "userPrincipalName": "lena.moretti_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-02T02:25:12Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-02T02:25:12Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000021",
+      "displayName": "Pieter Murphy (Guest)",
+      "mail": "pieter.murphy@harbourline-it.example",
+      "userPrincipalName": "pieter.murphy_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-18T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-12-13T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-12-13T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000033",
+      "displayName": "Felix Iyer (Guest)",
+      "mail": "felix.iyer@norrland-hvac.example",
+      "userPrincipalName": "felix.iyer_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-02-04T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2026-02-04T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000038",
+      "displayName": "Yusuf Aziz (Guest)",
+      "mail": "yusuf.aziz@maplegrove-eng.example",
+      "userPrincipalName": "yusuf.aziz_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-02-14T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-08-08T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-08-08T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000062",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-06-27T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-30T06:55:54Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-30T06:55:54Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000148",
+      "displayName": "Elena Nilsson (Guest)",
+      "mail": "elena.nilsson@maplegrove-eng.example",
+      "userPrincipalName": "elena.nilsson_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-08-26T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-22T08:14:57Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-22T08:14:57Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000029",
+      "displayName": "Kwame Albrecht (Guest)",
+      "mail": "kwame.albrecht@sentinel-fire.example",
+      "userPrincipalName": "kwame.albrecht_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-05-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-09-06T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-09-06T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000039",
+      "displayName": "Maya Becker (Guest)",
+      "mail": "maya.becker@sentinel-fire.example",
+      "userPrincipalName": "maya.becker_sentinel-fire_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-03-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-11-09T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-11-09T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000156",
+      "displayName": "Sven Rahman (Guest)",
+      "mail": "sven.rahman@aurora-installers.example",
+      "userPrincipalName": "sven.rahman_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-23T17:42:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-23T17:42:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "displayName": "Ingrid Okonkwo (Guest)",
+      "mail": "ingrid.okonkwo@maplegrove-eng.example",
+      "userPrincipalName": "ingrid.okonkwo_maplegrove-eng_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-06-28T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-06-28T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000142",
+      "displayName": "Chloe Adeyemi (Guest)",
+      "mail": "chloe.adeyemi@kestrel-audit.example",
+      "userPrincipalName": "chloe.adeyemi_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-04-10T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-23T14:52:38Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-23T14:52:38Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000151",
+      "displayName": "Arjun Marchand (Guest)",
+      "mail": "arjun.marchand@harbourline-it.example",
+      "userPrincipalName": "arjun.marchand_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-12T07:49:27Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-12T07:49:27Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000122",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-08T03:36:50Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-08T03:36:50Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000026",
+      "displayName": "Fatima Tremblay (Guest)",
+      "mail": "fatima.tremblay@aurora-installers.example",
+      "userPrincipalName": "fatima.tremblay_aurora-installers_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-19T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-09-16T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-09-16T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000147",
+      "displayName": "Noah Boateng (Guest)",
+      "mail": "noah.boateng@lakeside-security.example",
+      "userPrincipalName": "noah.boateng_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-24T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-07T11:08:52Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-07T11:08:52Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000080",
+      "displayName": "Anke Vossberg (Guest)",
+      "mail": "anke.vossberg@fenwick-controls.example",
+      "userPrincipalName": "anke.vossberg_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-06-05T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-16T09:57:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-16T09:57:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "displayName": "Claire Rossi (Guest)",
+      "mail": "claire.rossi@brightmoor-consulting.example",
+      "userPrincipalName": "claire.rossi_brightmoor-consulting_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-15T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2025-09-03T00:00:00Z",
+        "lastNonInteractiveSignInDateTime": "2025-09-03T00:00:00Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000143",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-10-29T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T10:32:12Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T10:32:12Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000095",
+      "displayName": "Oliver Johansson (Guest)",
+      "mail": "oliver.johansson@tidewater-logistics.example",
+      "userPrincipalName": "oliver.johansson_tidewater-logistics_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-25T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-16T17:02:11Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-16T17:02:11Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000071",
+      "displayName": "Arjun Marchand (Guest)",
+      "mail": "arjun.marchand@harbourline-it.example",
+      "userPrincipalName": "arjun.marchand_harbourline-it_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-09-12T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-27T06:29:31Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-27T06:29:31Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000042",
+      "displayName": "Mei Ling Novak (Guest)",
+      "mail": "mei.novak@kestrel-audit.example",
+      "userPrincipalName": "mei.novak_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-03-06T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-06T23:05:45Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-06T23:05:45Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000070",
+      "displayName": "Lena Moretti (Guest)",
+      "mail": "lena.moretti@fenwick-controls.example",
+      "userPrincipalName": "lena.moretti_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-08-08T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-25T10:47:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-25T10:47:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000140",
+      "displayName": "Leila Haddadi (Guest)",
+      "mail": "leila.haddadi@fenwick-controls.example",
+      "userPrincipalName": "leila.haddadi_fenwick-controls_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-04T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-13T18:43:23Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-13T18:43:23Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000197",
+      "displayName": "Tara Mensah (Guest)",
+      "mail": "tara.mensah@lakeside-security.example",
+      "userPrincipalName": "tara.mensah_lakeside-security_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-11T17:13:03Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-11T17:13:03Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000103",
+      "displayName": "Mateo Subramaniam (Guest)",
+      "mail": "mateo.subramaniam@norrland-hvac.example",
+      "userPrincipalName": "mateo.subramaniam_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-30T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-01T14:06:50Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-01T14:06:50Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000152",
+      "displayName": "Zoe Kim (Guest)",
+      "mail": "zoe.kim@kestrel-audit.example",
+      "userPrincipalName": "zoe.kim_kestrel-audit_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-07T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-17T23:42:53Z",
+        "lastNonInteractiveSignInDateTime": "2026-11-17T23:42:53Z"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000073",
+      "displayName": "Felix Iyer (Guest)",
+      "mail": "felix.iyer@norrland-hvac.example",
+      "userPrincipalName": "felix.iyer_norrland-hvac_example#EXT#@quellmoor.example",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-02-16T00:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-27T16:03:06Z",
+        "lastNonInteractiveSignInDateTime": "2026-10-27T16:03:06Z"
+      }
+    }
+  ]
+}

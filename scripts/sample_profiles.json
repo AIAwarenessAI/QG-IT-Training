@@ -1,0 +1,205 @@
+{
+  "_note": "Fictional sample: Win32_UserProfile instances exported from three Quellmoor Group (fictional) jump servers on 1 December 2026. LastUseTime is UTC. Service accounts at Quellmoor are named qgsa-<purpose>.",
+  "profiles": [
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\k.watanabe",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3370",
+      "LastUseTime": "2026-11-27T11:00:02Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-02",
+      "LocalPath": "C:\\Users\\f.haddad",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-9202",
+      "LastUseTime": "2026-11-30T17:13:10Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\m.tan",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-8618",
+      "LastUseTime": "2026-11-20T11:31:17Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-02",
+      "LocalPath": "C:\\Users\\m.novak",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3552",
+      "LastUseTime": "2026-11-29T14:17:56Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\o.byrne",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3903",
+      "LastUseTime": "2026-11-22T13:54:42Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\Administrator",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-500",
+      "LastUseTime": "2026-02-10T10:10:10Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Windows\\ServiceProfiles\\LocalService",
+      "SID": "S-1-5-19",
+      "LastUseTime": "2026-05-05T05:05:05Z",
+      "Special": true,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\c.fortin",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-2172",
+      "LastUseTime": "2026-11-27T08:37:41Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\qgsa-patching",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-6362",
+      "LastUseTime": "2026-11-21T08:48:33Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Windows\\ServiceProfiles\\NetworkService",
+      "SID": "S-1-5-20",
+      "LastUseTime": "2026-02-10T10:10:10Z",
+      "Special": true,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\svc-monitoring",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-4114",
+      "LastUseTime": "2026-05-05T05:05:05Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\l.hartmann",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3045",
+      "LastUseTime": "2026-11-29T07:15:46Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-02",
+      "LocalPath": "C:\\Users\\a.iyer",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-9961",
+      "LastUseTime": "2026-11-29T07:42:51Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\a.brandt",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-7503",
+      "LastUseTime": "2026-03-04T07:12:40Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\s.moretti",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3858",
+      "LastUseTime": "2026-06-11T13:20:57Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Windows\\system32\\config\\systemprofile",
+      "SID": "S-1-5-18",
+      "LastUseTime": "2026-06-30T11:30:00Z",
+      "Special": true,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\t.kowalski",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3938",
+      "LastUseTime": "2026-05-29T09:45:03Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\g.okonkwo",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-9407",
+      "LastUseTime": "2026-11-28T10:06:16Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\r.subramaniam",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-9927",
+      "LastUseTime": "2026-11-24T06:09:08Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-02",
+      "LocalPath": "C:\\Users\\qgsa-reports",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-6140",
+      "LastUseTime": "2026-11-24T08:28:06Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\qgsa-backup",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-6089",
+      "LastUseTime": "2026-07-21T16:44:30Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-TOR-01",
+      "LocalPath": "C:\\Users\\p.nair",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-5741",
+      "LastUseTime": "2026-04-17T15:02:11Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\z.campbell",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-3055",
+      "LastUseTime": "2026-11-23T08:26:17Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-02",
+      "LocalPath": "C:\\Users\\j.albrecht",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-4994",
+      "LastUseTime": "2026-11-27T15:31:14Z",
+      "Special": false,
+      "Loaded": false
+    },
+    {
+      "ComputerName": "QG-JMP-HAM-01",
+      "LocalPath": "C:\\Users\\d.lefebvre",
+      "SID": "S-1-5-21-3623811015-3361044348-30300820-8806",
+      "LastUseTime": "2026-07-02T08:05:19Z",
+      "Special": false,
+      "Loaded": false
+    }
+  ]
+}
