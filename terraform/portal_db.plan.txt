@@ -1,0 +1,1849 @@
+# Fictional training plan - Quellmoor Group (fictional). Subscription, names and IDs are invented.
+# Produced with: terraform plan -out=portal_db.tfplan -no-color > portal_db.plan.txt
+
+data.azurerm_log_analytics_workspace.central: Reading...
+data.azurerm_log_analytics_workspace.central: Read complete after 1s [id=(fictional)]
+data.azurerm_private_dns_zone.pg: Reading...
+data.azurerm_private_dns_zone.pg: Read complete after 1s [id=(fictional)]
+data.azurerm_subnet.data: Reading...
+data.azurerm_subnet.data: Read complete after 1s [id=(fictional)]
+data.azurerm_client_config.current: Reading...
+data.azurerm_client_config.current: Read complete after 1s [id=(fictional)]
+azurerm_postgresql_flexible_server.portal: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/portal]
+azurerm_postgresql_flexible_server_configuration.max_connections: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/max_connections]
+azurerm_kubernetes_cluster_node_pool.portal_user: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerService/managedClusters/aks-portal-prod/agentPools/portal_user]
+azurerm_monitor_metric_alert.pg_cpu: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/metricAlerts/pg_cpu]
+azurerm_monitor_metric_alert.pg_connections: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/metricAlerts/pg_connections]
+azurerm_storage_account.pg_backups: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/pg_backups]
+azurerm_key_vault_secret.pg_conn: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/kv-portal-prod/secrets/pg_conn]
+azurerm_network_security_rule.data_from_api: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-data/securityRules/data_from_api]
+azurerm_private_dns_zone_virtual_network_link.pg: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/privateDnsZones/virtualNetworkLinks/pg]
+azurerm_log_analytics_workspace.portal: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.OperationalInsights/workspaces/portal]
+azurerm_postgresql_flexible_server_configuration.log_min_duration: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/log_min_duration]
+azurerm_postgresql_flexible_server_configuration.idle_session_timeout: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/idle_session_timeout]
+azurerm_user_assigned_identity.portal_api: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ManagedIdentity/userAssignedIdentities/portal_api]
+azurerm_backup_policy_vm.portal: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.RecoveryServices/vaults/rsv-portal/backupPolicies/portal]
+azurerm_role_assignment.pipeline_kv_reader: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Authorization/roleAssignments/pipeline_kv_reader]
+azurerm_linux_virtual_machine.portal_01: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal_01]
+azurerm_managed_disk.portal_02: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal_02]
+azurerm_network_interface.portal_03: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal_03]
+azurerm_storage_account.portal_04: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal_04]
+azurerm_public_ip.portal_05: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal_05]
+azurerm_lb.portal_06: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal_06]
+azurerm_application_insights.portal_07: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal_07]
+azurerm_key_vault.portal_08: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal_08]
+azurerm_redis_cache.portal_09: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal_09]
+azurerm_container_registry.portal_10: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal_10]
+azurerm_linux_virtual_machine.portal_11: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal_11]
+azurerm_managed_disk.portal_12: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal_12]
+azurerm_network_interface.portal_13: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal_13]
+azurerm_storage_account.portal_14: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal_14]
+azurerm_public_ip.portal_15: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal_15]
+azurerm_lb.portal_16: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal_16]
+azurerm_application_insights.portal_17: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal_17]
+azurerm_key_vault.portal_18: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal_18]
+azurerm_redis_cache.portal_19: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal_19]
+azurerm_container_registry.portal_20: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal_20]
+azurerm_linux_virtual_machine.portal_21: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal_21]
+azurerm_managed_disk.portal_22: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal_22]
+azurerm_network_interface.portal_23: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal_23]
+azurerm_storage_account.portal_24: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal_24]
+azurerm_public_ip.portal_25: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal_25]
+azurerm_lb.portal_26: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal_26]
+azurerm_application_insights.portal_27: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal_27]
+azurerm_key_vault.portal_28: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal_28]
+azurerm_redis_cache.portal_29: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal_29]
+azurerm_container_registry.portal_30: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal_30]
+azurerm_linux_virtual_machine.portal_31: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal_31]
+azurerm_managed_disk.portal_32: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal_32]
+azurerm_network_interface.portal_33: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal_33]
+azurerm_storage_account.portal_34: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal_34]
+azurerm_public_ip.portal_35: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal_35]
+azurerm_lb.portal_36: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal_36]
+azurerm_application_insights.portal_37: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal_37]
+azurerm_key_vault.portal_38: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal_38]
+azurerm_redis_cache.portal_39: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal_39]
+azurerm_container_registry.portal_40: Refreshing state... [id=/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal_40]
+
+Terraform used the selected providers to generate the following execution plan. Resource actions are indicated with
+the following symbols:
+  + create
+  ~ update in-place
+-/+ destroy and then create replacement
+
+Terraform will perform the following actions:
+
+  # azurerm_postgresql_flexible_server.portal must be replaced
+-/+ resource "azurerm_postgresql_flexible_server" "portal" {
+      ~ administrator_password        = (sensitive value)
+      ~ fqdn                          = "pg-portal-prod-01.postgres.database.azure.com" -> (known after apply)
+      ~ id                            = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01" -> (known after apply)
+        name                          = "pg-portal-prod-01"
+      ~ private_dns_zone_id           = (known after apply)
+      + public_network_access_enabled = (known after apply)
+      ~ replica_capacity              = 5 -> (known after apply)
+      ~ tags                          = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+      ~ zone                          = "1" -> "2" # forces replacement
+        # (11 unchanged attributes hidden)
+
+      - authentication {
+          - active_directory_auth_enabled = false -> null
+          - password_auth_enabled         = true -> null
+        }
+      + authentication {
+          + active_directory_auth_enabled = (known after apply)
+          + password_auth_enabled         = (known after apply)
+          + tenant_id                     = (known after apply)
+        }
+    }
+
+  # azurerm_monitor_diagnostic_setting.pg_portal will be created
+  + resource "azurerm_monitor_diagnostic_setting" "pg_portal" {
+      + id = (known after apply)
+      + name = "diag-pg-portal"
+      + log_analytics_workspace_id = (known after apply)
+      + target_resource_id = (known after apply)
+      + timeouts {
+          + create = "30m"
+          + delete = "30m"
+        }
+    }
+
+  # azurerm_postgresql_flexible_server_firewall_rule.aks_egress will be created
+  + resource "azurerm_postgresql_flexible_server_firewall_rule" "aks_egress" {
+      + id = (known after apply)
+      + name = "aks-egress"
+      + server_id = (known after apply)
+      + start_ip_address = "10.20.14.0"
+      + end_ip_address = "10.20.14.255"
+      + timeouts {
+          + create = "30m"
+          + delete = "30m"
+        }
+    }
+
+  # azurerm_private_endpoint.pg_portal_zone2 will be created
+  + resource "azurerm_private_endpoint" "pg_portal_zone2" {
+      + id = (known after apply)
+      + name = "pe-pg-portal-z2"
+      + location = "westeurope"
+      + subnet_id = (known after apply)
+      + resource_group_name = "rg-portal-prod"
+      + timeouts {
+          + create = "30m"
+          + delete = "30m"
+        }
+    }
+
+  # azurerm_postgresql_flexible_server_configuration.max_connections will be updated in-place
+  ~ resource "azurerm_postgresql_flexible_server_configuration" "max_connections" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/max_connections"
+        name                         = "max_connections"
+      ~ value     = "200" -> "400"
+        # (11 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+    }
+
+  # azurerm_kubernetes_cluster_node_pool.portal_user will be updated in-place
+  ~ resource "azurerm_kubernetes_cluster_node_pool" "portal_user" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerService/managedClusters/aks-portal-prod/agentPools/portal_user"
+        name                         = "portal_user"
+      ~ max_count = 6 -> 9
+      ~ zones     = ["1"] -> ["1", "2"]
+        # (13 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (2 unchanged blocks hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+    }
+
+  # azurerm_monitor_metric_alert.pg_cpu will be updated in-place
+  ~ resource "azurerm_monitor_metric_alert" "pg_cpu" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/metricAlerts/pg_cpu"
+        name                         = "pg_cpu"
+      ~ severity  = 3 -> 2
+        # (29 unchanged attributes hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_monitor_metric_alert.pg_connections will be updated in-place
+  ~ resource "azurerm_monitor_metric_alert" "pg_connections" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/metricAlerts/pg_connections"
+        name                         = "pg_connections"
+      ~ threshold = 180 -> 360
+        # (31 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (2 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_storage_account.pg_backups will be updated in-place
+  ~ resource "azurerm_storage_account" "pg_backups" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/pg_backups"
+        name                         = "pg_backups"
+      ~ min_tls_version = "TLS1_0" -> "TLS1_2"
+        # (8 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (3 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+    }
+
+  # azurerm_key_vault_secret.pg_conn will be updated in-place
+  ~ resource "azurerm_key_vault_secret" "pg_conn" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/kv-portal-prod/secrets/pg_conn"
+        name                         = "pg_conn"
+      ~ content_type = "text/plain" -> "connection-string"
+        # (25 unchanged attributes hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (3 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+    }
+
+  # azurerm_network_security_rule.data_from_api will be updated in-place
+  ~ resource "azurerm_network_security_rule" "data_from_api" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-data/securityRules/data_from_api"
+        name                         = "data_from_api"
+      ~ destination_port_range = "5432" -> "5432-5433"
+        # (17 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (1 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_private_dns_zone_virtual_network_link.pg will be updated in-place
+  ~ resource "azurerm_private_dns_zone_virtual_network_link" "pg" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/privateDnsZones/virtualNetworkLinks/pg"
+        name                         = "pg"
+      ~ registration_enabled = false -> false
+      ~ tags = {} -> {"cost_centre" = "CC-4410"}
+        # (31 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (2 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_log_analytics_workspace.portal will be updated in-place
+  ~ resource "azurerm_log_analytics_workspace" "portal" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.OperationalInsights/workspaces/portal"
+        name                         = "portal"
+      ~ retention_in_days = 30 -> 90
+        # (19 unchanged attributes hidden)
+
+        # (1 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (2 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_postgresql_flexible_server_configuration.log_min_duration will be updated in-place
+  ~ resource "azurerm_postgresql_flexible_server_configuration" "log_min_duration" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/log_min_duration"
+        name                         = "log_min_duration"
+      ~ value = "-1" -> "2000"
+        # (10 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_postgresql_flexible_server_configuration.idle_session_timeout will be updated in-place
+  ~ resource "azurerm_postgresql_flexible_server_configuration" "idle_session_timeout" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01/configurations/idle_session_timeout"
+        name                         = "idle_session_timeout"
+      ~ value = "0" -> "900000"
+        # (21 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (1 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+    }
+
+  # azurerm_user_assigned_identity.portal_api will be updated in-place
+  ~ resource "azurerm_user_assigned_identity" "portal_api" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ManagedIdentity/userAssignedIdentities/portal_api"
+        name                         = "portal_api"
+      ~ tags = { "cost_centre" = "CC-4400" } -> { "cost_centre" = "CC-4410" }
+        # (28 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+    }
+
+  # azurerm_backup_policy_vm.portal will be updated in-place
+  ~ resource "azurerm_backup_policy_vm" "portal" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.RecoveryServices/vaults/rsv-portal/backupPolicies/portal"
+        name                         = "portal"
+      ~ retention_daily { count = 14 -> 35 }
+        # (22 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_role_assignment.pipeline_kv_reader will be updated in-place
+  ~ resource "azurerm_role_assignment" "pipeline_kv_reader" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Authorization/roleAssignments/pipeline_kv_reader"
+        name                         = "pipeline_kv_reader"
+      ~ description = "" -> "pipeline reads pg connection secret"
+        # (21 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_linux_virtual_machine.portal_01 will be updated in-place
+  ~ resource "azurerm_linux_virtual_machine" "portal_01" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal-01"
+        name                         = "portal-01"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (23 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+    }
+
+  # azurerm_managed_disk.portal_02 will be updated in-place
+  ~ resource "azurerm_managed_disk" "portal_02" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal-02"
+        name                         = "portal-02"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (31 unchanged attributes hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_network_interface.portal_03 will be updated in-place
+  ~ resource "azurerm_network_interface" "portal_03" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal-03"
+        name                         = "portal-03"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (21 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_storage_account.portal_04 will be updated in-place
+  ~ resource "azurerm_storage_account" "portal_04" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal-04"
+        name                         = "portal-04"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (12 unchanged attributes hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (1 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+    }
+
+  # azurerm_public_ip.portal_05 will be updated in-place
+  ~ resource "azurerm_public_ip" "portal_05" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal-05"
+        name                         = "portal-05"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_lb.portal_06 will be updated in-place
+  ~ resource "azurerm_lb" "portal_06" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal-06"
+        name                         = "portal-06"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (14 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_application_insights.portal_07 will be updated in-place
+  ~ resource "azurerm_application_insights" "portal_07" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal-07"
+        name                         = "portal-07"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (14 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+    }
+
+  # azurerm_key_vault.portal_08 will be updated in-place
+  ~ resource "azurerm_key_vault" "portal_08" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal-08"
+        name                         = "portal-08"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (11 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (1 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        # (1 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_redis_cache.portal_09 will be updated in-place
+  ~ resource "azurerm_redis_cache" "portal_09" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal-09"
+        name                         = "portal-09"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (12 unchanged attributes hidden)
+
+        # (3 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+    }
+
+  # azurerm_container_registry.portal_10 will be updated in-place
+  ~ resource "azurerm_container_registry" "portal_10" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal-10"
+        name                         = "portal-10"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (28 unchanged attributes hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (3 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_linux_virtual_machine.portal_11 will be updated in-place
+  ~ resource "azurerm_linux_virtual_machine" "portal_11" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal-11"
+        name                         = "portal-11"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (22 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (1 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_managed_disk.portal_12 will be updated in-place
+  ~ resource "azurerm_managed_disk" "portal_12" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal-12"
+        name                         = "portal-12"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+    }
+
+  # azurerm_network_interface.portal_13 will be updated in-place
+  ~ resource "azurerm_network_interface" "portal_13" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal-13"
+        name                         = "portal-13"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (14 unchanged attributes hidden)
+
+        # (3 unchanged blocks hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        # (2 unchanged blocks hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+    }
+
+  # azurerm_storage_account.portal_14 will be updated in-place
+  ~ resource "azurerm_storage_account" "portal_14" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal-14"
+        name                         = "portal-14"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (22 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_public_ip.portal_15 will be updated in-place
+  ~ resource "azurerm_public_ip" "portal_15" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal-15"
+        name                         = "portal-15"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (25 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+    }
+
+  # azurerm_lb.portal_16 will be updated in-place
+  ~ resource "azurerm_lb" "portal_16" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal-16"
+        name                         = "portal-16"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (28 unchanged attributes hidden)
+
+        # (3 unchanged blocks hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+    }
+
+  # azurerm_application_insights.portal_17 will be updated in-place
+  ~ resource "azurerm_application_insights" "portal_17" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal-17"
+        name                         = "portal-17"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_key_vault.portal_18 will be updated in-place
+  ~ resource "azurerm_key_vault" "portal_18" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal-18"
+        name                         = "portal-18"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (17 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_redis_cache.portal_19 will be updated in-place
+  ~ resource "azurerm_redis_cache" "portal_19" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal-19"
+        name                         = "portal-19"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+    }
+
+  # azurerm_container_registry.portal_20 will be updated in-place
+  ~ resource "azurerm_container_registry" "portal_20" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal-20"
+        name                         = "portal-20"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (31 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_linux_virtual_machine.portal_21 will be updated in-place
+  ~ resource "azurerm_linux_virtual_machine" "portal_21" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal-21"
+        name                         = "portal-21"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (9 unchanged attributes hidden)
+
+        # (3 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (3 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_managed_disk.portal_22 will be updated in-place
+  ~ resource "azurerm_managed_disk" "portal_22" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal-22"
+        name                         = "portal-22"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (9 unchanged attributes hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (1 unchanged blocks hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+    }
+
+  # azurerm_network_interface.portal_23 will be updated in-place
+  ~ resource "azurerm_network_interface" "portal_23" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal-23"
+        name                         = "portal-23"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (25 unchanged attributes hidden)
+
+        # (1 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_storage_account.portal_24 will be updated in-place
+  ~ resource "azurerm_storage_account" "portal_24" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal-24"
+        name                         = "portal-24"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (26 unchanged attributes hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+    }
+
+  # azurerm_public_ip.portal_25 will be updated in-place
+  ~ resource "azurerm_public_ip" "portal_25" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal-25"
+        name                         = "portal-25"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (17 unchanged attributes hidden)
+
+        # (1 unchanged blocks hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (1 unchanged blocks hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+    }
+
+  # azurerm_lb.portal_26 will be updated in-place
+  ~ resource "azurerm_lb" "portal_26" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal-26"
+        name                         = "portal-26"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (13 unchanged attributes hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+    }
+
+  # azurerm_application_insights.portal_27 will be updated in-place
+  ~ resource "azurerm_application_insights" "portal_27" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal-27"
+        name                         = "portal-27"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (13 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+    }
+
+  # azurerm_key_vault.portal_28 will be updated in-place
+  ~ resource "azurerm_key_vault" "portal_28" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal-28"
+        name                         = "portal-28"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        # (1 unchanged blocks hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_redis_cache.portal_29 will be updated in-place
+  ~ resource "azurerm_redis_cache" "portal_29" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal-29"
+        name                         = "portal-29"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (9 unchanged attributes hidden)
+
+        # (3 unchanged blocks hidden)
+
+        # (3 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+    }
+
+  # azurerm_container_registry.portal_30 will be updated in-place
+  ~ resource "azurerm_container_registry" "portal_30" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal-30"
+        name                         = "portal-30"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (31 unchanged attributes hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (1 unchanged blocks hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_linux_virtual_machine.portal_31 will be updated in-place
+  ~ resource "azurerm_linux_virtual_machine" "portal_31" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/virtualMachines/portal-31"
+        name                         = "portal-31"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (14 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (3 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+    }
+
+  # azurerm_managed_disk.portal_32 will be updated in-place
+  ~ resource "azurerm_managed_disk" "portal_32" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Compute/disks/portal-32"
+        name                         = "portal-32"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (29 unchanged attributes hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        # (3 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+    }
+
+  # azurerm_network_interface.portal_33 will be updated in-place
+  ~ resource "azurerm_network_interface" "portal_33" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/networkInterfaces/portal-33"
+        name                         = "portal-33"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (11 unchanged attributes hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        # (2 unchanged blocks hidden)
+    }
+
+  # azurerm_storage_account.portal_34 will be updated in-place
+  ~ resource "azurerm_storage_account" "portal_34" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Storage/storageAccounts/portal-34"
+        name                         = "portal-34"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (29 unchanged attributes hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_public_ip.portal_35 will be updated in-place
+  ~ resource "azurerm_public_ip" "portal_35" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/publicIPAddresses/portal-35"
+        name                         = "portal-35"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (21 unchanged attributes hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        encryption {
+            key_source = "Microsoft.Storage"
+            infrastructure_encryption_enabled = false
+        }
+
+        # (3 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+    }
+
+  # azurerm_lb.portal_36 will be updated in-place
+  ~ resource "azurerm_lb" "portal_36" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Network/loadBalancers/portal-36"
+        name                         = "portal-36"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        retention_policy {
+            enabled = true
+            days = 30
+        }
+
+        # (3 unchanged blocks hidden)
+    }
+
+  # azurerm_application_insights.portal_37 will be updated in-place
+  ~ resource "azurerm_application_insights" "portal_37" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Insights/components/portal-37"
+        name                         = "portal-37"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (21 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+
+        # (3 unchanged blocks hidden)
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+    }
+
+  # azurerm_key_vault.portal_38 will be updated in-place
+  ~ resource "azurerm_key_vault" "portal_38" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.KeyVault/vaults/portal-38"
+        name                         = "portal-38"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (29 unchanged attributes hidden)
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        network_rules {
+            default_action = "Deny"
+            bypass = ["AzureServices"]
+            ip_rules = []
+        }
+    }
+
+  # azurerm_redis_cache.portal_39 will be updated in-place
+  ~ resource "azurerm_redis_cache" "portal_39" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.Cache/redis/portal-39"
+        name                         = "portal-39"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (16 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+
+        # (2 unchanged blocks hidden)
+
+        ip_configuration {
+            name = "internal"
+            private_ip_address_allocation = "Dynamic"
+            primary = true
+        }
+
+        # (3 unchanged blocks hidden)
+
+        os_disk {
+            caching = "ReadWrite"
+            storage_account_type = "Premium_LRS"
+            disk_size_gb = 128
+        }
+    }
+
+  # azurerm_container_registry.portal_40 will be updated in-place
+  ~ resource "azurerm_container_registry" "portal_40" {
+        id                           = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.ContainerRegistry/registries/portal-40"
+        name                         = "portal-40"
+      ~ tags                         = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+            # (3 unchanged elements hidden)
+        }
+        # (27 unchanged attributes hidden)
+
+        boot_diagnostics {
+            storage_account_uri = ""
+        }
+
+        timeouts {
+            create = "60m"
+            update = "60m"
+            delete = "30m"
+        }
+
+        # (2 unchanged blocks hidden)
+
+        # (1 unchanged blocks hidden)
+
+        identity {
+            type = "SystemAssigned"
+            principal_id = "6f1c0b2a-0000-4000-8000-0000000003a5"
+            tenant_id = "00000000-0000-0000-0000-000000000305"
+        }
+    }
+
+Plan: 4 to add, 54 to change, 1 to destroy.
+
+Changes to Outputs:
+  ~ pg_fqdn = "pg-portal-prod-01.postgres.database.azure.com" -> (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: portal_db.tfplan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "portal_db.tfplan"
