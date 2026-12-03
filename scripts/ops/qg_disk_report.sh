@@ -2,6 +2,9 @@
 # qg_disk_report.sh - prints file systems above a usage threshold
 # Usage: qg_disk_report.sh [THRESHOLD_PERCENT]   (default 80)
 set -euo pipefail
+# shellcheck source=ops_logging.sh
+source "$(dirname "$0")/ops_logging.sh"
+ops_log_init ""
 THRESHOLD="${1:-80}"
 DF_CMD="${DF_CMD:-df -P}"
 

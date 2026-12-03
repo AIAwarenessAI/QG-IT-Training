@@ -1,6 +1,9 @@
 #!/bin/bash
 # qg_user_audit.sh - lists local accounts with a login shell (UID 1000 and above)
 set -euo pipefail
+# shellcheck source=ops_logging.sh
+source "$(dirname "$0")/ops_logging.sh"
+ops_log_init ""
 PASSWD_FILE="${PASSWD_FILE:-/etc/passwd}"
 
 echo "Local accounts with a login shell:"

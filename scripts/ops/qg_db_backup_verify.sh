@@ -2,6 +2,9 @@
 # qg_db_backup_verify.sh - checks last night's portal database dump exists, is recent and lists its contents
 # Usage: qg_db_backup_verify.sh [--dry-run]
 set -euo pipefail
+# shellcheck source=ops_logging.sh
+source "$(dirname "$0")/ops_logging.sh"
+ops_log_init "${1:-}"
 # shellcheck source=ops.conf
 source "${OPS_CONF:-$(dirname "$0")/ops.conf}"
 DRY_RUN=0

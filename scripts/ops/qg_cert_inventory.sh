@@ -1,6 +1,9 @@
 #!/bin/bash
 # qg_cert_inventory.sh - lists certificate files on this server and their expiry dates
 set -euo pipefail
+# shellcheck source=ops_logging.sh
+source "$(dirname "$0")/ops_logging.sh"
+ops_log_init ""
 # shellcheck source=ops.conf
 source "${OPS_CONF:-$(dirname "$0")/ops.conf}"
 
