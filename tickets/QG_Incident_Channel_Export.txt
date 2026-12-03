@@ -1,0 +1,45 @@
+QUELLMOOR GROUP (FICTIONAL) - TRAINING EXERCISE
+Teams channel export: IT Operations > QG Portal Incident
+Date: 12 March 2027. Times shown in the exporter's local time zone: Europe/Berlin (CET, UTC+1).
+Also below: ticket INC-48213 history (times in UTC).
+Lesson: Build an incident timeline from chat and tickets. Fallback copy of the seeded Teams channel.
+
+=== TEAMS CHANNEL: QG Portal Incident ===
+
+[10:42] Monitoring Bot: ALERT P1 Quellmoor Connect API 5xx rate 87% (threshold 5%) - pool-api 3/3 members DOWN on lb-portal-prod
+[10:44] Kai Brenner (On-call engineer, Platform): Acknowledged. Looking now. Portal login page spins for me too.
+[10:46] Kai Brenner (On-call engineer, Platform): API pods are up and passing liveness. Lots of 503s and timeouts in the API log.
+[10:47] Dominik Hager (Service Desk Manager): Service desk has 14 calls from customers already, all "portal won't load". Logged under INC-48213.
+[10:49] Lena Brockmann (Infrastructure Lead): Joining. Nodes look fine, CPU under 50%. Autoscaler added pods at 10:44, now 6 replicas.
+[10:50] Ines Duarte (Incident Manager): I'm incident manager. Facts for the 10:50 update: portal down for all customers since about 10:41 our time, investigating, no evidence of data loss, next update 11:15. Don't mention a cause yet.
+[10:53] Emeka Lindqvist (Head of Platform): There was a DNS change at 10:20 this morning (CHG-20931). Could that be it?
+[10:55] Kai Brenner (On-call engineer, Platform): DNS resolves fine from the pods and from outside. I don't think it's DNS.
+[10:57] Kai Brenner (On-call engineer, Platform): Trying a rolling restart of the API deployment to clear whatever is stuck.
+[10:58] Kai Brenner (On-call engineer, Platform): Restart fixed it, portal loading again for me.
+[11:00] Dominik Hager (Service Desk Manager): Customers still calling, and the portal is spinning again on my screen.
+[11:01] Kai Brenner (On-call engineer, Platform): Errors are back. Restart only helped for a minute or two.
+[11:02] Tobiasz Wrona (Senior Sysadmin): The API log is full of "too many connections" from the DB pool before the 503s start. Did this morning's 4.18.0 release change the pool settings? It went out at 10:38.
+[11:05] Kai Brenner (On-call engineer, Platform): values.yaml in 4.18.0 has poolSize 5, it was 50. That would do it, and scaling out makes it worse.
+[11:08] Ines Duarte (Incident Manager): Options?
+[11:09] Kai Brenner (On-call engineer, Platform): Roll back to 4.17.3. Takes about five minutes.
+[11:14] Ines Duarte (Incident Manager): Rollback to 4.17.3 approved. Go.
+[11:16] Kai Brenner (On-call engineer, Platform): Rollback started.
+[11:21] Kai Brenner (On-call engineer, Platform): 3 of 3 pods ready, error rate 0% over the last minute. Portal loading normally.
+[11:22] Ines Duarte (Incident Manager): Service restored at 11:21. Keeping the incident open for 30 minutes to watch. Post-incident review to be booked.
+[11:52] Ines Duarte (Incident Manager): No errors for 30 minutes. Incident resolved. Review on Monday.
+
+=== TICKET INC-48213 HISTORY (times in UTC) ===
+
+2027-03-12 09:42  Created by Monitoring Bot. P1. Service: Quellmoor Connect. "API 5xx rate 87%".
+2027-03-12 09:44  Assigned to Platform on-call. Status: In progress.
+2027-03-12 09:47  Service Desk: 14 customer calls linked.
+2027-03-12 09:50  Incident manager assigned. Customer status update 1 published.
+2027-03-12 09:58  Work note (Platform on-call): rolling restart performed.
+2027-03-12 10:01  Work note (Platform on-call): errors returned after restart.
+2027-03-12 10:02  Work note (Senior Sysadmin): suspect release 4.18.0 (deployed 09:38), DB pool errors precede 503s.
+2027-03-12 10:14  Change CHG-21190 (emergency rollback to 4.17.3) approved by incident manager.
+2027-03-12 10:15  Customer status update 2 published.
+2027-03-12 10:21  Service restored. Status: Monitoring.
+2027-03-12 10:52  Status: Resolved. Problem record PRB-0431 to follow.
+
+Fictional training material - Quellmoor Group (fictional). Names, hosts and times are invented.

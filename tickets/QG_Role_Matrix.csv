@@ -1,0 +1,9 @@
+role,department,standard_access,finance_data,hr_data,admin_rights
+Service Desk Analyst,IT,"Service desk tool (agent); Entra ID: reset passwords (helpdesk admin, scoped); SharePoint: IT Knowledge (edit)",no,no,no
+Infrastructure Engineer,IT,Azure: Contributor on rg-core-*; Jump servers (RDP); SharePoint: IT Knowledge (edit),no,no,via PIM only
+Platform Engineer,IT,GitHub: write on platform repos; Azure: Contributor on rg-portal-*; SharePoint: IT Knowledge (edit),no,no,via PIM only
+Finance Analyst,Finance,ERP finance module (read/write); SharePoint: Finance (edit),yes,no,no
+HR Advisor,HR,HR system (advisor); SharePoint: HR (edit),no,yes,no
+Production Planner,Production,Plant scheduling app (planner); SharePoint: Production (edit),no,no,no
+Sales Manager,Sales,CRM (manager); SharePoint: Sales (edit); Quellmoor Connect admin console (read),no,no,no
+Contractor (any),Any,"Only what the sponsoring manager's request names, for the contract period; no HR or Finance data",no,no,no

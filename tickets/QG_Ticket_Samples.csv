@@ -1,0 +1,501 @@
+ticket_no,opened_utc,status,requester,requester_title,site,short_description,description,category,resolver_group,priority
+1,2027-03-15 06:00,New,Anke Petrova,Technician,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-DT-610951.,,,
+2,2027-03-15 06:03,New,Tomasz Novak,Engineer,Hamburg,Phone not syncing mail,Work phone stopped syncing Outlook.,,,
+3,2027-03-15 06:06,New,Sofia Petrova,Coordinator,Hamburg,Printer jam on 3rd floor,Printer QG-LT-465581 jams on every second page.,,,
+4,2027-03-15 06:09,New,Hugo Kowalski,Project Manager,Hamburg,Docking station not charging,Dock no longer charges QG-PH-314228.,,,
+5,2027-03-15 06:14,New,Priya Byrne,Analyst,Toronto,Monitor flickering,Second monitor QG-LT-208713 flickers when docked.,,,
+6,2027-03-15 06:16,New,Pieter Brandt,Project Manager,Hamburg,New starter laptop,Laptop for new starter next Monday needs setting up.,,,
+7,2027-03-15 06:18,New,Aisha Nair,Analyst,Toronto,Teams camera not working,Camera not detected in Teams on QG-PH-512883.,,,
+8,2027-03-15 06:23,New,Farid Marchand,Specialist,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-387287.,,,
+9,2027-03-15 06:24,New,Chloe Tan,Coordinator,Toronto,New starter laptop,Laptop QG-PH-067871 for new starter next Monday needs setting up.,,,
+10,2027-03-15 06:29,New,Hugo Haddad,Engineer,Singapore,Printer jam on 3rd floor,Printer jams on every second page.,,,
+11,2027-03-15 06:32,New,Sofia Tan,Project Manager,Toronto,Printer jam on 3rd floor,Printer jams on every second page.,,,
+12,2027-03-15 06:35,New,Jonas Haddad,Coordinator,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from qg-pr-942307.,,,
+13,2027-03-15 06:37,New,Kenji Albrecht,Coordinator,Singapore,Monitor flickering,Second monitor QG-PR-866955 flickers when docked.,,,
+14,2027-03-15 06:41,New,Nadia Mensah,Coordinator,Singapore,Docking station not charging,Dock no longer charges.,,,
+15,2027-03-15 06:44,New,Lukas Lefebvre,Engineer,Toronto,Tablet screen cracked,Site tablet QG-TB-565417 screen cracked during inspection.,,,
+16,2027-03-15 06:45,New,Nadia Byrne,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-PH-267171 jams on every second page.,,,
+17,2027-03-15 06:50,New,Aisha Lund,Project Manager,Toronto,Teams camera not working,Camera not detected in Teams on QG-DT-958001.,,,
+18,2027-03-15 06:52,New,Erik Brandt,Project Manager,Singapore,Phone not syncing mail,Work phone QG-DT-826897 stopped syncing Outlook.,,,
+19,2027-03-15 06:54,New,Jonas Tremblay,Specialist,Toronto,New starter laptop,Laptop QG-PH-914335 for new starter next Monday needs setting up.,,,
+20,2027-03-15 06:58,New,Anke Fortin,Analyst,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-264089.,,,
+21,2027-03-15 07:01,New,Oliver Albrecht,Specialist,Hamburg,Printer jam on 3rd floor,Printer QG-MN-137035 jams on every second page.,,,
+22,2027-03-15 07:05,New,Farid Rahman,Engineer,Toronto,Tablet screen cracked,Site tablet QG-DT-049494 screen cracked during inspection.,,,
+23,2027-03-15 07:06,New,Ingrid Lund,"Director, Finance",Hamburg,URGENT: my printer isn't working,URGENT!!! My office printer shows an error and I need to print board papers today. Please fix immediately. Device: QG-LT-842542.,,,
+24,2027-03-15 07:09,New,Samuel Tan,Coordinator,Singapore,Need software installed,Please install the plant reporting tool on QG-TB-995558.,,,
+25,2027-03-15 07:13,New,Nadia Lefebvre,Engineer,Hamburg,Monitor flickering,Second monitor QG-TB-286425 flickers when docked.,,,
+26,2027-03-15 07:17,New,Jonas Kowalski,Coordinator,Singapore,Tablet screen cracked,Site tablet QG-PR-174863 screen cracked during inspection.,,,
+27,2027-03-15 07:18,New,Grace Brandt,Coordinator,Singapore,Teams camera not working,Camera not detected in Teams on QG-MN-763109.,,,
+28,2027-03-15 07:21,New,Priya Vossberg,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PR-718343 drops the VPN every few minutes.,,,
+29,2027-03-15 07:24,New,Farid Moretti,Analyst,Toronto,Printer jam on 3rd floor,Printer QG-PR-942346 jams on every second page.,,,
+30,2027-03-15 07:27,New,Leila Mensah,Coordinator,Hamburg,Docking station not charging,Dock no longer charges QG-TB-738679.,,,
+31,2027-03-15 07:31,New,Anke Moretti,Analyst,Toronto,Docking station not charging,Dock no longer charges QG-PR-088570.,,,
+32,2027-03-15 07:33,New,Samuel Mensah,Project Manager,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on qg-mn-478497.,,,
+33,2027-03-15 07:37,New,Mateo Mensah,Coordinator,Hamburg,New starter laptop,Laptop QG-MN-943090 for new starter next Monday needs setting up.,,,
+34,2027-03-15 07:41,New,Farid Haddad,Coordinator,Hamburg,Teams camera not working,Camera not detected in Teams on.,,,
+35,2027-03-15 07:42,New,Hugo Byrne,Coordinator,Hamburg,Monitor flickering,Second monitor QG-TB-802212 flickers when docked.,,,
+36,2027-03-15 07:47,New,Hugo Lund,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-DT-155776 jams on every second page.,,,
+37,2027-03-15 07:49,New,Erik Byrne,Project Manager,Singapore,Printer jam on 3rd floor,Printer qg-tb-920347 jams on every second page.,,,
+38,2027-03-15 07:52,New,Kenji Moretti,Coordinator,Hamburg,Tablet screen cracked,Site tablet qg-mn-654092 screen cracked during inspection.,,,
+39,2027-03-15 07:56,New,Ingrid Brandt,Technician,Toronto,Docking station not charging,Dock no longer charges QG-PR-780003.,,,
+40,2027-03-15 07:57,New,Kenji Lefebvre,Project Manager,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-104159.,,,
+41,2027-03-15 08:00,New,Priya Nair,Customer Success Lead,Singapore,Customers can't log in to Quellmoor Connect,Three customers in different countries say the portal login page spins and never loads. Device: QG-TB-861607.,,,
+42,2027-03-15 08:03,New,Farid Tremblay,Technician,Singapore,Monitor flickering,Second monitor QG-MN-453919 flickers when docked.,,,
+43,2027-03-15 08:06,New,Jonas Rahman,Technician,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-794303.,,,
+44,2027-03-15 08:09,New,Mei Ling Marchand,Engineer,Toronto,New starter laptop,Laptop QG-DT-458998 for new starter next Monday needs setting up.,,,
+45,2027-03-15 08:14,New,Aisha Byrne,Project Manager,Toronto,Password expired,"I can't sign in, password expired. Device QG-PH-206887.",,,
+46,2027-03-15 08:17,New,Ravi Haddad,Specialist,Singapore,Docking station not charging,Dock no longer charges QG-LT-736891.,,,
+47,2027-03-15 08:19,New,Tomasz de Vries,Project Manager,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PH-461413.,,,
+48,2027-03-15 08:21,New,Mei Ling Haddad,Technician,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-171419.,,,
+49,2027-03-15 08:25,New,Anke Tan,Engineer,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,,,
+50,2027-03-15 08:29,New,Claire Vossberg,Coordinator,Toronto,Phone not syncing mail,Work phone QG-MN-203602 stopped syncing Outlook.,,,
+51,2027-03-15 08:30,New,Priya Mensah,Project Manager,Singapore,Teams camera not working,Camera not detected in Teams on QG-LT-844439.,,,
+52,2027-03-15 08:35,New,Tomasz Petrova,Project Manager,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,,,
+53,2027-03-15 08:37,New,Tomasz de Vries,Specialist,Hamburg,Password expired,"I can't sign in, password expired. Device QG-PR-211765.",,,
+54,2027-03-15 08:40,New,Pieter Albrecht,Coordinator,Toronto,Teams camera not working,Camera not detected in Teams on QG-PH-375124.,,,
+55,2027-03-15 08:42,New,Aisha Kowalski,Project Manager,Singapore,Monitor flickering,Second monitor QG-LT-805839 flickers when docked.,,,
+56,2027-03-15 08:47,New,Aisha Tan,Analyst,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-148420 drops the VPN every few minutes.,,,
+57,2027-03-15 08:50,New,Anke Novak,Coordinator,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-578260 drops the VPN every few minutes.,,,
+58,2027-03-15 08:53,New,Daniel Tremblay,Facilities Coordinator,Toronto,Badge readers not working at the Toronto lobby,None of the badge readers in the Toronto lobby respond. Security is letting people in manually. Device: QG-MN-283372.,,,
+59,2027-03-15 08:54,New,Aisha Lund,Specialist,Singapore,Phone not syncing mail,Work phone stopped syncing Outlook.,,,
+60,2027-03-15 08:59,New,Kenji de Vries,Engineer,Toronto,Monitor flickering,Second monitor QG PH 246289 flickers when docked.,,,
+61,2027-02-24 04:55,Closed,Oliver de Vries,Technician,Singapore,Printer jam on 3rd floor,Printer QG-MN-085985 jams on every second page.,Hardware,Deskside Support,P4
+62,2027-03-10 20:44,Closed,Hana Lund,Specialist,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PR-29927.,Network,Infrastructure,P3
+63,2027-01-20 23:49,Closed,Grace Petrova,Analyst,Hamburg,Phone not syncing mail,Work phone QG-MN-057835 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+64,2027-03-04 05:04,Closed,Ingrid Rahman,Engineer,Hamburg,Printer jam on 3rd floor,Printer QG-TB-210765 jams on every second page.,Hardware,Deskside Support,P4
+65,2027-01-14 01:44,Closed,Mei Ling Haddad,Analyst,Hamburg,Teams camera not working,Camera not detected in Teams on QG-DT-714303.,Software,Service Desk L1,P3
+66,2027-01-25 21:00,Closed,Samuel Moretti,Technician,Singapore,Monitor flickering,Second monitor QG-PH-320518 flickers when docked.,Hardware,Deskside Support,P4
+67,2027-01-21 21:18,Closed,Leila Petrova,Project Manager,Hamburg,Tablet screen cracked,Site tablet QG-PH-737541 screen cracked during inspection.,Hardware,Deskside Support,P4
+68,2027-01-22 22:14,Closed,Oliver Brandt,Analyst,Toronto,Printer jam on 3rd floor,Printer QG-LT-026411 jams on every second page.,Hardware,Deskside Support,P4
+69,2027-03-04 22:19,Closed,Marta Rahman,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-559700 drops the VPN every few minutes.,Network,Service Desk L1,P3
+70,2027-02-25 00:05,Closed,Anke Brandt,Specialist,Hamburg,Monitor flickering,Second monitor flickers when docked.,Hardware,Deskside Support,P4
+71,2027-01-30 03:27,Closed,Aisha Lefebvre,Specialist,Singapore,Tablet screen cracked,Site tablet QG-PR-169996 screen cracked during inspection.,Hardware,Deskside Support,P4
+72,2027-01-13 22:31,Closed,Marta Moretti,Technician,Singapore,Monitor flickering,Second monitor QG-LT-908507 flickers when docked.,Hardware,Deskside Support,P4
+73,2027-02-14 01:11,Closed,Kenji Byrne,Project Manager,Singapore,Tablet screen cracked,Site tablet QG-PH-102874 screen cracked during inspection.,Hardware,Deskside Support,P4
+74,2027-02-16 00:58,Closed,Grace Tan,Coordinator,Hamburg,Password expired,"I can't sign in, password expired. Device QG-PR-750641.",Access,Service Desk L1,P3
+75,2027-01-26 03:03,Closed,Hana Albrecht,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-596472 drops the VPN every few minutes.,Network,Service Desk L1,P3
+76,2027-02-07 02:04,Closed,Lukas Tan,Analyst,Hamburg,Tablet screen cracked,Site tablet QG-MN-635368 screen cracked during inspection.,Hardware,Deskside Support,P4
+77,2027-01-29 04:31,Closed,Tomasz Nair,Coordinator,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+78,2027-02-19 22:37,Closed,Tomasz Vossberg,Engineer,Toronto,Teams camera not working,Camera not detected in Teams on QG-MN-226154.,Software,Service Desk L1,P3
+79,2027-03-09 00:01,Closed,Sofia Tan,Project Manager,Singapore,Need software installed,Please install the plant reporting tool on QG-PH-412274.,Software,Service Desk L1,P4
+80,2027-02-20 00:48,Closed,Pieter Fortin,Engineer,Toronto,Tablet screen cracked,Site tablet QG-DT-200080 screen cracked during inspection.,Hardware,Deskside Support,P4
+81,2027-03-09 02:27,Closed,Lukas Rahman,Project Manager,Toronto,Phone not syncing mail,Work phone QG-MN-807268 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+82,2027-01-23 02:20,Closed,Mateo Brandt,Technician,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+83,2027-01-25 01:58,Closed,Priya Fortin,Engineer,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-465373 drops the VPN every few minutes.,Network,Service Desk L1,P3
+84,2027-01-17 02:49,Closed,Hugo Vossberg,Coordinator,Hamburg,Tablet screen cracked,Site tablet QG-DT-207881 screen cracked during inspection.,Hardware,Deskside Support,P4
+85,2027-02-25 23:16,Closed,Mei Ling Subramaniam,Engineer,Singapore,Phone not syncing mail,Work phone QG-PH-619916 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+86,2027-02-28 00:18,Closed,Erik Nair,Specialist,Toronto,Docking station not charging,Dock no longer charges QG-DT-624694.,Hardware,Deskside Support,P4
+87,2027-02-16 05:04,Closed,Pieter Haddad,Engineer,Singapore,Teams camera not working,Camera not detected in Teams on QG-DT-228048.,Software,Service Desk L1,P3
+88,2027-03-04 04:44,Closed,Lukas Lefebvre,Project Manager,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-379500 drops the VPN every few minutes.,Network,Service Desk L1,P3
+89,2027-01-28 02:04,Closed,Jonas de Vries,Coordinator,Singapore,Tablet screen cracked,Site tablet QG-MN-917743 screen cracked during inspection.,Hardware,Deskside Support,P4
+90,2027-01-22 00:36,Closed,Chloe Haddad,Specialist,Toronto,New starter laptop,Laptop QG-DT-570770 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+91,2027-02-12 21:25,Closed,Nadia Novak,Engineer,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-353600 drops the VPN every few minutes.,Network,Service Desk L1,P3
+92,2027-01-22 03:43,Closed,Leila Marchand,Coordinator,Hamburg,Docking station not charging,Dock no longer charges QG-PR-769101.,Hardware,Deskside Support,P4
+93,2027-03-10 00:05,Closed,Ingrid Brandt,Engineer,Toronto,New starter laptop,Laptop QG-PR-321279 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+94,2027-02-26 22:34,Closed,Oliver Vossberg,Coordinator,Toronto,Printer jam on 3rd floor,Printer QG-LT-953628 jams on every second page.,Hardware,Deskside Support,P4
+95,2027-02-20 02:33,Closed,Kenji Tan,Specialist,Singapore,Teams camera not working,Camera not detected in Teams on QG-PR-221705.,Software,Service Desk L1,P3
+96,2027-02-16 04:05,Closed,Hana Novak,Coordinator,Toronto,Phone not syncing mail,Work phone QG-LT-330968 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+97,2027-02-10 21:52,Closed,Grace Kowalski,Specialist,Hamburg,Tablet screen cracked,Site tablet QG-DT-938057 screen cracked during inspection.,Hardware,Deskside Support,P4
+98,2027-01-26 05:57,Closed,Claire Watanabe,Analyst,Singapore,Tablet screen cracked,Site tablet QG-MN-981714 screen cracked during inspection.,Hardware,Deskside Support,P4
+99,2027-02-26 23:16,Closed,Chloe Haddad,Analyst,Hamburg,Need software installed,Please install the plant reporting tool on QG-DT-227763.,Software,Service Desk L1,P4
+100,2027-02-23 23:38,Closed,Jonas Lefebvre,Analyst,Singapore,Need software installed,Please install the plant reporting tool on QG-PR-064868.,Software,Service Desk L1,P4
+101,2027-02-04 00:14,Closed,Sofia Tremblay,Analyst,Toronto,Phone not syncing mail,Work phone QG-LT-920446 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+102,2027-02-13 20:09,Closed,Tomasz Vossberg,Engineer,Singapore,New starter laptop,Laptop QG-PH-659585 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+103,2027-01-26 20:16,Closed,Erik Brandt,Project Manager,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-629881 drops the VPN every few minutes.,Network,Service Desk L1,P3
+104,2027-03-06 20:24,Closed,Ingrid Byrne,Engineer,Toronto,New starter laptop,Laptop QG-PH-736423 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+105,2027-03-05 22:18,Closed,Aisha Moretti,Project Manager,Hamburg,Password expired,"I can't sign in, password expired. Device QG-DT-718254.",Access,Service Desk L1,P3
+106,2027-03-04 22:36,Closed,Erik Moretti,Technician,Toronto,Tablet screen cracked,Site tablet QG-TB-204206 screen cracked during inspection.,Hardware,Deskside Support,P4
+107,2027-03-14 02:15,Closed,Leila Moretti,Project Manager,Toronto,New starter laptop,Laptop QG-PH-577736 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+108,2027-01-14 20:49,Closed,Hana Brandt,Project Manager,Singapore,Need software installed,Please install the plant reporting tool on QG-PR-805273.,Software,Service Desk L1,P4
+109,2027-01-16 04:59,Closed,Jonas Tan,Engineer,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG MN 406375.,Network,Infrastructure,P3
+110,2027-02-10 02:51,Closed,Chloe Tan,Analyst,Singapore,Monitor flickering,Second monitor QG-TB-867596 flickers when docked.,Hardware,Deskside Support,P4
+111,2027-02-24 00:42,Closed,Leila de Vries,Analyst,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PR-629289.,Network,Infrastructure,P3
+112,2027-01-26 04:17,Closed,Farid Subramaniam,Project Manager,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+113,2027-01-27 03:10,Closed,Jonas Albrecht,Coordinator,Toronto,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+114,2027-02-21 01:53,Closed,Claire Petrova,Coordinator,Toronto,Password expired,"I can't sign in, password expired. Device QG-MN-766708.",Access,Service Desk L1,P3
+115,2027-01-26 22:34,Closed,Priya Watanabe,Analyst,Singapore,Phone not syncing mail,Work phone QG-LT-685040 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+116,2027-01-25 22:32,Closed,Hana Tan,Engineer,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-737414 drops the VPN every few minutes.,Network,Service Desk L1,P3
+117,2027-02-18 04:36,Closed,Ravi Petrova,Analyst,Toronto,Tablet screen cracked,Site tablet QG-PH-796954 screen cracked during inspection.,Hardware,Deskside Support,P4
+118,2027-03-10 21:28,Closed,Mei Ling de Vries,Coordinator,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-66188 drops the VPN every few minutes.,Network,Service Desk L1,P3
+119,2027-02-08 03:22,Closed,Tomasz Brandt,Analyst,Hamburg,Docking station not charging,Dock no longer charges QG-LT-278355.,Hardware,Deskside Support,P4
+120,2027-02-23 04:11,Closed,Ravi Tan,Project Manager,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-360737 drops the VPN every few minutes.,Network,Service Desk L1,P3
+121,2027-02-01 21:33,Closed,Claire Nair,Technician,Toronto,Phone not syncing mail,Work phone QG-TB-369353 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+122,2027-02-06 22:41,Closed,Claire Brandt,Engineer,Hamburg,Tablet screen cracked,Site tablet QG-TB-428111 screen cracked during inspection.,Hardware,Deskside Support,P4
+123,2027-02-02 20:07,Closed,Hugo Albrecht,Project Manager,Singapore,Teams camera not working,Camera not detected in Teams on.,Software,Service Desk L1,P3
+124,2027-03-11 23:43,Closed,Aisha Byrne,Project Manager,Singapore,Teams camera not working,Camera not detected in Teams on QG-DT-223513.,Software,Service Desk L1,P3
+125,2027-02-07 03:25,Closed,Oliver Brandt,Specialist,Hamburg,Phone not syncing mail,Work phone QG-LT-842578 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+126,2027-02-08 20:09,Closed,Aisha Marchand,Technician,Hamburg,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+127,2027-03-13 23:34,Closed,Lukas Tremblay,Specialist,Singapore,Password expired,"I can't sign in, password expired. Device QG-DT-234741.",Access,Service Desk L1,P3
+128,2027-01-28 04:33,Closed,Samuel Okonkwo,Engineer,Singapore,Printer jam on 3rd floor,Printer QG-MN-205581 jams on every second page.,Hardware,Deskside Support,P4
+129,2027-03-12 05:29,Closed,Tomasz Albrecht,Project Manager,Singapore,Docking station not charging,Dock no longer charges QG-MN-108109.,Hardware,Deskside Support,P4
+130,2027-02-03 20:05,Closed,Claire Vossberg,Engineer,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-392436 drops the VPN every few minutes.,Network,Service Desk L1,P3
+131,2027-02-17 22:45,Closed,Erik Watanabe,Analyst,Singapore,Teams camera not working,Camera not detected in Teams on QG-MN-329264.,Software,Service Desk L1,P3
+132,2027-01-14 05:29,Closed,Sofia Subramaniam,Coordinator,Toronto,Password expired,"I can't sign in, password expired. Device QG-DT-322512.",Access,Service Desk L1,P3
+133,2027-02-22 01:14,Closed,Tomasz Lund,Specialist,Hamburg,Teams camera not working,Camera not detected in Teams on QG-PR-052553.,Software,Service Desk L1,P3
+134,2027-03-02 05:24,Closed,Pieter Lefebvre,Analyst,Hamburg,Need software installed,Please install the plant reporting tool on QG-PR-954481.,Software,Service Desk L1,P4
+135,2027-03-04 01:34,Closed,Nadia Moretti,Coordinator,Toronto,Tablet screen cracked,Site tablet QG-PH-170110 screen cracked during inspection.,Hardware,Deskside Support,P4
+136,2027-03-05 23:03,Closed,Pieter Novak,Specialist,Hamburg,Monitor flickering,Second monitor flickers when docked.,Hardware,Deskside Support,P4
+137,2027-02-23 21:58,Closed,Daniel Watanabe,Analyst,Hamburg,New starter laptop,Laptop QG-PH-815423 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+138,2027-02-12 02:23,Closed,Anke de Vries,Analyst,Singapore,Monitor flickering,Second monitor QG-DT-463076 flickers when docked.,Hardware,Deskside Support,P4
+139,2027-02-02 05:51,Closed,Marta Tremblay,Analyst,Toronto,Docking station not charging,Dock no longer charges QG-LT-174414.,Hardware,Deskside Support,P4
+140,2027-03-07 00:01,Closed,Chloe Nair,Engineer,Toronto,Need software installed,Please install the plant reporting tool on QG-LT-219511.,Software,Service Desk L1,P4
+141,2027-03-04 05:31,Closed,Pieter Mensah,Coordinator,Hamburg,Need software installed,Please install the plant reporting tool on QG-TB-592240.,Software,Service Desk L1,P4
+142,2027-02-21 05:56,Closed,Erik Petrova,Specialist,Singapore,Phone not syncing mail,Work phone QG-DT-969226 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+143,2027-03-01 21:14,Closed,Lukas de Vries,Coordinator,Hamburg,Docking station not charging,Dock no longer charges QG-LT-331318.,Hardware,Deskside Support,P4
+144,2027-01-18 02:35,Closed,Mei Ling Nair,Specialist,Toronto,Need software installed,Please install the plant reporting tool on QG-PH-024115.,Software,Service Desk L1,P4
+145,2027-01-14 22:50,Closed,Sofia Moretti,Analyst,Singapore,Password expired,"I can't sign in, password expired. Device QG-MN-138732.",Access,Service Desk L1,P3
+146,2027-01-26 00:58,Closed,Marta Okonkwo,Analyst,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-389869 drops the VPN every few minutes.,Network,Service Desk L1,P3
+147,2027-01-23 04:35,Closed,Oliver Albrecht,Coordinator,Hamburg,New starter laptop,Laptop QG-TB-650328 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+148,2027-03-04 03:46,Closed,Ravi Albrecht,Technician,Singapore,Phone not syncing mail,Work phone QG-PH-117416 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+149,2027-01-17 21:00,Closed,Chloe Moretti,Technician,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-656886.,Network,Infrastructure,P3
+150,2027-03-08 05:00,Closed,Mateo de Vries,Specialist,Hamburg,Phone not syncing mail,Work phone QG-DT-625092 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+151,2027-02-13 04:14,Closed,Marta Marchand,Technician,Singapore,Phone not syncing mail,Work phone QG-DT-101875 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+152,2027-02-23 04:37,Closed,Marta Nair,Coordinator,Hamburg,Docking station not charging,Dock no longer charges QG-TB-129725.,Hardware,Deskside Support,P4
+153,2027-01-18 01:17,Closed,Aisha Novak,Analyst,Hamburg,Monitor flickering,Second monitor QG-DT-875766 flickers when docked.,Hardware,Deskside Support,P4
+154,2027-02-18 00:30,Closed,Mei Ling Fortin,Technician,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-987603 drops the VPN every few minutes.,Network,Service Desk L1,P3
+155,2027-03-10 00:19,Closed,Jonas Novak,Analyst,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+156,2027-03-04 03:19,Closed,Daniel Brandt,Analyst,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop drops the VPN every few minutes.,Network,Service Desk L1,P3
+157,2027-01-26 23:35,Closed,Daniel Vossberg,Analyst,Toronto,New starter laptop,Laptop QG-MN-827595 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+158,2027-01-31 01:51,Closed,Jonas de Vries,Analyst,Toronto,Phone not syncing mail,Work phone QG-PR-960476 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+159,2027-02-12 05:38,Closed,Mateo Mensah,Analyst,Toronto,Tablet screen cracked,Site tablet QG-DT-073219 screen cracked during inspection.,Hardware,Deskside Support,P4
+160,2027-03-09 03:18,Closed,Mateo Lefebvre,Coordinator,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop drops the VPN every few minutes.,Network,Service Desk L1,P3
+161,2027-03-08 22:06,Closed,Mei Ling Byrne,Analyst,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-987783.,Application,Platform,P2
+162,2027-02-03 03:02,Closed,Daniel Mensah,Coordinator,Hamburg,Password expired,"I can't sign in, password expired. Device QG-LT-431616.",Access,Service Desk L1,P3
+163,2027-01-29 02:28,Closed,Ingrid Tremblay,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-DT-721850 jams on every second page.,Hardware,Deskside Support,P4
+164,2027-02-19 02:27,Closed,Grace Brandt,Analyst,Hamburg,Printer jam on 3rd floor,Printer QG-LT-977228 jams on every second page.,Hardware,Deskside Support,P4
+165,2027-02-15 22:11,Closed,Chloe Marchand,Coordinator,Hamburg,New starter laptop,Laptop QG-TB-500440 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+166,2027-02-13 22:35,Closed,Oliver Nair,Coordinator,Singapore,Printer jam on 3rd floor,Printer QG-MN-282697 jams on every second page.,Hardware,Deskside Support,P4
+167,2027-01-18 01:11,Closed,Pieter de Vries,Coordinator,Hamburg,Phone not syncing mail,Work phone QG-PH-901597 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+168,2027-01-18 03:37,Closed,Jonas Rahman,Project Manager,Hamburg,New starter laptop,Laptop QG-MN-692751 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+169,2027-02-09 23:10,Closed,Anke Nair,Engineer,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-717594.,Network,Infrastructure,P3
+170,2027-02-02 02:13,Closed,Daniel Marchand,Technician,Hamburg,Phone not syncing mail,Work phone QG-LT-287909 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+171,2027-02-13 21:35,Closed,Grace Nair,Coordinator,Toronto,Password expired,"I can't sign in, password expired. Device QG-MN-630205.",Access,Service Desk L1,P3
+172,2027-01-19 02:32,Closed,Priya Vossberg,Project Manager,Toronto,Password expired,"I can't sign in, password expired. Device.",Access,Service Desk L1,P3
+173,2027-03-05 00:56,Closed,Ravi Haddad,Project Manager,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PR-616780.,Network,Infrastructure,P3
+174,2027-03-03 23:03,Closed,Erik Tan,Specialist,Singapore,Teams camera not working,Camera not detected in Teams on qg-lt-158787.,Software,Service Desk L1,P3
+175,2027-01-23 00:28,Closed,Lukas Petrova,Coordinator,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-285235.,Network,Infrastructure,P3
+176,2027-02-14 20:24,Closed,Lukas Haddad,Coordinator,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-LT-212954.,Application,Platform,P2
+177,2027-01-14 22:46,Closed,Sofia de Vries,Engineer,Hamburg,Monitor flickering,Second monitor QG-PR-426957 flickers when docked.,Hardware,Deskside Support,P4
+178,2027-03-09 05:01,Closed,Aisha Fortin,Analyst,Singapore,Monitor flickering,Second monitor QG-PH-392707 flickers when docked.,Hardware,Deskside Support,P4
+179,2027-01-25 03:52,Closed,Nadia de Vries,Specialist,Hamburg,Teams camera not working,Camera not detected in Teams on QG-MN-548074.,Software,Service Desk L1,P3
+180,2027-03-12 20:48,Closed,Grace Haddad,Engineer,Singapore,New starter laptop,Laptop QG-DT-567112 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+181,2027-01-17 04:25,Closed,Tomasz Petrova,Technician,Toronto,Teams camera not working,Camera not detected in Teams on QG-TB-137165.,Software,Service Desk L1,P3
+182,2027-02-07 01:45,Closed,Jonas Tremblay,Technician,Hamburg,New starter laptop,Laptop QG-LT-880194 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+183,2027-02-06 23:32,Closed,Anke Brandt,Project Manager,Singapore,New starter laptop,Laptop QG-PH-565992 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+184,2027-01-15 03:29,Closed,Grace Kowalski,Specialist,Hamburg,Teams camera not working,Camera not detected in Teams on QG-PH-545170.,Software,Service Desk L1,P3
+185,2027-02-23 03:04,Closed,Nadia Kowalski,Analyst,Toronto,Teams camera not working,Camera not detected in Teams on QG PH 711299.,Software,Service Desk L1,P3
+186,2027-02-20 01:43,Closed,Ingrid Lefebvre,Project Manager,Hamburg,Monitor flickering,Second monitor QG-TB-053170 flickers when docked.,Hardware,Deskside Support,P4
+187,2027-02-12 02:25,Closed,Nadia Watanabe,Coordinator,Singapore,New starter laptop,Laptop QG-PR-726420 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+188,2027-01-22 00:27,Closed,Leila Byrne,Technician,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-MN-675778.,Application,Platform,P2
+189,2027-02-08 02:40,Closed,Jonas Petrova,Engineer,Hamburg,Tablet screen cracked,Site tablet QG-LT-504642 screen cracked during inspection.,Hardware,Deskside Support,P4
+190,2027-02-28 02:40,Closed,Samuel Fortin,Engineer,Hamburg,Need software installed,Please install the plant reporting tool on QG-DT-308029.,Software,Service Desk L1,P4
+191,2027-02-17 22:40,Closed,Jonas Rahman,Analyst,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-269988.,Network,Infrastructure,P3
+192,2027-02-09 00:25,Closed,Nadia Lund,Project Manager,Singapore,New starter laptop,Laptop QG-DT-534783 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+193,2027-03-04 04:36,Closed,Hana Tremblay,Technician,Singapore,Tablet screen cracked,Site tablet QG-PH-695482 screen cracked during inspection.,Hardware,Deskside Support,P4
+194,2027-02-24 02:52,Closed,Lukas Tan,Specialist,Singapore,Monitor flickering,Second monitor flickers when docked.,Hardware,Deskside Support,P4
+195,2027-02-12 01:26,Closed,Daniel Mensah,Coordinator,Toronto,Password expired,"I can't sign in, password expired. Device QG-DT-985425.",Access,Service Desk L1,P3
+196,2027-03-02 00:54,Closed,Erik Marchand,Specialist,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-241165.,Application,Platform,P2
+197,2027-03-14 03:38,Closed,Mei Ling de Vries,Coordinator,Singapore,Need software installed,Please install the plant reporting tool on.,Software,Service Desk L1,P4
+198,2027-02-05 04:53,Closed,Claire Vossberg,Project Manager,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PH-735399.,Network,Infrastructure,P3
+199,2027-01-25 04:44,Closed,Erik Watanabe,Engineer,Singapore,Password expired,"I can't sign in, password expired. Device QG-TB-407701.",Access,Service Desk L1,P3
+200,2027-01-14 20:55,Closed,Tomasz Petrova,Specialist,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-308168.,Application,Platform,P2
+201,2027-02-05 21:51,Closed,Samuel Albrecht,Coordinator,Hamburg,New starter laptop,Laptop QG-PH-158383 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+202,2027-01-31 04:59,Closed,Kenji Petrova,Engineer,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-951160 drops the VPN every few minutes.,Network,Service Desk L1,P3
+203,2027-02-13 20:37,Closed,Chloe Tremblay,Project Manager,Singapore,Password expired,"I can't sign in, password expired. Device.",Access,Service Desk L1,P3
+204,2027-03-07 22:20,Closed,Mateo Tan,Specialist,Toronto,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+205,2027-01-29 21:33,Closed,Ravi Mensah,Coordinator,Singapore,Password expired,"I can't sign in, password expired. Device QG-LT-381186.",Access,Service Desk L1,P3
+206,2027-01-28 04:34,Closed,Anke Lefebvre,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG MN 683678 drops the VPN every few minutes.,Network,Service Desk L1,P3
+207,2027-02-12 22:55,Closed,Erik Tan,Project Manager,Hamburg,New starter laptop,Laptop qg-dt-483837 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+208,2027-01-18 00:18,Closed,Sofia Okonkwo,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-949701 drops the VPN every few minutes.,Network,Service Desk L1,P3
+209,2027-02-26 00:14,Closed,Anke Haddad,Coordinator,Singapore,Monitor flickering,Second monitor QG-PH-426282 flickers when docked.,Hardware,Deskside Support,P4
+210,2027-02-01 23:18,Closed,Ingrid Lund,Specialist,Hamburg,Phone not syncing mail,Work phone QG-DT-038970 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+211,2027-01-30 20:06,Closed,Claire Tremblay,Project Manager,Hamburg,Docking station not charging,Dock no longer charges QG-PH-125190.,Hardware,Deskside Support,P4
+212,2027-01-23 21:35,Closed,Erik Novak,Analyst,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-063550.,Application,Platform,P2
+213,2027-01-24 20:37,Closed,Erik Moretti,Specialist,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-623571.,Application,Platform,P2
+214,2027-01-19 02:08,Closed,Leila Lefebvre,Engineer,Toronto,Teams camera not working,Camera not detected in Teams on QG-TB-058025.,Software,Service Desk L1,P3
+215,2027-02-28 20:22,Closed,Marta Watanabe,Specialist,Toronto,Need software installed,Please install the plant reporting tool on QG-LT-364916.,Software,Service Desk L1,P4
+216,2027-02-22 20:42,Closed,Lukas Rahman,Technician,Singapore,Teams camera not working,Camera not detected in Teams on QG-TB-173607.,Software,Service Desk L1,P3
+217,2027-02-25 03:37,Closed,Mei Ling Byrne,Technician,Singapore,New starter laptop,Laptop QG-PR-485690 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+218,2027-01-14 21:38,Closed,Tomasz Tremblay,Project Manager,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-345171 drops the VPN every few minutes.,Network,Service Desk L1,P3
+219,2027-01-25 21:06,Closed,Oliver Byrne,Project Manager,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-05514.,Network,Infrastructure,P3
+220,2027-03-08 20:16,Closed,Nadia Vossberg,Technician,Toronto,Phone not syncing mail,Work phone QG-MN-398089 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+221,2027-03-10 02:33,Closed,Pieter Rahman,Specialist,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-MN-377341 drops the VPN every few minutes.,Network,Service Desk L1,P3
+222,2027-01-14 23:46,Closed,Erik Vossberg,Specialist,Hamburg,Need software installed,Please install the plant reporting tool on QG-DT-157925.,Software,Service Desk L1,P4
+223,2027-03-10 21:54,Closed,Lukas de Vries,Coordinator,Singapore,New starter laptop,Laptop for new starter next Monday needs setting up.,Request,Deskside Support,P4
+224,2027-03-08 02:55,Closed,Sofia Novak,Coordinator,Singapore,Need software installed,Please install the plant reporting tool on QG-DT-134868.,Software,Service Desk L1,P4
+225,2027-02-10 05:44,Closed,Oliver Nair,Analyst,Singapore,Docking station not charging,Dock no longer charges QG-TB-932645.,Hardware,Deskside Support,P4
+226,2027-03-12 01:13,Closed,Marta Nair,Engineer,Singapore,Tablet screen cracked,Site tablet QG-PH-529361 screen cracked during inspection.,Hardware,Deskside Support,P4
+227,2027-02-08 02:13,Closed,Grace Rahman,Analyst,Singapore,Password expired,"I can't sign in, password expired. Device QG-LT-583935.",Access,Service Desk L1,P3
+228,2027-01-30 05:03,Closed,Ingrid Vossberg,Project Manager,Toronto,Printer jam on 3rd floor,Printer QG-MN-276016 jams on every second page.,Hardware,Deskside Support,P4
+229,2027-01-23 01:28,Closed,Hana Tremblay,Specialist,Hamburg,Password expired,"I can't sign in, password expired. Device QG-MN-840882.",Access,Service Desk L1,P3
+230,2027-01-29 04:09,Closed,Samuel Mensah,Engineer,Singapore,Monitor flickering,Second monitor QG-DT-453969 flickers when docked.,Hardware,Deskside Support,P4
+231,2027-01-27 21:31,Closed,Ravi Tan,Engineer,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-370789.,Application,Platform,P2
+232,2027-02-01 02:29,Closed,Erik Albrecht,Technician,Toronto,Tablet screen cracked,Site tablet QG-DT-728816 screen cracked during inspection.,Hardware,Deskside Support,P4
+233,2027-01-19 05:03,Closed,Ravi Haddad,Specialist,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+234,2027-03-10 21:49,Closed,Grace Petrova,Engineer,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-230841 drops the VPN every few minutes.,Network,Service Desk L1,P3
+235,2027-02-10 04:57,Closed,Leila Vossberg,Specialist,Toronto,Docking station not charging,Dock no longer charges QG-LT-596825.,Hardware,Deskside Support,P4
+236,2027-02-05 22:49,Closed,Ravi Mensah,Analyst,Hamburg,Teams camera not working,Camera not detected in Teams on QG-PH-651115.,Software,Service Desk L1,P3
+237,2027-01-22 01:20,Closed,Erik Subramaniam,Coordinator,Hamburg,Need software installed,Please install the plant reporting tool on QG-DT-956820.,Software,Service Desk L1,P4
+238,2027-02-22 03:41,Closed,Claire de Vries,Coordinator,Singapore,Printer jam on 3rd floor,Printer QG-PR-570418 jams on every second page.,Hardware,Deskside Support,P4
+239,2027-01-30 03:42,Closed,Sofia Tremblay,Analyst,Singapore,Phone not syncing mail,Work phone QG-MN-215636 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+240,2027-02-12 23:59,Closed,Oliver Haddad,Coordinator,Hamburg,Teams camera not working,Camera not detected in Teams on QG-LT-963158.,Software,Service Desk L1,P3
+241,2027-02-16 00:37,Closed,Mateo Marchand,Specialist,Singapore,Phone not syncing mail,Work phone stopped syncing Outlook.,Mobile,Service Desk L1,P3
+242,2027-02-02 22:23,Closed,Pieter Subramaniam,Specialist,Singapore,New starter laptop,Laptop QG LT 516017 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+243,2027-03-03 05:55,Closed,Claire Moretti,Technician,Hamburg,Tablet screen cracked,Site tablet QG-PR-141881 screen cracked during inspection.,Hardware,Deskside Support,P4
+244,2027-02-28 23:43,Closed,Nadia Vossberg,Analyst,Hamburg,Phone not syncing mail,Work phone QG-PR-097844 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+245,2027-02-19 01:30,Closed,Nadia Nair,Engineer,Toronto,Teams camera not working,Camera not detected in Teams on QG-PH-726613.,Software,Service Desk L1,P3
+246,2027-01-13 23:25,Closed,Samuel Mensah,Analyst,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-869920.,Application,Platform,P2
+247,2027-02-06 04:56,Closed,Kenji Mensah,Coordinator,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-119270 drops the VPN every few minutes.,Network,Service Desk L1,P3
+248,2027-01-26 22:02,Closed,Grace Okonkwo,Analyst,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-DT-996431.,Application,Platform,P2
+249,2027-02-09 20:27,Closed,Leila de Vries,Technician,Hamburg,Docking station not charging,Dock no longer charges QG-PR-351802.,Hardware,Deskside Support,P4
+250,2027-02-18 20:21,Closed,Daniel Novak,Engineer,Singapore,Password expired,"I can't sign in, password expired. Device QG-LT-920443.",Access,Service Desk L1,P3
+251,2027-02-19 22:21,Closed,Ravi Fortin,Engineer,Hamburg,Password expired,"I can't sign in, password expired. Device QG-TB-740260.",Access,Service Desk L1,P3
+252,2027-03-01 21:40,Closed,Priya Rahman,Technician,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-PR-114262 drops the VPN every few minutes.,Network,Service Desk L1,P3
+253,2027-01-26 20:01,Closed,Jonas Lund,Analyst,Toronto,New starter laptop,Laptop QG-LT-045309 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+254,2027-02-28 02:35,Closed,Erik Nair,Analyst,Hamburg,Password expired,"I can't sign in, password expired. Device.",Access,Service Desk L1,P3
+255,2027-02-14 21:00,Closed,Priya Brandt,Engineer,Toronto,Tablet screen cracked,Site tablet QG-MN-601769 screen cracked during inspection.,Hardware,Deskside Support,P4
+256,2027-03-10 02:36,Closed,Mateo Moretti,Specialist,Hamburg,Docking station not charging,Dock no longer charges QG-PH-498414.,Hardware,Deskside Support,P4
+257,2027-01-29 00:42,Closed,Anke Kowalski,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-DT-482112 jams on every second page.,Hardware,Deskside Support,P4
+258,2027-02-10 21:18,Closed,Lukas Subramaniam,Project Manager,Hamburg,Monitor flickering,Second monitor QG-MN-350535 flickers when docked.,Hardware,Deskside Support,P4
+259,2027-02-14 20:13,Closed,Pieter Moretti,Analyst,Singapore,Password expired,"I can't sign in, password expired. Device QG-TB-149172.",Access,Service Desk L1,P3
+260,2027-02-17 05:10,Closed,Nadia Tan,Coordinator,Singapore,Tablet screen cracked,Site tablet QG-DT-431224 screen cracked during inspection.,Hardware,Deskside Support,P4
+261,2027-02-08 00:14,Closed,Lukas Brandt,Coordinator,Hamburg,Monitor flickering,Second monitor QG-PH-247594 flickers when docked.,Hardware,Deskside Support,P4
+262,2027-02-24 23:29,Closed,Leila Albrecht,Specialist,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-MN-854180.,Application,Platform,P2
+263,2027-03-03 05:06,Closed,Hugo Tan,Specialist,Toronto,Docking station not charging,Dock no longer charges QG-PH-528996.,Hardware,Deskside Support,P4
+264,2027-02-01 21:41,Closed,Priya Kowalski,Technician,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-718407 drops the VPN every few minutes.,Network,Service Desk L1,P3
+265,2027-02-26 05:40,Closed,Aisha Vossberg,Analyst,Hamburg,Teams camera not working,Camera not detected in Teams on.,Software,Service Desk L1,P3
+266,2027-01-27 20:41,Closed,Marta de Vries,Engineer,Toronto,Need software installed,Please install the plant reporting tool on QG-DT-620922.,Software,Service Desk L1,P4
+267,2027-03-03 04:12,Closed,Leila Okonkwo,Analyst,Toronto,Monitor flickering,Second monitor QG-DT-995533 flickers when docked.,Hardware,Deskside Support,P4
+268,2027-01-28 01:38,Closed,Nadia Lefebvre,Analyst,Singapore,New starter laptop,Laptop QG-PH-356681 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+269,2027-03-14 02:29,Closed,Chloe Marchand,Engineer,Hamburg,Teams camera not working,Camera not detected in Teams on QG-TB-471671.,Software,Service Desk L1,P3
+270,2027-02-26 22:30,Closed,Mateo Subramaniam,Project Manager,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-106538.,Application,Platform,P2
+271,2027-03-06 05:04,Closed,Mei Ling Marchand,Technician,Toronto,Docking station not charging,Dock no longer charges QG-PH-793478.,Hardware,Deskside Support,P4
+272,2027-01-15 01:27,Closed,Leila Kowalski,Engineer,Hamburg,Teams camera not working,Camera not detected in Teams on QG-MN-178735.,Software,Service Desk L1,P3
+273,2027-02-21 22:58,Closed,Kenji Albrecht,Coordinator,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-TB-055834.,Application,Platform,P2
+274,2027-03-11 00:49,Closed,Marta Rahman,Engineer,Hamburg,Password expired,"I can't sign in, password expired. Device QG-MN-580143.",Access,Service Desk L1,P3
+275,2027-02-07 05:34,Closed,Mateo Rahman,Technician,Hamburg,Monitor flickering,Second monitor QG-LT-928516 flickers when docked.,Hardware,Deskside Support,P4
+276,2027-03-06 02:12,Closed,Lukas Tremblay,Engineer,Singapore,Tablet screen cracked,Site tablet QG-PH-519599 screen cracked during inspection.,Hardware,Deskside Support,P4
+277,2027-03-02 02:55,Closed,Aisha Kowalski,Coordinator,Hamburg,Need software installed,Please install the plant reporting tool on QG-PR-359968.,Software,Service Desk L1,P4
+278,2027-02-10 02:11,Closed,Nadia Tremblay,Analyst,Toronto,Need software installed,Please install the plant reporting tool on QG-LT-618213.,Software,Service Desk L1,P4
+279,2027-03-12 01:30,Closed,Hugo Tremblay,Project Manager,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-560977 drops the VPN every few minutes.,Network,Service Desk L1,P3
+280,2027-02-06 05:48,Closed,Claire Novak,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-PH-895165 jams on every second page.,Hardware,Deskside Support,P4
+281,2027-03-08 00:27,Closed,Marta Novak,Project Manager,Singapore,Password expired,"I can't sign in, password expired. Device.",Access,Service Desk L1,P3
+282,2027-01-20 05:50,Closed,Chloe Tan,Analyst,Toronto,Need software installed,Please install the plant reporting tool on QG-MN-273469.,Software,Service Desk L1,P4
+283,2027-02-22 01:51,Closed,Daniel Okonkwo,Specialist,Singapore,Tablet screen cracked,Site tablet QG-PH-409192 screen cracked during inspection.,Hardware,Deskside Support,P4
+284,2027-02-11 00:18,Closed,Nadia Lund,Technician,Hamburg,Tablet screen cracked,Site tablet QG-PH-271991 screen cracked during inspection.,Hardware,Deskside Support,P4
+285,2027-01-18 03:53,Closed,Erik Rahman,Technician,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-MN-467229.,Application,Platform,P2
+286,2027-02-24 20:19,Closed,Jonas Rahman,Technician,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-407810 drops the VPN every few minutes.,Network,Service Desk L1,P3
+287,2027-02-07 04:25,Closed,Anke Okonkwo,Technician,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-662650.,Network,Infrastructure,P3
+288,2027-01-29 03:26,Closed,Hana Petrova,Analyst,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+289,2027-02-04 05:13,Closed,Ingrid Watanabe,Engineer,Hamburg,Password expired,"I can't sign in, password expired. Device qg-mn-621224.",Access,Service Desk L1,P3
+290,2027-03-04 04:57,Closed,Kenji Lefebvre,Analyst,Singapore,Docking station not charging,Dock no longer charges QG-TB-546323.,Hardware,Deskside Support,P4
+291,2027-03-13 22:08,Closed,Marta Rahman,Analyst,Singapore,Docking station not charging,Dock no longer charges QG-PR-205524.,Hardware,Deskside Support,P4
+292,2027-03-09 05:07,Closed,Nadia Tremblay,Technician,Toronto,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+293,2027-03-12 03:18,Closed,Claire Watanabe,Coordinator,Singapore,New starter laptop,Laptop QG-TB-883602 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+294,2027-01-30 05:16,Closed,Priya Subramaniam,Technician,Singapore,Tablet screen cracked,Site tablet QG-DT-770853 screen cracked during inspection.,Hardware,Deskside Support,P4
+295,2027-03-14 05:12,Closed,Claire Petrova,Project Manager,Toronto,New starter laptop,Laptop QG-MN-312737 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+296,2027-02-09 03:33,Closed,Lukas Novak,Coordinator,Singapore,Phone not syncing mail,Work phone stopped syncing Outlook.,Mobile,Service Desk L1,P3
+297,2027-03-13 22:22,Closed,Hana Haddad,Coordinator,Toronto,Tablet screen cracked,Site tablet QG-DT-127770 screen cracked during inspection.,Hardware,Deskside Support,P4
+298,2027-01-28 04:30,Closed,Nadia Brandt,Specialist,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on.,Network,Infrastructure,P3
+299,2027-02-27 21:43,Closed,Aisha de Vries,Coordinator,Singapore,Tablet screen cracked,Site tablet QG-TB-101791 screen cracked during inspection.,Hardware,Deskside Support,P4
+300,2027-02-01 23:56,Closed,Jonas Nair,Specialist,Singapore,Printer jam on 3rd floor,Printer QG-DT-649268 jams on every second page.,Hardware,Deskside Support,P4
+301,2027-03-11 00:57,Closed,Sofia Lund,Coordinator,Hamburg,Password expired,"I can't sign in, password expired. Device QG-TB-73425.",Access,Service Desk L1,P3
+302,2027-01-27 21:06,Closed,Tomasz Rahman,Analyst,Singapore,Need software installed,Please install the plant reporting tool on QG-PH-709105.,Software,Service Desk L1,P4
+303,2027-01-28 03:47,Closed,Daniel Mensah,Coordinator,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-MN-158512 drops the VPN every few minutes.,Network,Service Desk L1,P3
+304,2027-03-05 23:55,Closed,Claire Lund,Specialist,Singapore,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+305,2027-01-18 01:50,Closed,Kenji Marchand,Technician,Hamburg,Printer jam on 3rd floor,Printer jams on every second page.,Hardware,Deskside Support,P4
+306,2027-02-27 03:19,Closed,Daniel Novak,Specialist,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+307,2027-02-28 20:06,Closed,Erik Subramaniam,Coordinator,Toronto,Need software installed,Please install the plant reporting tool on.,Software,Service Desk L1,P4
+308,2027-01-23 20:14,Closed,Hugo Nair,Analyst,Hamburg,Monitor flickering,Second monitor QG-PR-534980 flickers when docked.,Hardware,Deskside Support,P4
+309,2027-02-04 02:30,Closed,Grace Petrova,Coordinator,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-MN-519250.,Network,Infrastructure,P3
+310,2027-01-21 04:46,Closed,Jonas Moretti,Engineer,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-LT-757526.,Network,Infrastructure,P3
+311,2027-01-18 22:03,Closed,Anke Tan,Engineer,Toronto,Password expired,"I can't sign in, password expired. Device QG-PR-355683.",Access,Service Desk L1,P3
+312,2027-01-21 21:51,Closed,Oliver Petrova,Specialist,Singapore,Password expired,"I can't sign in, password expired. Device QG-DT-897631.",Access,Service Desk L1,P3
+313,2027-02-26 20:37,Closed,Aisha Albrecht,Coordinator,Toronto,Monitor flickering,Second monitor flickers when docked.,Hardware,Deskside Support,P4
+314,2027-02-07 04:34,Closed,Sofia Okonkwo,Coordinator,Toronto,New starter laptop,Laptop QG-DT-664828 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+315,2027-03-08 03:46,Closed,Tomasz Okonkwo,Coordinator,Singapore,Password expired,"I can't sign in, password expired. Device QG-DT-204811.",Access,Service Desk L1,P3
+316,2027-03-10 20:15,Closed,Priya Petrova,Technician,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-027984 drops the VPN every few minutes.,Network,Service Desk L1,P3
+317,2027-02-22 20:46,Closed,Hana Byrne,Analyst,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-LT-410284.,Network,Infrastructure,P3
+318,2027-02-09 01:28,Closed,Farid Lund,Project Manager,Singapore,Monitor flickering,Second monitor QG-PH-820709 flickers when docked.,Hardware,Deskside Support,P4
+319,2027-01-22 03:18,Closed,Aisha Lund,Technician,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop drops the VPN every few minutes.,Network,Service Desk L1,P3
+320,2027-02-07 21:48,Closed,Leila de Vries,Engineer,Hamburg,Printer jam on 3rd floor,Printer QG-DT-558153 jams on every second page.,Hardware,Deskside Support,P4
+321,2027-02-05 23:42,Closed,Priya Haddad,Specialist,Toronto,New starter laptop,Laptop QG-MN-832920 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+322,2027-01-29 04:39,Closed,Kenji Nair,Specialist,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+323,2027-01-16 21:18,Closed,Hana Petrova,Technician,Toronto,Printer jam on 3rd floor,Printer QG-DT-664950 jams on every second page.,Hardware,Deskside Support,P4
+324,2027-03-11 05:50,Closed,Hugo Fortin,Technician,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-DT-566983.,Network,Infrastructure,P3
+325,2027-02-07 02:37,Closed,Claire Novak,Coordinator,Singapore,New starter laptop,Laptop QG-LT-654975 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+326,2027-03-06 23:14,Closed,Farid Vossberg,Technician,Singapore,Monitor flickering,Second monitor QG-LT-016358 flickers when docked.,Hardware,Deskside Support,P4
+327,2027-01-20 01:54,Closed,Ingrid Brandt,Technician,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-103650 drops the VPN every few minutes.,Network,Service Desk L1,P3
+328,2027-02-07 22:14,Closed,Claire Byrne,Specialist,Singapore,Monitor flickering,Second monitor QG-PR-044911 flickers when docked.,Hardware,Deskside Support,P4
+329,2027-03-07 22:48,Closed,Hugo Albrecht,Project Manager,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-081148 drops the VPN every few minutes.,Network,Service Desk L1,P3
+330,2027-02-24 20:27,Closed,Chloe Lund,Coordinator,Singapore,New starter laptop,Laptop QG-TB-513032 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+331,2027-01-22 04:59,Closed,Mateo Mensah,Coordinator,Singapore,Phone not syncing mail,Work phone QG-MN-954940 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+332,2027-02-04 20:42,Closed,Mei Ling Kowalski,Coordinator,Singapore,Docking station not charging,Dock no longer charges QG-LT-572375.,Hardware,Deskside Support,P4
+333,2027-03-08 00:35,Closed,Priya Moretti,Specialist,Hamburg,Tablet screen cracked,Site tablet QG-TB-28828 screen cracked during inspection.,Hardware,Deskside Support,P4
+334,2027-02-19 23:35,Closed,Hana Haddad,Engineer,Toronto,Docking station not charging,Dock no longer charges QG-PH-602820.,Hardware,Deskside Support,P4
+335,2027-02-11 22:16,Closed,Hugo Mensah,Coordinator,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-942334.,Application,Platform,P2
+336,2027-02-23 04:51,Closed,Ravi Rahman,Project Manager,Hamburg,Phone not syncing mail,Work phone QG-TB-342981 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+337,2027-01-16 05:07,Closed,Chloe Vossberg,Specialist,Hamburg,Phone not syncing mail,Work phone QG-MN-919978 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+338,2027-01-25 04:08,Closed,Hana Lefebvre,Analyst,Hamburg,New starter laptop,Laptop QG-DT-809701 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+339,2027-03-11 21:40,Closed,Aisha Mensah,Technician,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-470076.,Application,Platform,P2
+340,2027-02-03 20:54,Closed,Chloe Mensah,Project Manager,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-MN-202560.,Network,Infrastructure,P3
+341,2027-02-11 02:32,Closed,Hugo Nair,Technician,Hamburg,Password expired,"I can't sign in, password expired. Device QG-DT-437161.",Access,Service Desk L1,P3
+342,2027-01-29 03:34,Closed,Grace Nair,Specialist,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop drops the VPN every few minutes.,Network,Service Desk L1,P3
+343,2027-01-29 00:37,Closed,Hana Okonkwo,Project Manager,Toronto,Phone not syncing mail,Work phone QG-DT-067634 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+344,2027-01-19 04:51,Closed,Claire Subramaniam,Engineer,Hamburg,Tablet screen cracked,Site tablet QG-PH-614129 screen cracked during inspection.,Hardware,Deskside Support,P4
+345,2027-02-25 22:44,Closed,Hugo Haddad,Project Manager,Singapore,Phone not syncing mail,Work phone QG-PH-628390 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+346,2027-03-06 21:16,Closed,Hana de Vries,Specialist,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+347,2027-02-19 23:22,Closed,Pieter Lefebvre,Project Manager,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PH-024779.,Network,Infrastructure,P3
+348,2027-02-24 23:44,Closed,Mateo Novak,Coordinator,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-963079 drops the VPN every few minutes.,Network,Service Desk L1,P3
+349,2027-01-20 04:07,Closed,Ingrid Brandt,Analyst,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-630513 drops the VPN every few minutes.,Network,Service Desk L1,P3
+350,2027-03-07 00:53,Closed,Leila Tremblay,Specialist,Hamburg,Printer jam on 3rd floor,Printer QG-LT-020123 jams on every second page.,Hardware,Deskside Support,P4
+351,2027-01-14 01:53,Closed,Marta Mensah,Technician,Toronto,Need software installed,Please install the plant reporting tool on QG-DT-659792.,Software,Service Desk L1,P4
+352,2027-03-14 00:44,Closed,Marta Albrecht,Project Manager,Hamburg,Printer jam on 3rd floor,Printer qg-pr-170204 jams on every second page.,Hardware,Deskside Support,P4
+353,2027-01-14 22:44,Closed,Hugo Haddad,Engineer,Singapore,Teams camera not working,Camera not detected in Teams on QG-LT-496692.,Software,Service Desk L1,P3
+354,2027-01-13 22:02,Closed,Erik de Vries,Coordinator,Singapore,New starter laptop,Laptop QG-PR-187581 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+355,2027-03-01 05:08,Closed,Hana Tan,Analyst,Singapore,Tablet screen cracked,Site tablet QG-MN-625148 screen cracked during inspection.,Hardware,Deskside Support,P4
+356,2027-02-06 20:07,Closed,Kenji Brandt,Project Manager,Hamburg,Monitor flickering,Second monitor QG-MN-825760 flickers when docked.,Hardware,Deskside Support,P4
+357,2027-02-28 22:42,Closed,Farid Byrne,Specialist,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-673192 drops the VPN every few minutes.,Network,Service Desk L1,P3
+358,2027-02-22 03:07,Closed,Mateo Byrne,Project Manager,Toronto,New starter laptop,Laptop QG-MN-491982 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+359,2027-02-15 05:04,Closed,Tomasz Vossberg,Technician,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-019004 drops the VPN every few minutes.,Network,Service Desk L1,P3
+360,2027-01-19 01:01,Closed,Tomasz Subramaniam,Technician,Toronto,Printer jam on 3rd floor,Printer QG-DT-855082 jams on every second page.,Hardware,Deskside Support,P4
+361,2027-02-28 01:11,Closed,Hugo Petrova,Coordinator,Singapore,Password expired,"I can't sign in, password expired. Device QG-DT-852425.",Access,Service Desk L1,P3
+362,2027-01-30 02:45,Closed,Lukas Fortin,Coordinator,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on.,Network,Infrastructure,P3
+363,2027-01-23 03:02,Closed,Grace Mensah,Coordinator,Toronto,Monitor flickering,Second monitor QG TB 673112 flickers when docked.,Hardware,Deskside Support,P4
+364,2027-01-30 20:50,Closed,Kenji Tremblay,Technician,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-193170 drops the VPN every few minutes.,Network,Service Desk L1,P3
+365,2027-01-20 03:17,Closed,Leila Kowalski,Analyst,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-MN-211193 drops the VPN every few minutes.,Network,Service Desk L1,P3
+366,2027-02-09 20:42,Closed,Ravi Novak,Project Manager,Singapore,Teams camera not working,Camera not detected in Teams on QG-PH-591428.,Software,Service Desk L1,P3
+367,2027-01-31 22:21,Closed,Ravi Brandt,Coordinator,Hamburg,Teams camera not working,Camera not detected in Teams on QG-LT-533520.,Software,Service Desk L1,P3
+368,2027-02-12 02:20,Closed,Chloe Haddad,Coordinator,Toronto,Need software installed,Please install the plant reporting tool on QG-LT-418421.,Software,Service Desk L1,P4
+369,2027-01-31 23:53,Closed,Pieter Tremblay,Engineer,Hamburg,Tablet screen cracked,Site tablet QG-PH-944058 screen cracked during inspection.,Hardware,Deskside Support,P4
+370,2027-03-10 05:50,Closed,Oliver Subramaniam,Project Manager,Toronto,Tablet screen cracked,Site tablet QG-MN-813566 screen cracked during inspection.,Hardware,Deskside Support,P4
+371,2027-03-02 04:40,Closed,Farid Lund,Engineer,Hamburg,Phone not syncing mail,Work phone QG-PR-994646 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+372,2027-02-10 03:53,Closed,Samuel Petrova,Technician,Singapore,Teams camera not working,Camera not detected in Teams on.,Software,Service Desk L1,P3
+373,2027-02-09 04:13,Closed,Grace Nair,Project Manager,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-PR-018364 drops the VPN every few minutes.,Network,Service Desk L1,P3
+374,2027-02-24 22:38,Closed,Sofia Marchand,Project Manager,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop qg-lt-448129 drops the VPN every few minutes.,Network,Service Desk L1,P3
+375,2027-01-25 02:45,Closed,Priya Nair,Specialist,Toronto,Phone not syncing mail,Work phone QG-DT-957977 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+376,2027-03-12 21:03,Closed,Hugo Novak,Engineer,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-MN-753088.,Network,Infrastructure,P3
+377,2027-02-11 03:35,Closed,Mei Ling Kowalski,Analyst,Singapore,New starter laptop,Laptop QG-PH-465288 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+378,2027-03-13 01:34,Closed,Farid Kowalski,Engineer,Hamburg,Tablet screen cracked,Site tablet QG-PR-686052 screen cracked during inspection.,Hardware,Deskside Support,P4
+379,2027-02-03 03:44,Closed,Ingrid Tan,Analyst,Hamburg,Printer jam on 3rd floor,Printer QG-PH-650034 jams on every second page.,Hardware,Deskside Support,P4
+380,2027-01-26 23:22,Closed,Ravi Nair,Analyst,Toronto,Docking station not charging,Dock no longer charges QG MN 510296.,Hardware,Deskside Support,P4
+381,2027-01-14 05:25,Closed,Hana Fortin,Specialist,Hamburg,Monitor flickering,Second monitor flickers when docked.,Hardware,Deskside Support,P4
+382,2027-02-10 23:34,Closed,Marta Vossberg,Analyst,Toronto,Docking station not charging,Dock no longer charges QG-MN-134243.,Hardware,Deskside Support,P4
+383,2027-01-27 20:20,Closed,Marta Novak,Technician,Toronto,Tablet screen cracked,Site tablet QG-MN-301829 screen cracked during inspection.,Hardware,Deskside Support,P4
+384,2027-02-10 23:41,Closed,Pieter Albrecht,Coordinator,Singapore,Need software installed,Please install the plant reporting tool on QG-PR-096268.,Software,Service Desk L1,P4
+385,2027-03-09 02:56,Closed,Chloe Vossberg,Specialist,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-DT-693011.,Application,Platform,P2
+386,2027-03-11 04:34,Closed,Ravi Kowalski,Technician,Singapore,Phone not syncing mail,Work phone QG-TB-289837 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+387,2027-03-08 22:31,Closed,Marta Moretti,Technician,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-MN-815527 drops the VPN every few minutes.,Network,Service Desk L1,P3
+388,2027-01-16 02:23,Closed,Kenji Marchand,Technician,Singapore,New starter laptop,Laptop QG-DT-349542 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+389,2027-03-12 23:03,Closed,Lukas Lefebvre,Specialist,Singapore,Docking station not charging,Dock no longer charges.,Hardware,Deskside Support,P4
+390,2027-02-27 02:48,Closed,Priya Tan,Analyst,Toronto,New starter laptop,Laptop QG-PR-271334 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+391,2027-01-16 05:34,Closed,Leila Haddad,Specialist,Toronto,Phone not syncing mail,Work phone QG-PH-796352 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+392,2027-01-28 02:00,Closed,Daniel Novak,Analyst,Toronto,Phone not syncing mail,Work phone QG-LT-651458 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+393,2027-03-13 05:15,Closed,Leila Mensah,Technician,Hamburg,Printer jam on 3rd floor,Printer QG-TB-271359 jams on every second page.,Hardware,Deskside Support,P4
+394,2027-03-06 22:15,Closed,Nadia Watanabe,Project Manager,Hamburg,Phone not syncing mail,Work phone QG-MN-183056 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+395,2027-03-03 20:11,Closed,Nadia Fortin,Coordinator,Toronto,Tablet screen cracked,Site tablet QG-PH-158599 screen cracked during inspection.,Hardware,Deskside Support,P4
+396,2027-01-31 20:08,Closed,Mateo Brandt,Coordinator,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-772227.,Application,Platform,P2
+397,2027-03-09 01:19,Closed,Grace de Vries,Analyst,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-DT-852157 drops the VPN every few minutes.,Network,Service Desk L1,P3
+398,2027-02-17 22:08,Closed,Hana Okonkwo,Coordinator,Toronto,Printer jam on 3rd floor,Printer QG-DT-312832 jams on every second page.,Hardware,Deskside Support,P4
+399,2027-01-22 21:43,Closed,Aisha Albrecht,Engineer,Singapore,Printer jam on 3rd floor,Printer QG-MN-051032 jams on every second page.,Hardware,Deskside Support,P4
+400,2027-01-14 03:40,Closed,Hugo Vossberg,Engineer,Hamburg,Teams camera not working,Camera not detected in Teams on QG-PR-587999.,Software,Service Desk L1,P3
+401,2027-02-17 00:09,Closed,Tomasz Lefebvre,Engineer,Toronto,New starter laptop,Laptop QG-MN-812809 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+402,2027-02-26 04:53,Closed,Jonas Fortin,Coordinator,Hamburg,New starter laptop,Laptop QG-DT-716214 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+403,2027-03-04 05:19,Closed,Chloe de Vries,Specialist,Hamburg,Password expired,"I can't sign in, password expired. Device QG-MN-760936.",Access,Service Desk L1,P3
+404,2027-03-04 04:24,Closed,Claire Haddad,Project Manager,Singapore,Password expired,"I can't sign in, password expired. Device QG-PH-517095.",Access,Service Desk L1,P3
+405,2027-02-15 02:49,Closed,Kenji Subramaniam,Technician,Singapore,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-05108.,Application,Platform,P2
+406,2027-01-15 22:57,Closed,Hana de Vries,Engineer,Singapore,New starter laptop,Laptop QG-MN-792474 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+407,2027-02-23 01:32,Closed,Chloe Fortin,Coordinator,Toronto,Need software installed,Please install the plant reporting tool on QG-TB-892276.,Software,Service Desk L1,P4
+408,2027-02-17 21:47,Closed,Lukas Brandt,Analyst,Toronto,New starter laptop,Laptop QG-PH-708491 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+409,2027-02-22 01:08,Closed,Pieter Petrova,Engineer,Toronto,Phone not syncing mail,Work phone QG-PH-078591 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+410,2027-02-11 02:09,Closed,Ingrid Fortin,Analyst,Hamburg,Need software installed,Please install the plant reporting tool on QG-PH-290117.,Software,Service Desk L1,P4
+411,2027-01-28 20:13,Closed,Ravi Moretti,Specialist,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-668916.,Network,Infrastructure,P3
+412,2027-01-16 23:38,Closed,Tomasz Vossberg,Specialist,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-TB-147283.,Application,Platform,P2
+413,2027-02-03 05:56,Closed,Nadia Byrne,Analyst,Singapore,Phone not syncing mail,Work phone stopped syncing Outlook.,Mobile,Service Desk L1,P3
+414,2027-02-07 01:10,Closed,Kenji Lund,Technician,Singapore,Docking station not charging,Dock no longer charges QG-LT-129095.,Hardware,Deskside Support,P4
+415,2027-01-23 22:40,Closed,Farid Watanabe,Specialist,Hamburg,Docking station not charging,Dock no longer charges QG-PH-815280.,Hardware,Deskside Support,P4
+416,2027-03-12 20:36,Closed,Pieter Marchand,Engineer,Hamburg,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+417,2027-02-07 02:32,Closed,Ingrid Petrova,Project Manager,Hamburg,Teams camera not working,Camera not detected in Teams on QG-DT-970988.,Software,Service Desk L1,P3
+418,2027-02-21 23:00,Closed,Kenji Byrne,Analyst,Singapore,Need software installed,Please install the plant reporting tool on QG-PR-575915.,Software,Service Desk L1,P4
+419,2027-01-26 04:45,Closed,Marta Haddad,Specialist,Hamburg,New starter laptop,Laptop QG-PH-024017 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+420,2027-02-21 23:35,Closed,Sofia Brandt,Project Manager,Toronto,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+421,2027-01-29 03:23,Closed,Lukas Marchand,Project Manager,Toronto,Password expired,"I can't sign in, password expired. Device QG-LT-674164.",Access,Service Desk L1,P3
+422,2027-02-26 21:29,Closed,Mei Ling Petrova,Technician,Hamburg,Printer jam on 3rd floor,Printer QG-PR-164390 jams on every second page.,Hardware,Deskside Support,P4
+423,2027-01-29 05:29,Closed,Ravi Lund,Engineer,Singapore,Need software installed,Please install the plant reporting tool on QG-TB-104870.,Software,Service Desk L1,P4
+424,2027-03-02 03:44,Closed,Daniel Tremblay,Analyst,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-LT-224146.,Network,Infrastructure,P3
+425,2027-03-03 01:10,Closed,Daniel Lund,Technician,Toronto,Docking station not charging,Dock no longer charges QG-MN-002103.,Hardware,Deskside Support,P4
+426,2027-03-04 00:59,Closed,Hugo de Vries,Project Manager,Hamburg,Monitor flickering,Second monitor qg-tb-212333 flickers when docked.,Hardware,Deskside Support,P4
+427,2027-03-12 04:21,Closed,Lukas Haddad,Coordinator,Toronto,Password expired,"I can't sign in, password expired. Device QG-MN-627335.",Access,Service Desk L1,P3
+428,2027-02-05 22:54,Closed,Priya Fortin,Specialist,Toronto,Password expired,"I can't sign in, password expired. Device qg-dt-239380.",Access,Service Desk L1,P3
+429,2027-02-11 23:20,Closed,Anke de Vries,Project Manager,Hamburg,New starter laptop,Laptop QG-PH-325404 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+430,2027-02-24 20:57,Closed,Tomasz de Vries,Analyst,Singapore,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PH-955724.,Network,Infrastructure,P3
+431,2027-01-24 22:23,Closed,Lukas Rahman,Specialist,Toronto,Tablet screen cracked,Site tablet QG-TB-796304 screen cracked during inspection.,Hardware,Deskside Support,P4
+432,2027-02-04 05:27,Closed,Erik Fortin,Technician,Toronto,Tablet screen cracked,Site tablet QG-TB-441591 screen cracked during inspection.,Hardware,Deskside Support,P4
+433,2027-03-13 21:33,Closed,Jonas Marchand,Engineer,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-LT-893434.,Application,Platform,P2
+434,2027-02-16 20:38,Closed,Grace Lund,Analyst,Singapore,Phone not syncing mail,Work phone QG-DT-109754 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+435,2027-03-12 03:01,Closed,Farid Vossberg,Project Manager,Hamburg,Shared drive slow,Opening drawings from the shared drive is very slow on QG-TB-330353.,Network,Infrastructure,P3
+436,2027-03-03 04:52,Closed,Leila Albrecht,Engineer,Toronto,Printer jam on 3rd floor,Printer QG-LT-619364 jams on every second page.,Hardware,Deskside Support,P4
+437,2027-01-22 20:19,Closed,Aisha Lefebvre,Project Manager,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+438,2027-02-25 20:48,Closed,Hugo Brandt,Engineer,Singapore,Docking station not charging,Dock no longer charges QG-PH-742550.,Hardware,Deskside Support,P4
+439,2027-03-06 04:34,Closed,Oliver Novak,Coordinator,Singapore,Password expired,"I can't sign in, password expired. Device QG-LT-593706.",Access,Service Desk L1,P3
+440,2027-01-27 21:45,Closed,Farid Albrecht,Coordinator,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-979857 drops the VPN every few minutes.,Network,Service Desk L1,P3
+441,2027-02-25 22:48,Closed,Sofia Haddad,Engineer,Singapore,Teams camera not working,Camera not detected in Teams on QG-DT-282978.,Software,Service Desk L1,P3
+442,2027-02-14 23:51,Closed,Samuel Fortin,Technician,Singapore,Password expired,"I can't sign in, password expired. Device QG-DT-500209.",Access,Service Desk L1,P3
+443,2027-02-08 01:33,Closed,Claire Mensah,Analyst,Toronto,Printer jam on 3rd floor,Printer QG-PH-755222 jams on every second page.,Hardware,Deskside Support,P4
+444,2027-02-20 22:30,Closed,Mateo Petrova,Analyst,Toronto,Printer jam on 3rd floor,Printer QG-TB-941442 jams on every second page.,Hardware,Deskside Support,P4
+445,2027-02-19 04:38,Closed,Aisha Nair,Project Manager,Hamburg,Printer jam on 3rd floor,Printer QG-LT-293811 jams on every second page.,Hardware,Deskside Support,P4
+446,2027-02-21 20:09,Closed,Hana Petrova,Project Manager,Toronto,Need software installed,Please install the plant reporting tool on QG-PR-169050.,Software,Service Desk L1,P4
+447,2027-01-31 04:34,Closed,Hugo Watanabe,Technician,Singapore,Phone not syncing mail,Work phone stopped syncing Outlook.,Mobile,Service Desk L1,P3
+448,2027-01-17 04:39,Closed,Nadia Okonkwo,Coordinator,Hamburg,Need software installed,Please install the plant reporting tool on qg-pr-530799.,Software,Service Desk L1,P4
+449,2027-01-24 05:09,Closed,Erik Petrova,Technician,Hamburg,Tablet screen cracked,Site tablet QG-PH-113838 screen cracked during inspection.,Hardware,Deskside Support,P4
+450,2027-01-22 20:36,Closed,Hana Brandt,Project Manager,Hamburg,Monitor flickering,Second monitor QG-TB-672034 flickers when docked.,Hardware,Deskside Support,P4
+451,2027-03-01 00:11,Closed,Jonas Petrova,Technician,Toronto,Password expired,"I can't sign in, password expired. Device QG-DT-514831.",Access,Service Desk L1,P3
+452,2027-02-23 21:49,Closed,Samuel Tan,Technician,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-LT-63629.,Network,Infrastructure,P3
+453,2027-02-17 22:14,Closed,Mei Ling Tan,Engineer,Toronto,New starter laptop,Laptop for new starter next Monday needs setting up.,Request,Deskside Support,P4
+454,2027-02-01 23:45,Closed,Daniel Brandt,Specialist,Singapore,Monitor flickering,Second monitor QG-MN-312406 flickers when docked.,Hardware,Deskside Support,P4
+455,2027-03-13 22:50,Closed,Tomasz Subramaniam,Project Manager,Singapore,Password expired,"I can't sign in, password expired. Device QG-LT-565625.",Access,Service Desk L1,P3
+456,2027-02-04 02:56,Closed,Mateo Fortin,Engineer,Toronto,Phone not syncing mail,Work phone QG-LT-657115 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+457,2027-03-11 23:07,Closed,Leila de Vries,Analyst,Toronto,Printer jam on 3rd floor,Printer QG-DT-573416 jams on every second page.,Hardware,Deskside Support,P4
+458,2027-01-28 22:48,Closed,Daniel Fortin,Engineer,Toronto,New starter laptop,Laptop QG-MN-056060 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+459,2027-01-31 22:52,Closed,Leila de Vries,Coordinator,Toronto,Printer jam on 3rd floor,Printer QG-DT-062120 jams on every second page.,Hardware,Deskside Support,P4
+460,2027-03-13 05:22,Closed,Tomasz Vossberg,Coordinator,Toronto,Docking station not charging,Dock no longer charges QG-DT-664012.,Hardware,Deskside Support,P4
+461,2027-01-17 04:20,Closed,Hana Albrecht,Coordinator,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+462,2027-03-04 03:47,Closed,Ravi Nair,Project Manager,Toronto,New starter laptop,Laptop QG-TB-636867 for new starter next Monday needs setting up.,Request,Deskside Support,P4
+463,2027-03-02 03:30,Closed,Lukas Rahman,Specialist,Hamburg,Need software installed,Please install the plant reporting tool on QG PH 351465.,Software,Service Desk L1,P4
+464,2027-01-24 04:03,Closed,Chloe Rahman,Technician,Singapore,Teams camera not working,Camera not detected in Teams on QG-MN-610729.,Software,Service Desk L1,P3
+465,2027-01-26 20:28,Closed,Grace Byrne,Technician,Toronto,Password expired,"I can't sign in, password expired. Device QG-DT-282981.",Access,Service Desk L1,P3
+466,2027-02-03 05:55,Closed,Pieter Lefebvre,Analyst,Hamburg,Laptop won't connect to VPN after update,Since this morning my laptop QG-LT-936280 drops the VPN every few minutes.,Network,Service Desk L1,P3
+467,2027-03-08 01:15,Closed,Claire Vossberg,Coordinator,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PR-471904.,Network,Infrastructure,P3
+468,2027-01-28 04:30,Closed,Leila Subramaniam,Analyst,Singapore,Tablet screen cracked,Site tablet QG-PH-384809 screen cracked during inspection.,Hardware,Deskside Support,P4
+469,2027-02-18 21:29,Closed,Lukas Okonkwo,Engineer,Hamburg,Monitor flickering,Second monitor QG-PH-544497 flickers when docked.,Hardware,Deskside Support,P4
+470,2027-02-02 01:24,Closed,Hana Kowalski,Project Manager,Toronto,Printer jam on 3rd floor,Printer QG-TB-361230 jams on every second page.,Hardware,Deskside Support,P4
+471,2027-02-04 22:01,Closed,Ingrid Rahman,Engineer,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+472,2027-02-28 23:50,Closed,Sofia Marchand,Project Manager,Singapore,Docking station not charging,Dock no longer charges QG-TB-582770.,Hardware,Deskside Support,P4
+473,2027-01-22 22:59,Closed,Claire Novak,Technician,Toronto,Need software installed,Please install the plant reporting tool on QG-LT-556343.,Software,Service Desk L1,P4
+474,2027-01-24 05:12,Closed,Erik Mensah,Project Manager,Singapore,Password expired,"I can't sign in, password expired. Device QG-PH-532780.",Access,Service Desk L1,P3
+475,2027-02-05 23:39,Closed,Lukas Marchand,Specialist,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-818747 drops the VPN every few minutes.,Network,Service Desk L1,P3
+476,2027-01-15 04:06,Closed,Leila Kowalski,Specialist,Toronto,Laptop won't connect to VPN after update,Since this morning my laptop QG-TB-190124 drops the VPN every few minutes.,Network,Service Desk L1,P3
+477,2027-01-27 20:02,Closed,Ravi Brandt,Technician,Toronto,Monitor flickering,Second monitor QG-PR-481545 flickers when docked.,Hardware,Deskside Support,P4
+478,2027-02-10 01:45,Closed,Oliver Mensah,Analyst,Hamburg,Tablet screen cracked,Site tablet screen cracked during inspection.,Hardware,Deskside Support,P4
+479,2027-02-01 02:27,Closed,Mateo de Vries,Analyst,Singapore,Teams camera not working,Camera not detected in Teams on QG-LT-793948.,Software,Service Desk L1,P3
+480,2027-02-24 03:51,Closed,Chloe Tan,Engineer,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PH-674166.,Application,Platform,P2
+481,2027-01-19 04:01,Closed,Kenji Kowalski,Analyst,Singapore,Need software installed,Please install the plant reporting tool on QG-TB-003364.,Software,Service Desk L1,P4
+482,2027-01-15 20:54,Closed,Samuel Petrova,Technician,Toronto,Shared drive slow,Opening drawings from the shared drive is very slow on QG-PR-034462.,Network,Infrastructure,P3
+483,2027-02-04 05:46,Closed,Hugo Vossberg,Project Manager,Toronto,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+484,2027-01-19 04:44,Closed,Anke Moretti,Coordinator,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-MN-949398.,Application,Platform,P2
+485,2027-02-17 05:37,Closed,Claire Brandt,Project Manager,Singapore,Tablet screen cracked,Site tablet QG-PR-404017 screen cracked during inspection.,Hardware,Deskside Support,P4
+486,2027-03-03 20:40,Closed,Sofia Lund,Engineer,Toronto,Monitor flickering,Second monitor QG-LT-413527 flickers when docked.,Hardware,Deskside Support,P4
+487,2027-02-12 03:06,Closed,Priya Petrova,Analyst,Toronto,Monitor flickering,Second monitor QG-DT-779404 flickers when docked.,Hardware,Deskside Support,P4
+488,2027-02-09 02:13,Closed,Jonas Moretti,Analyst,Hamburg,New starter laptop,Laptop for new starter next Monday needs setting up.,Request,Deskside Support,P4
+489,2027-02-10 04:44,Closed,Mateo Watanabe,Project Manager,Singapore,Printer jam on 3rd floor,Printer QG-DT-376356 jams on every second page.,Hardware,Deskside Support,P4
+490,2027-03-14 05:12,Closed,Claire Novak,Analyst,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from.,Application,Platform,P2
+491,2027-01-27 05:45,Closed,Kenji Lefebvre,Technician,Singapore,Password expired,"I can't sign in, password expired. Device QG-MN-251259.",Access,Service Desk L1,P3
+492,2027-02-04 03:36,Closed,Oliver Vossberg,Project Manager,Toronto,Teams camera not working,Camera not detected in Teams on QG-MN-227057.,Software,Service Desk L1,P3
+493,2027-03-09 20:16,Closed,Claire Fortin,Project Manager,Hamburg,Portal report export failing,Customer report export in Quellmoor Connect times out for one site. Logged from QG-PR-668607.,Application,Platform,P2
+494,2027-03-07 03:01,Closed,Anke Vossberg,Analyst,Hamburg,Phone not syncing mail,Work phone QG-PR-552523 stopped syncing Outlook.,Mobile,Service Desk L1,P3
+495,2027-02-24 20:55,Closed,Hugo Tan,Technician,Singapore,Laptop won't connect to VPN after update,Since this morning my laptop QG-PH-095759 drops the VPN every few minutes.,Network,Service Desk L1,P3
+496,2027-01-30 00:51,Closed,Jonas Lund,Analyst,Hamburg,Password expired,"I can't sign in, password expired. Device QG-TB-104961.",Access,Service Desk L1,P3
+497,2027-03-02 21:00,Closed,Anke Okonkwo,Specialist,Singapore,Teams camera not working,Camera not detected in Teams on QG-TB-262196.,Software,Service Desk L1,P3
+498,2027-03-03 22:30,Closed,Kenji Brandt,Analyst,Toronto,Phone not syncing mail,Work phone stopped syncing Outlook.,Mobile,Service Desk L1,P3
+499,2027-02-16 03:23,Closed,Mei Ling Haddad,Technician,Hamburg,Need software installed,Please install the plant reporting tool on QG-DT-666810.,Software,Service Desk L1,P4
+500,2027-02-16 21:03,Closed,Ingrid Moretti,Engineer,Toronto,Monitor flickering,Second monitor QG-MN-208575 flickers when docked.,Hardware,Deskside Support,P4
