@@ -1,0 +1,3 @@
+version: 4.20261020
+released: 2026-10-20
+artifact: qg-portal-web-4.20261020.tar.gz (fictional)
