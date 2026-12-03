@@ -1,0 +1,8 @@
+employee_id;display_name;site;department;start_date;end_date;badge_id
+E10442;Anke Vossberg;HAM;Production;2015-03-01;;B-7720114
+E10517;Ravi Subramaniam;TOR;IT;2019-09-16;;B-7721530
+E10603;Mei Ling Tan;SIN;Quality;2020-01-06;;B-7722018
+E10688;Jonas Albrecht;HAM;IT;2018-05-14;;B-7720689
+E10712;Claire Fortin;TOR;Finance;2021-02-01;2027-02-28;B-7721744
+E10790;Farid Haddad;HAM;Facilities;2016-11-07;;B-7720301
+E10833;Grace Okonkwo;SIN;Sales;2022-07-18;2027-01-31;B-7722240
