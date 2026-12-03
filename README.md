@@ -12,7 +12,7 @@ Many files contain **deliberate flaws** (risky commands, weak configuration, pla
 2. Or connect the repository to **Claude Code on the web** or **Codex** and start a session on it.
 3. Or open any file on github.com and copy it into an approved chat assistant (ChatGPT, Claude or Microsoft 365 Copilot Chat).
 
-Each lesson tells you which file to open.
+Each lesson tells you which file to open. Run shell scripts with `bash <script>` (for example `bash scripts/qg_healthcheck.sh`).
 
 ## What's where
 
