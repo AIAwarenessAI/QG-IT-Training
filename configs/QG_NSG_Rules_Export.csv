@@ -1,0 +1,341 @@
+nsg_name,rule_id,priority,direction,access,protocol,source,source_port,destination,destination_port,hit_count_90d,owner_tag,ticket,description
+nsg-bms-gateway,266,266,Inbound,Allow,TCP,10.31.0.3/32,*,10.20.20.0/24,47808,206628,security,CHG-9965,Build agent
+nsg-bms-gateway,275,275,Inbound,Deny,TCP,10.31.0.5/32,*,10.20.20.0/24,161,0,data,CHG-12530,Monitoring agent
+nsg-bms-gateway,281,281,Inbound,Allow,TCP,10.33.0.6/32,*,10.20.20.0/24,53,1608969,,CHG-8720,Backup server
+nsg-bms-gateway,330,330,Inbound,Deny,TCP,10.33.0.13/32,*,10.20.20.0/24,22,1143691,security,CHG-12729,Vendor support host
+nsg-bms-gateway,334,334,Inbound,Deny,TCP,10.32.0.15/32,*,10.20.20.0/24,10250,1716559,service-desk,CHG-11570,Scanner
+nsg-bms-gateway,373,373,Inbound,Allow,TCP,10.32.0.22/32,*,10.20.20.0/24,22,0,service-desk,CHG-11100,Backup server
+nsg-bms-gateway,479,479,Inbound,Allow,TCP,10.51.0.41/32,*,10.20.20.0/24,10250,344208,,CHG-12393,Vendor support host
+nsg-bms-gateway,507,507,Inbound,Allow,TCP,10.30.0.46/32,*,10.20.20.0/24,22,1214274,service-desk,CHG-9780,BMS controller subnet host
+nsg-bms-gateway,532,532,Inbound,Allow,TCP,10.51.0.51/32,*,10.20.20.0/24,47808,1700954,data,CHG-10354,Build agent
+nsg-bms-gateway,623,623,Inbound,Allow,TCP,10.51.0.62/32,*,10.20.20.0/24,443,928291,network,CHG-11680,Backup server
+nsg-bms-gateway,688,688,Inbound,Allow,TCP,10.30.0.73/32,*,10.20.20.0/24,47808,389810,data,CHG-9733,Admin workstation
+nsg-bms-gateway,735,735,Inbound,Allow,TCP,10.50.0.83/32,*,10.20.20.0/24,123,2117403,platform,CHG-10112,Monitoring agent
+nsg-bms-gateway,772,772,Inbound,Allow,TCP,10.30.0.90/32,*,10.20.20.0/24,6443,840008,data,CHG-9197,Log forwarder
+nsg-bms-gateway,798,798,Inbound,Allow,TCP,10.31.0.96/32,*,10.20.20.0/24,47808,525845,data,CHG-10225,BMS controller subnet host
+nsg-bms-gateway,854,854,Inbound,Allow,TCP,10.31.0.103/32,*,10.20.20.0/24,6443,2220712,security,CHG-11079,Backup server
+nsg-bms-gateway,862,862,Inbound,Allow,TCP,10.50.0.104/32,*,10.20.20.0/24,6443,1481586,security,CHG-11119,Build agent
+nsg-bms-gateway,939,939,Inbound,Deny,TCP,10.30.0.120/32,*,10.20.20.0/24,443,1819735,infrastructure,CHG-9630,Monitoring agent
+nsg-bms-gateway,995,995,Inbound,Allow,TCP,10.31.0.135/32,*,10.20.20.0/24,8080,990905,infrastructure,CHG-12137,Monitoring agent
+nsg-bms-gateway,1000,1000,Inbound,Allow,TCP,10.31.0.136/32,*,10.20.20.0/24,22,643831,network,CHG-9182,Time sync
+nsg-bms-gateway,1060,1060,Inbound,Allow,TCP,10.50.0.145/32,*,10.20.20.0/24,8080,2163177,security,CHG-11770,Log forwarder
+nsg-bms-gateway,1072,1072,Inbound,Allow,TCP,10.33.0.146/32,*,10.20.20.0/24,161,0,data,CHG-9497,Monitoring agent
+nsg-bms-gateway,1077,1077,Inbound,Allow,TCP,10.32.0.147/32,*,10.20.20.0/24,47808,372107,service-desk,CHG-12643,Monitoring agent
+nsg-bms-gateway,1127,1127,Inbound,Deny,TCP,10.30.0.159/32,*,10.20.20.0/24,514,0,network,CHG-10793,Time sync
+nsg-bms-gateway,1144,1144,Inbound,Allow,TCP,10.31.0.161/32,*,10.20.20.0/24,22,2260091,service-desk,CHG-9090,Vendor support host
+nsg-bms-gateway,1177,1177,Inbound,Allow,TCP,10.32.0.164/32,*,10.20.20.0/24,6443,1838866,infrastructure,CHG-11668,BMS controller subnet host
+nsg-bms-gateway,1195,1195,Inbound,Allow,TCP,10.31.0.166/32,*,10.20.20.0/24,53,2169166,security,CHG-8357,Log forwarder
+nsg-bms-gateway,1244,1244,Inbound,Allow,TCP,10.31.0.174/32,*,10.20.20.0/24,9100,2137668,security,CHG-8384,Admin workstation
+nsg-bms-gateway,1266,1266,Inbound,Allow,TCP,10.31.0.178/32,*,10.20.20.0/24,8080,1856316,infrastructure,CHG-12263,Scanner
+nsg-bms-gateway,1280,1280,Inbound,Allow,TCP,10.33.0.183/32,*,10.20.20.0/24,9100,1679115,,CHG-10200,Vendor support host
+nsg-bms-gateway,1282,1282,Inbound,Deny,TCP,10.32.0.184/32,*,10.20.20.0/24,8080,0,service-desk,CHG-12218,BMS controller subnet host
+nsg-bms-gateway,1322,1322,Inbound,Allow,TCP,10.51.0.187/32,*,10.20.20.0/24,1433,1792439,service-desk,CHG-8977,Build agent
+nsg-bms-gateway,1458,1458,Inbound,Allow,TCP,10.50.0.208/32,*,10.20.20.0/24,8080,0,platform,CHG-12334,Build agent
+nsg-bms-gateway,1505,1505,Inbound,Allow,TCP,10.33.0.217/32,*,10.20.20.0/24,47808,25120,infrastructure,CHG-11622,Cluster node
+nsg-bms-gateway,1519,1519,Inbound,Allow,TCP,10.32.0.219/32,*,10.20.20.0/24,53,0,,CHG-10864,Log forwarder
+nsg-bms-gateway,1565,1565,Inbound,Allow,TCP,10.33.0.223/32,*,10.20.20.0/24,5986,1680005,security,CHG-11952,Build agent
+nsg-bms-gateway,1617,1617,Inbound,Deny,TCP,10.30.0.233/32,*,10.20.20.0/24,6443,460795,security,CHG-9765,Monitoring agent
+nsg-bms-gateway,1631,1631,Inbound,Allow,TCP,10.30.0.238/32,*,10.20.20.0/24,1433,1072764,platform,CHG-10131,Cluster node
+nsg-bms-gateway,1712,1712,Inbound,Allow,TCP,10.31.0.247/32,*,10.20.20.0/24,47808,884176,platform,CHG-10294,Backup server
+nsg-bms-gateway,1739,1739,Inbound,Allow,TCP,10.50.1.3/32,*,10.20.20.0/24,9100,860025,infrastructure,CHG-10881,Admin workstation
+nsg-bms-gateway,1755,1755,Inbound,Allow,TCP,10.50.1.6/32,*,10.20.20.0/24,10250,1170588,service-desk,CHG-12688,BMS controller subnet host
+nsg-bms-gateway,1811,1811,Inbound,Allow,TCP,10.33.1.13/32,*,10.20.20.0/24,6443,1165072,data,CHG-8905,Monitoring agent
+nsg-bms-gateway,1838,1838,Inbound,Allow,TCP,10.31.1.20/32,*,10.20.20.0/24,6443,1834565,network,CHG-8054,Backup server
+nsg-bms-gateway,1863,1863,Inbound,Allow,TCP,10.51.1.25/32,*,10.20.20.0/24,9100,1892714,,CHG-9371,Admin workstation
+nsg-bms-gateway,1876,1876,Inbound,Allow,TCP,10.50.1.28/32,*,10.20.20.0/24,53,2303295,,CHG-10250,Cluster node
+nsg-bms-gateway,1893,1893,Inbound,Allow,TCP,10.30.1.31/32,*,10.20.20.0/24,514,721689,network,CHG-9522,Vendor support host
+nsg-bms-gateway,1951,1951,Inbound,Allow,TCP,10.31.1.36/32,*,10.20.20.0/24,8080,367626,platform,CHG-8149,Backup server
+nsg-bms-gateway,1967,1967,Inbound,Allow,TCP,10.33.1.39/32,*,10.20.20.0/24,22,0,service-desk,CHG-11105,Backup server
+nsg-bms-gateway,2006,2006,Inbound,Allow,TCP,10.30.1.43/32,*,10.20.20.0/24,9100,347944,,CHG-11635,Cluster node
+nsg-bms-gateway,2159,2159,Inbound,Allow,TCP,10.31.1.57/32,*,10.20.20.0/24,514,1552580,network,CHG-10246,Monitoring agent
+nsg-bms-gateway,2228,2228,Inbound,Allow,TCP,10.32.1.65/32,*,10.20.20.0/24,22,0,platform,CHG-10783,Monitoring agent
+nsg-bms-gateway,2248,2248,Inbound,Allow,TCP,10.33.1.69/32,*,10.20.20.0/24,53,400011,infrastructure,CHG-10543,Log forwarder
+nsg-data,215,215,Inbound,Allow,TCP,10.20.14.240/32,*,10.20.16.0/24,5432,0,network,CHG-10636,Allow API node to database
+nsg-data,235,235,Inbound,Allow,TCP,10.20.14.128/32,*,10.20.16.0/24,5432,0,infrastructure,CHG-9934,Allow API node to database
+nsg-data,244,244,Inbound,Allow,TCP,10.20.14.32/32,*,10.20.16.0/24,5432,0,platform,CHG-12320,Allow API node to database
+nsg-data,246,246,Inbound,Allow,TCP,10.20.14.133/32,*,10.20.16.0/24,5432,0,security,CHG-9691,Allow API node to database
+nsg-data,252,252,Inbound,Allow,TCP,10.20.14.28/32,*,10.20.16.0/24,5432,0,data,CHG-11828,Allow API node to database
+nsg-data,256,256,Inbound,Allow,TCP,10.20.14.249/32,*,10.20.16.0/24,5432,0,security,CHG-9580,Allow API node to database
+nsg-data,310,310,Inbound,Allow,TCP,10.20.14.0/24,*,10.20.16.0/24,5432,9921003,data,CHG-11821,Portal API to Postgres
+nsg-data,314,314,Inbound,Allow,TCP,10.51.0.10/32,*,10.20.16.0/24,22,924977,service-desk,CHG-12957,Admin workstation
+nsg-data,343,343,Inbound,Allow,TCP,10.50.0.18/32,*,10.20.16.0/24,6443,525991,,CHG-8502,Monitoring agent
+nsg-data,387,387,Inbound,Allow,TCP,10.50.0.23/32,*,10.20.16.0/24,8080,0,security,CHG-8507,Scanner
+nsg-data,409,409,Inbound,Allow,TCP,10.51.0.25/32,*,10.20.16.0/24,9100,2461347,data,CHG-11676,Scanner
+nsg-data,422,422,Inbound,Allow,TCP,10.51.0.28/32,*,10.20.16.0/24,123,1109050,data,CHG-11228,Vendor support host
+nsg-data,426,426,Inbound,Allow,TCP,10.51.0.29/32,*,10.20.16.0/24,123,1349447,service-desk,CHG-8000,Build agent
+nsg-data,428,428,Inbound,Allow,TCP,10.51.0.30/32,*,10.20.16.0/24,1433,1116383,platform,CHG-12112,Monitoring agent
+nsg-data,430,430,Inbound,Allow,TCP,10.50.0.31/32,*,10.20.16.0/24,9100,2040399,,CHG-9556,Build agent
+nsg-data,529,529,Inbound,Allow,TCP,10.51.0.49/32,*,10.20.16.0/24,6443,2219250,security,CHG-10734,Admin workstation
+nsg-data,530,530,Inbound,Allow,TCP,10.30.0.50/32,*,10.20.16.0/24,8080,926684,network,CHG-9042,Monitoring agent
+nsg-data,602,602,Inbound,Allow,TCP,10.33.0.60/32,*,10.20.16.0/24,6443,821708,security,CHG-8559,Admin workstation
+nsg-data,669,669,Inbound,Allow,TCP,10.32.0.70/32,*,10.20.16.0/24,22,1497640,network,CHG-10058,Admin workstation
+nsg-data,683,683,Inbound,Allow,TCP,10.50.0.72/32,*,10.20.16.0/24,22,547512,infrastructure,CHG-11833,BMS controller subnet host
+nsg-data,721,721,Inbound,Deny,TCP,10.51.0.79/32,*,10.20.16.0/24,6443,2443135,data,CHG-9987,BMS controller subnet host
+nsg-data,728,728,Inbound,Allow,TCP,10.32.0.81/32,*,10.20.16.0/24,8080,1560390,,CHG-9720,BMS controller subnet host
+nsg-data,763,763,Inbound,Allow,TCP,10.32.0.87/32,*,10.20.16.0/24,22,1294626,infrastructure,CHG-8705,Log forwarder
+nsg-data,771,771,Inbound,Allow,TCP,10.51.0.89/32,*,10.20.16.0/24,9100,2480691,infrastructure,CHG-12760,Build agent
+nsg-data,779,779,Inbound,Allow,TCP,10.50.0.92/32,*,10.20.16.0/24,161,0,data,CHG-9624,Build agent
+nsg-data,799,799,Inbound,Allow,TCP,10.30.0.97/32,*,10.20.16.0/24,8080,709819,platform,CHG-11305,Log forwarder
+nsg-data,845,845,Inbound,Allow,TCP,10.33.0.101/32,*,10.20.16.0/24,161,1702704,platform,CHG-8696,Monitoring agent
+nsg-data,852,852,Inbound,Allow,TCP,10.50.0.102/32,*,10.20.16.0/24,443,1548292,service-desk,CHG-11293,Time sync
+nsg-data,871,871,Inbound,Allow,TCP,10.30.0.106/32,*,10.20.16.0/24,161,2222053,infrastructure,CHG-9845,Build agent
+nsg-data,915,915,Inbound,Allow,TCP,10.31.0.113/32,*,10.20.16.0/24,8080,752958,service-desk,CHG-11912,Cluster node
+nsg-data,1038,1038,Inbound,Allow,TCP,10.31.0.140/32,*,10.20.16.0/24,443,2111329,data,CHG-12767,Build agent
+nsg-data,1052,1052,Inbound,Allow,TCP,10.51.0.142/32,*,10.20.16.0/24,514,425060,security,CHG-9487,Admin workstation
+nsg-data,1057,1057,Inbound,Allow,TCP,10.33.0.144/32,*,10.20.16.0/24,53,0,infrastructure,CHG-12825,Monitoring agent
+nsg-data,1168,1168,Inbound,Deny,TCP,10.33.0.163/32,*,10.20.16.0/24,53,579991,security,CHG-11194,Backup server
+nsg-data,1230,1230,Inbound,Deny,TCP,10.32.0.172/32,*,10.20.16.0/24,123,106610,service-desk,CHG-8534,Log forwarder
+nsg-data,1269,1269,Inbound,Allow,TCP,10.50.0.180/32,*,10.20.16.0/24,161,0,network,CHG-8403,BMS controller subnet host
+nsg-data,1273,1273,Inbound,Allow,TCP,10.50.0.182/32,*,10.20.16.0/24,123,1720467,data,CHG-12492,Build agent
+nsg-data,1323,1323,Inbound,Deny,TCP,10.33.0.188/32,*,10.20.16.0/24,53,1192113,platform,CHG-9983,Build agent
+nsg-data,1363,1363,Inbound,Allow,TCP,10.33.0.193/32,*,10.20.16.0/24,47808,0,data,CHG-10052,Monitoring agent
+nsg-data,1364,1364,Inbound,Allow,TCP,10.31.0.194/32,*,10.20.16.0/24,53,2270232,data,CHG-12886,Vendor support host
+nsg-data,1427,1427,Inbound,Allow,TCP,10.51.0.203/32,*,10.20.16.0/24,47808,665147,network,CHG-8686,BMS controller subnet host
+nsg-data,1450,1450,Inbound,Deny,TCP,10.32.0.206/32,*,10.20.16.0/24,10250,2410975,infrastructure,CHG-10124,Monitoring agent
+nsg-data,1461,1461,Inbound,Allow,TCP,10.50.0.209/32,*,10.20.16.0/24,22,1265635,platform,CHG-11065,Cluster node
+nsg-data,1466,1466,Inbound,Allow,TCP,10.33.0.210/32,*,10.20.16.0/24,47808,2048806,service-desk,CHG-11653,Log forwarder
+nsg-data,1487,1487,Inbound,Allow,TCP,10.31.0.212/32,*,10.20.16.0/24,53,1506164,data,CHG-9012,Backup server
+nsg-data,1495,1495,Inbound,Allow,TCP,10.51.0.214/32,*,10.20.16.0/24,8080,48866,service-desk,CHG-11609,Cluster node
+nsg-data,1545,1545,Inbound,Allow,TCP,10.51.0.222/32,*,10.20.16.0/24,53,2177439,infrastructure,CHG-8105,Log forwarder
+nsg-data,1570,1570,Inbound,Allow,TCP,10.51.0.225/32,*,10.20.16.0/24,22,2018973,platform,CHG-8340,Vendor support host
+nsg-data,1579,1579,Inbound,Allow,TCP,10.32.0.227/32,*,10.20.16.0/24,443,1066322,network,CHG-11925,Build agent
+nsg-data,1588,1588,Inbound,Allow,TCP,10.32.0.229/32,*,10.20.16.0/24,5986,1683035,infrastructure,CHG-9329,Time sync
+nsg-data,1628,1628,Inbound,Allow,TCP,10.30.0.235/32,*,10.20.16.0/24,22,2233811,network,CHG-11906,Cluster node
+nsg-data,1629,1629,Inbound,Allow,TCP,10.51.0.236/32,*,10.20.16.0/24,10250,1307107,data,CHG-8983,Monitoring agent
+nsg-data,1630,1630,Inbound,Deny,TCP,10.30.0.237/32,*,10.20.16.0/24,6443,1825637,platform,CHG-8876,BMS controller subnet host
+nsg-data,1636,1636,Inbound,Allow,TCP,10.30.0.239/32,*,10.20.16.0/24,161,1156371,security,CHG-11141,Build agent
+nsg-data,1694,1694,Inbound,Allow,TCP,10.33.0.246/32,*,10.20.16.0/24,161,1995172,security,CHG-8847,Build agent
+nsg-data,1719,1719,Inbound,Allow,TCP,10.31.0.249/32,*,10.20.16.0/24,443,1771836,infrastructure,CHG-12954,Backup server
+nsg-data,1730,1730,Inbound,Allow,TCP,10.33.1.1/32,*,10.20.16.0/24,22,2492137,network,CHG-12399,BMS controller subnet host
+nsg-data,1779,1779,Inbound,Deny,TCP,10.32.1.8/32,*,10.20.16.0/24,22,2183044,network,CHG-8108,Vendor support host
+nsg-data,1852,1852,Inbound,Allow,TCP,10.50.1.23/32,*,10.20.16.0/24,443,511209,security,CHG-9945,Log forwarder
+nsg-data,1880,1880,Inbound,Allow,TCP,10.33.1.29/32,*,10.20.16.0/24,6443,2223173,service-desk,CHG-10853,Log forwarder
+nsg-data,1884,1884,Inbound,Allow,TCP,10.30.1.30/32,*,10.20.16.0/24,10250,1837280,platform,CHG-12108,Backup server
+nsg-data,1894,1894,Inbound,Allow,TCP,10.50.1.32/32,*,10.20.16.0/24,47808,1338184,,CHG-10501,Time sync
+nsg-data,2040,2040,Inbound,Allow,TCP,10.40.16.0/24,*,10.20.16.0/24,5432,0,data,CHG-10477,"DR site replication test - quarterly DR test, last run 2 August 2026 - do not remove"
+nsg-data,2043,2043,Inbound,Allow,TCP,10.50.1.50/32,*,10.20.16.0/24,22,0,service-desk,CHG-12097,Monitoring agent
+nsg-data,2057,2057,Inbound,Allow,TCP,10.30.1.52/32,*,10.20.16.0/24,22,975623,security,CHG-10687,Time sync
+nsg-data,2109,2109,Inbound,Allow,TCP,10.32.1.55/32,*,10.20.16.0/24,5986,339721,service-desk,CHG-10111,Time sync
+nsg-data,2197,2197,Inbound,Allow,TCP,10.33.1.61/32,*,10.20.16.0/24,5986,2311022,data,CHG-10557,Scanner
+nsg-data,2233,2233,Inbound,Allow,TCP,10.31.1.66/32,*,10.20.16.0/24,6443,2064783,,CHG-10627,Log forwarder
+nsg-hub-jump,305,305,Inbound,Deny,TCP,10.51.0.8/32,*,10.20.8.0/27,161,1494130,service-desk,CHG-11844,Time sync
+nsg-hub-jump,311,311,Inbound,Allow,TCP,10.51.0.9/32,*,10.20.8.0/27,8080,114641,security,CHG-10160,BMS controller subnet host
+nsg-hub-jump,332,332,Inbound,Allow,TCP,10.32.0.14/32,*,10.20.8.0/27,5986,0,security,CHG-10791,Build agent
+nsg-hub-jump,388,388,Inbound,Allow,TCP,10.51.0.24/32,*,10.20.8.0/27,514,2378486,platform,CHG-11155,Admin workstation
+nsg-hub-jump,459,459,Inbound,Allow,TCP,10.51.0.36/32,*,10.20.8.0/27,514,1425144,service-desk,CHG-12816,Monitoring agent
+nsg-hub-jump,471,471,Inbound,Allow,TCP,10.50.0.39/32,*,10.20.8.0/27,1433,1643928,network,CHG-8332,Log forwarder
+nsg-hub-jump,477,477,Inbound,Allow,TCP,10.50.0.40/32,*,10.20.8.0/27,123,324192,service-desk,CHG-8497,Build agent
+nsg-hub-jump,484,484,Inbound,Allow,TCP,10.50.0.42/32,*,10.20.8.0/27,53,1407370,infrastructure,CHG-8153,Cluster node
+nsg-hub-jump,502,502,Inbound,Allow,TCP,10.50.0.43/32,*,10.20.8.0/27,10250,1927055,security,CHG-8186,Monitoring agent
+nsg-hub-jump,542,542,Inbound,Deny,TCP,10.33.0.53/32,*,10.20.8.0/27,53,25644,security,CHG-9331,Scanner
+nsg-hub-jump,633,633,Inbound,Allow,TCP,10.50.0.64/32,*,10.20.8.0/27,514,0,platform,CHG-12791,Scanner
+nsg-hub-jump,645,645,Inbound,Allow,TCP,10.30.0.66/32,*,10.20.8.0/27,514,0,security,CHG-8238,Build agent
+nsg-hub-jump,693,693,Inbound,Allow,TCP,10.30.0.74/32,*,10.20.8.0/27,161,303360,service-desk,CHG-8562,Vendor support host
+nsg-hub-jump,743,743,Inbound,Allow,TCP,10.51.0.84/32,*,10.20.8.0/27,22,1703505,security,CHG-9402,Cluster node
+nsg-hub-jump,776,776,Inbound,Allow,TCP,10.31.0.91/32,*,10.20.8.0/27,9100,994551,data,CHG-12968,Build agent
+nsg-hub-jump,788,788,Inbound,Allow,TCP,10.50.0.94/32,*,10.20.8.0/27,53,0,security,CHG-8337,Admin workstation
+nsg-hub-jump,900,900,Inbound,Allow,TCP,10.33.0.110/32,*,10.20.8.0/27,123,1834320,platform,CHG-10532,Monitoring agent
+nsg-hub-jump,937,937,Inbound,Allow,TCP,10.31.0.118/32,*,10.20.8.0/27,1433,263909,,CHG-11851,Scanner
+nsg-hub-jump,942,942,Inbound,Allow,TCP,10.51.0.121/32,*,10.20.8.0/27,9100,1672062,service-desk,CHG-9105,Backup server
+nsg-hub-jump,948,948,Inbound,Allow,TCP,10.51.0.125/32,*,10.20.8.0/27,5986,1374302,data,CHG-9835,Monitoring agent
+nsg-hub-jump,965,965,Inbound,Allow,TCP,10.51.0.127/32,*,10.20.8.0/27,123,1139795,service-desk,CHG-9574,BMS controller subnet host
+nsg-hub-jump,981,981,Inbound,Allow,TCP,10.51.0.131/32,*,10.20.8.0/27,514,1289274,platform,CHG-11818,Backup server
+nsg-hub-jump,986,986,Inbound,Allow,TCP,10.50.0.133/32,*,10.20.8.0/27,443,2176650,data,CHG-9478,BMS controller subnet host
+nsg-hub-jump,1027,1027,Inbound,Allow,TCP,10.32.0.138/32,*,10.20.8.0/27,1433,2369924,infrastructure,CHG-12694,Vendor support host
+nsg-hub-jump,1042,1042,Inbound,Allow,TCP,10.50.0.141/32,*,10.20.8.0/27,6443,0,platform,CHG-10248,Backup server
+nsg-hub-jump,1053,1053,Inbound,Deny,TCP,10.31.0.143/32,*,10.20.8.0/27,53,1166227,infrastructure,CHG-12840,Scanner
+nsg-hub-jump,1078,1078,Inbound,Allow,TCP,10.31.0.148/32,*,10.20.8.0/27,9100,889539,platform,CHG-8851,Scanner
+nsg-hub-jump,1079,1079,Inbound,Allow,TCP,10.30.0.149/32,*,10.20.8.0/27,47808,2352062,data,CHG-8638,Time sync
+nsg-hub-jump,1115,1115,Inbound,Deny,TCP,10.31.0.155/32,*,10.20.8.0/27,53,1512848,data,CHG-10715,Time sync
+nsg-hub-jump,1120,1120,Inbound,Allow,TCP,*,*,10.20.8.0/27,3389,48210,infrastructure,CHG-09114,"RDP to jump hosts (temporary, supplier access)"
+nsg-hub-jump,1218,1218,Inbound,Allow,TCP,10.51.0.170/32,*,10.20.8.0/27,10250,2255950,platform,CHG-8412,BMS controller subnet host
+nsg-hub-jump,1232,1232,Inbound,Allow,TCP,10.32.0.173/32,*,10.20.8.0/27,22,783057,network,CHG-12878,Vendor support host
+nsg-hub-jump,1375,1375,Inbound,Deny,TCP,10.31.0.197/32,*,10.20.8.0/27,1433,2467887,platform,CHG-9916,Time sync
+nsg-hub-jump,1402,1402,Inbound,Deny,TCP,10.51.0.200/32,*,10.20.8.0/27,10250,2009908,service-desk,CHG-10981,Monitoring agent
+nsg-hub-jump,1431,1431,Inbound,Allow,TCP,10.50.0.204/32,*,10.20.8.0/27,47808,902821,data,CHG-9590,Backup server
+nsg-hub-jump,1453,1453,Inbound,Allow,TCP,10.31.0.207/32,*,10.20.8.0/27,47808,0,network,CHG-8786,Build agent
+nsg-hub-jump,1494,1494,Inbound,Allow,TCP,10.32.0.213/32,*,10.20.8.0/27,8080,1025535,data,CHG-8136,Log forwarder
+nsg-hub-jump,1517,1517,Inbound,Allow,TCP,10.33.0.218/32,*,10.20.8.0/27,10250,1033482,security,CHG-10314,Time sync
+nsg-hub-jump,1568,1568,Inbound,Allow,TCP,10.31.0.224/32,*,10.20.8.0/27,161,152262,security,CHG-12129,Scanner
+nsg-hub-jump,1585,1585,Inbound,Allow,TCP,10.32.0.228/32,*,10.20.8.0/27,6443,585716,infrastructure,CHG-8925,Monitoring agent
+nsg-hub-jump,1652,1652,Inbound,Allow,TCP,10.33.0.242/32,*,10.20.8.0/27,53,2399128,data,CHG-10649,Log forwarder
+nsg-hub-jump,1761,1761,Inbound,Allow,TCP,10.50.1.7/32,*,10.20.8.0/27,22,0,security,CHG-8835,BMS controller subnet host
+nsg-hub-jump,1793,1793,Inbound,Deny,TCP,10.30.1.9/32,*,10.20.8.0/27,443,0,data,CHG-8653,Time sync
+nsg-hub-jump,1804,1804,Inbound,Allow,TCP,10.32.1.12/32,*,10.20.8.0/27,1433,506756,service-desk,CHG-11774,BMS controller subnet host
+nsg-hub-jump,1813,1813,Inbound,Allow,TCP,10.33.1.14/32,*,10.20.8.0/27,5986,0,data,CHG-9594,Monitoring agent
+nsg-hub-jump,1834,1834,Inbound,Allow,TCP,10.50.1.17/32,*,10.20.8.0/27,8080,210557,service-desk,CHG-8339,Backup server
+nsg-hub-jump,1835,1835,Inbound,Allow,TCP,10.51.1.18/32,*,10.20.8.0/27,123,934401,service-desk,CHG-8570,Vendor support host
+nsg-hub-jump,1856,1856,Inbound,Allow,TCP,10.51.1.24/32,*,10.20.8.0/27,53,184006,data,CHG-12396,Cluster node
+nsg-hub-jump,1983,1983,Inbound,Allow,TCP,10.31.1.41/32,*,10.20.8.0/27,514,0,data,CHG-8390,Log forwarder
+nsg-hub-jump,2026,2026,Inbound,Deny,TCP,10.32.1.47/32,*,10.20.8.0/27,123,488495,platform,CHG-8214,Monitoring agent
+nsg-hub-jump,2035,2035,Inbound,Allow,TCP,10.31.1.48/32,*,10.20.8.0/27,8080,0,security,CHG-8955,Admin workstation
+nsg-hub-jump,2036,2036,Inbound,Allow,TCP,10.30.1.49/32,*,10.20.8.0/27,514,528242,,CHG-12228,Time sync
+nsg-hub-jump,2044,2044,Inbound,Allow,TCP,10.30.1.51/32,*,10.20.8.0/27,8080,1658755,network,CHG-11990,Admin workstation
+nsg-hub-jump,2111,2111,Inbound,Allow,TCP,10.30.1.56/32,*,10.20.8.0/27,6443,0,security,CHG-8216,Time sync
+nsg-hub-jump,2280,2280,Inbound,Deny,TCP,10.32.1.72/32,*,10.20.8.0/27,10250,147504,network,CHG-9907,Log forwarder
+nsg-mgmt,318,318,Inbound,Allow,TCP,10.50.0.11/32,*,10.20.4.0/24,1433,0,data,CHG-9775,Cluster node
+nsg-mgmt,329,329,Inbound,Allow,TCP,10.30.0.12/32,*,10.20.4.0/24,123,805299,infrastructure,CHG-8583,Backup server
+nsg-mgmt,339,339,Inbound,Allow,TCP,10.32.0.16/32,*,10.20.4.0/24,10250,1369734,service-desk,CHG-8954,Monitoring agent
+nsg-mgmt,418,418,Inbound,Allow,TCP,10.33.0.27/32,*,10.20.4.0/24,161,153789,service-desk,CHG-8719,Vendor support host
+nsg-mgmt,439,439,Inbound,Allow,TCP,10.33.0.33/32,*,10.20.4.0/24,1433,854094,network,CHG-8340,BMS controller subnet host
+nsg-mgmt,504,504,Inbound,Allow,TCP,10.51.0.44/32,*,10.20.4.0/24,22,1766951,service-desk,CHG-9315,Scanner
+nsg-mgmt,506,506,Inbound,Allow,TCP,10.50.0.45/32,*,10.20.4.0/24,53,403122,service-desk,CHG-12537,Log forwarder
+nsg-mgmt,521,521,Inbound,Allow,TCP,10.51.0.47/32,*,10.20.4.0/24,514,552688,infrastructure,CHG-9051,Cluster node
+nsg-mgmt,528,528,Inbound,Allow,TCP,10.33.0.48/32,*,10.20.4.0/24,5986,0,network,CHG-11980,Backup server
+nsg-mgmt,553,553,Inbound,Allow,TCP,10.32.0.55/32,*,10.20.4.0/24,9100,1924411,infrastructure,CHG-8391,Backup server
+nsg-mgmt,561,561,Inbound,Allow,TCP,10.30.0.57/32,*,10.20.4.0/24,6443,1569587,infrastructure,CHG-11099,Cluster node
+nsg-mgmt,640,640,Inbound,Deny,TCP,10.50.0.65/32,*,10.20.4.0/24,161,2236844,,CHG-8960,Time sync
+nsg-mgmt,658,658,Inbound,Allow,TCP,10.51.0.67/32,*,10.20.4.0/24,514,2364195,network,CHG-10148,Build agent
+nsg-mgmt,716,716,Inbound,Allow,TCP,10.33.0.77/32,*,10.20.4.0/24,1433,1661030,service-desk,CHG-9590,BMS controller subnet host
+nsg-mgmt,720,720,Inbound,Allow,TCP,10.51.0.78/32,*,10.20.4.0/24,22,1115753,platform,CHG-11263,Admin workstation
+nsg-mgmt,725,725,Inbound,Allow,TCP,10.50.0.80/32,*,10.20.4.0/24,5986,0,platform,CHG-12205,Time sync
+nsg-mgmt,733,733,Inbound,Deny,TCP,10.50.0.82/32,*,10.20.4.0/24,1433,1957722,infrastructure,CHG-9292,Monitoring agent
+nsg-mgmt,747,747,Inbound,Allow,TCP,10.32.0.85/32,*,10.20.4.0/24,47808,2354716,infrastructure,CHG-12642,Build agent
+nsg-mgmt,756,756,Inbound,Allow,TCP,10.32.0.86/32,*,10.20.4.0/24,9100,72479,security,CHG-8558,BMS controller subnet host
+nsg-mgmt,816,816,Inbound,Allow,TCP,10.33.0.99/32,*,10.20.4.0/24,53,2289416,infrastructure,CHG-9621,Vendor support host
+nsg-mgmt,843,843,Inbound,Deny,TCP,10.31.0.100/32,*,10.20.4.0/24,22,1981125,security,CHG-8063,Log forwarder
+nsg-mgmt,878,878,Inbound,Allow,TCP,10.51.0.107/32,*,10.20.4.0/24,5986,653272,infrastructure,CHG-12451,Backup server
+nsg-mgmt,897,897,Inbound,Allow,TCP,10.33.0.108/32,*,10.20.4.0/24,10250,0,data,CHG-8121,Monitoring agent
+nsg-mgmt,904,904,Inbound,Allow,TCP,10.50.0.111/32,*,10.20.4.0/24,514,1938165,data,CHG-12302,Scanner
+nsg-mgmt,916,916,Inbound,Allow,TCP,10.30.0.114/32,*,10.20.4.0/24,1433,2130563,security,CHG-8720,Admin workstation
+nsg-mgmt,955,955,Inbound,Allow,TCP,10.30.0.126/32,*,10.20.4.0/24,8080,1149243,service-desk,CHG-8715,Cluster node
+nsg-mgmt,1006,1006,Inbound,Deny,TCP,10.51.0.137/32,*,10.20.4.0/24,10250,564595,service-desk,CHG-8952,Admin workstation
+nsg-mgmt,1035,1035,Inbound,Allow,TCP,10.50.0.139/32,*,10.20.4.0/24,53,1671801,data,CHG-11192,Backup server
+nsg-mgmt,1093,1093,Inbound,Allow,TCP,10.33.0.152/32,*,10.20.4.0/24,53,1263947,network,CHG-10520,Vendor support host
+nsg-mgmt,1123,1123,Inbound,Allow,TCP,10.33.0.158/32,*,10.20.4.0/24,8080,0,platform,CHG-9977,Build agent
+nsg-mgmt,1129,1129,Inbound,Allow,TCP,10.51.0.160/32,*,10.20.4.0/24,161,1611475,data,CHG-11447,Vendor support host
+nsg-mgmt,1154,1154,Inbound,Allow,TCP,10.30.0.162/32,*,10.20.4.0/24,443,2223516,security,CHG-9803,Log forwarder
+nsg-mgmt,1257,1257,Inbound,Allow,TCP,10.32.0.175/32,*,10.20.4.0/24,10250,0,network,CHG-8168,Build agent
+nsg-mgmt,1270,1270,Inbound,Allow,TCP,10.32.0.181/32,*,10.20.4.0/24,47808,874456,infrastructure,CHG-12433,Build agent
+nsg-mgmt,1329,1329,Inbound,Allow,TCP,10.30.0.189/32,*,10.20.4.0/24,161,1104040,data,CHG-8841,Cluster node
+nsg-mgmt,1348,1348,Inbound,Allow,TCP,10.31.0.192/32,*,10.20.4.0/24,1433,2146195,data,CHG-10669,Build agent
+nsg-mgmt,1530,1530,Inbound,Allow,TCP,10.33.0.220/32,*,10.20.4.0/24,47808,1318002,service-desk,CHG-8429,Vendor support host
+nsg-mgmt,1540,1540,Inbound,Allow,TCP,10.33.0.221/32,*,10.20.4.0/24,10250,1025096,infrastructure,CHG-8844,Cluster node
+nsg-mgmt,1592,1592,Inbound,Allow,TCP,10.50.0.230/32,*,10.20.4.0/24,6443,686706,platform,CHG-10209,Log forwarder
+nsg-mgmt,1599,1599,Inbound,Allow,TCP,10.33.0.231/32,*,10.20.4.0/24,161,409989,network,CHG-11227,Scanner
+nsg-mgmt,1626,1626,Inbound,Allow,TCP,10.50.0.234/32,*,10.20.4.0/24,5986,474109,network,CHG-12152,Admin workstation
+nsg-mgmt,1682,1682,Inbound,Allow,TCP,10.30.0.245/32,*,10.20.4.0/24,8080,0,infrastructure,CHG-11387,Log forwarder
+nsg-mgmt,1714,1714,Inbound,Allow,TCP,10.31.0.248/32,*,10.20.4.0/24,53,162679,data,CHG-8746,Vendor support host
+nsg-mgmt,1831,1831,Inbound,Allow,TCP,10.32.1.16/32,*,10.20.4.0/24,47808,658816,security,CHG-11553,Admin workstation
+nsg-mgmt,1837,1837,Inbound,Deny,TCP,10.32.1.19/32,*,10.20.4.0/24,6443,1363285,service-desk,CHG-12006,Build agent
+nsg-mgmt,1841,1841,Inbound,Allow,TCP,10.33.1.21/32,*,10.20.4.0/24,1433,1916092,security,CHG-12644,BMS controller subnet host
+nsg-mgmt,1872,1872,Inbound,Allow,TCP,10.51.1.27/32,*,10.20.4.0/24,53,644787,security,CHG-10193,Time sync
+nsg-mgmt,1918,1918,Inbound,Allow,TCP,10.32.1.34/32,*,10.20.4.0/24,22,1295204,service-desk,CHG-10373,Cluster node
+nsg-mgmt,2025,2025,Inbound,Allow,TCP,10.32.1.46/32,*,10.20.4.0/24,161,0,infrastructure,CHG-10869,Build agent
+nsg-mgmt,2170,2170,Inbound,Allow,TCP,10.33.1.59/32,*,10.20.4.0/24,6443,1393281,security,CHG-8057,Time sync
+nsg-mgmt,2244,2244,Inbound,Allow,TCP,10.32.1.67/32,*,10.20.4.0/24,514,997705,service-desk,CHG-12695,Scanner
+nsg-mgmt,2247,2247,Inbound,Allow,TCP,10.32.1.68/32,*,10.20.4.0/24,5986,1793521,infrastructure,CHG-9481,Scanner
+nsg-mgmt,2285,2285,Inbound,Allow,TCP,10.31.1.73/32,*,10.20.4.0/24,6443,1441612,infrastructure,CHG-9810,Time sync
+nsg-portal-api,131,131,Inbound,Allow,TCP,10.20.24.150/32,*,10.20.14.0/24,8443,0,data,CHG-9272,Allow host to portal API
+nsg-portal-api,134,134,Inbound,Allow,TCP,10.20.24.177/32,*,10.20.14.0/24,8443,0,security,CHG-10067,Allow host to portal API
+nsg-portal-api,138,138,Inbound,Allow,TCP,10.20.24.32/32,*,10.20.14.0/24,8443,0,service-desk,CHG-10511,Allow host to portal API
+nsg-portal-api,152,152,Inbound,Allow,TCP,10.20.24.143/32,*,10.20.14.0/24,8443,0,security,CHG-12138,Allow host to portal API
+nsg-portal-api,160,160,Inbound,Allow,TCP,10.20.12.237/32,*,10.20.14.0/24,8443,0,network,CHG-12163,Allow host to portal API
+nsg-portal-api,180,180,Inbound,Allow,TCP,10.20.24.119/32,*,10.20.14.0/24,8443,0,data,CHG-10224,Allow host to portal API
+nsg-portal-api,187,187,Inbound,Allow,TCP,10.20.12.3/32,*,10.20.14.0/24,8443,0,network,CHG-11811,Allow host to portal API
+nsg-portal-api,192,192,Inbound,Allow,TCP,10.20.12.201/32,*,10.20.14.0/24,8443,0,infrastructure,CHG-9790,Allow host to portal API
+nsg-portal-api,273,273,Inbound,Allow,TCP,10.50.0.4/32,*,10.20.14.0/24,9100,821573,security,CHG-10502,Log forwarder
+nsg-portal-api,300,300,Inbound,Allow,TCP,10.20.0.0/16,*,10.20.14.0/24,8443,1832411,platform,CHG-11820,Internal clients to portal API
+nsg-portal-api,354,354,Inbound,Allow,TCP,10.31.0.19/32,*,10.20.14.0/24,53,1818642,infrastructure,CHG-12093,Cluster node
+nsg-portal-api,443,443,Inbound,Allow,TCP,10.30.0.34/32,*,10.20.14.0/24,123,136978,platform,CHG-8605,Monitoring agent
+nsg-portal-api,449,449,Inbound,Allow,TCP,10.51.0.35/32,*,10.20.14.0/24,1433,484642,network,CHG-9731,Build agent
+nsg-portal-api,545,545,Inbound,Allow,TCP,10.30.0.54/32,*,10.20.14.0/24,6443,770165,service-desk,CHG-11086,BMS controller subnet host
+nsg-portal-api,573,573,Inbound,Allow,TCP,10.32.0.58/32,*,10.20.14.0/24,6443,254630,platform,CHG-9395,BMS controller subnet host
+nsg-portal-api,659,659,Inbound,Allow,TCP,10.31.0.68/32,*,10.20.14.0/24,9100,2035402,infrastructure,CHG-10430,Cluster node
+nsg-portal-api,664,664,Inbound,Allow,TCP,10.50.0.69/32,*,10.20.14.0/24,514,2125843,service-desk,CHG-8263,Scanner
+nsg-portal-api,672,672,Inbound,Allow,TCP,10.30.0.71/32,*,10.20.14.0/24,6443,183514,data,CHG-11237,Cluster node
+nsg-portal-api,705,705,Inbound,Allow,TCP,10.32.0.75/32,*,10.20.14.0/24,123,972818,security,CHG-10917,Admin workstation
+nsg-portal-api,711,711,Inbound,Allow,TCP,10.31.0.76/32,*,10.20.14.0/24,9100,2015404,network,CHG-9878,Admin workstation
+nsg-portal-api,785,785,Inbound,Allow,TCP,10.50.0.93/32,*,10.20.14.0/24,9100,1816210,security,CHG-10046,Log forwarder
+nsg-portal-api,791,791,Inbound,Deny,TCP,10.51.0.95/32,*,10.20.14.0/24,10250,0,platform,CHG-8551,Cluster node
+nsg-portal-api,899,899,Inbound,Allow,TCP,10.32.0.109/32,*,10.20.14.0/24,6443,703611,network,CHG-12342,Build agent
+nsg-portal-api,905,905,Inbound,Allow,TCP,10.51.0.112/32,*,10.20.14.0/24,53,1118829,service-desk,CHG-9174,Monitoring agent
+nsg-portal-api,917,917,Inbound,Allow,TCP,10.32.0.115/32,*,10.20.14.0/24,1433,1259778,data,CHG-10419,Time sync
+nsg-portal-api,930,930,Inbound,Allow,TCP,10.33.0.117/32,*,10.20.14.0/24,9100,557637,platform,CHG-12823,Time sync
+nsg-portal-api,938,938,Inbound,Allow,TCP,10.32.0.119/32,*,10.20.14.0/24,22,842305,infrastructure,CHG-11078,Backup server
+nsg-portal-api,944,944,Inbound,Allow,TCP,10.33.0.122/32,*,10.20.14.0/24,514,1106970,service-desk,CHG-9517,Scanner
+nsg-portal-api,947,947,Inbound,Allow,TCP,10.33.0.124/32,*,10.20.14.0/24,161,1553585,,CHG-10426,BMS controller subnet host
+nsg-portal-api,968,968,Inbound,Deny,TCP,10.51.0.128/32,*,10.20.14.0/24,47808,720503,service-desk,CHG-11317,Log forwarder
+nsg-portal-api,973,973,Inbound,Allow,TCP,10.50.0.129/32,*,10.20.14.0/24,514,217826,security,CHG-9397,Build agent
+nsg-portal-api,980,980,Inbound,Allow,TCP,10.32.0.130/32,*,10.20.14.0/24,514,2247893,platform,CHG-10196,Monitoring agent
+nsg-portal-api,994,994,Inbound,Allow,TCP,10.32.0.134/32,*,10.20.14.0/24,47808,2376963,platform,CHG-9537,Vendor support host
+nsg-portal-api,1086,1086,Inbound,Allow,TCP,10.32.0.150/32,*,10.20.14.0/24,514,0,platform,CHG-8586,Time sync
+nsg-portal-api,1110,1110,Inbound,Allow,TCP,10.31.0.153/32,*,10.20.14.0/24,47808,0,network,CHG-12771,Backup server
+nsg-portal-api,1118,1118,Inbound,Allow,TCP,10.33.0.156/32,*,10.20.14.0/24,22,737610,service-desk,CHG-8126,BMS controller subnet host
+nsg-portal-api,1122,1122,Inbound,Allow,TCP,10.31.0.157/32,*,10.20.14.0/24,10250,1850986,platform,CHG-11669,Cluster node
+nsg-portal-api,1204,1204,Inbound,Deny,TCP,10.30.0.167/32,*,10.20.14.0/24,5986,1015460,infrastructure,CHG-11867,Monitoring agent
+nsg-portal-api,1205,1205,Inbound,Allow,TCP,10.33.0.168/32,*,10.20.14.0/24,6443,39968,network,CHG-8614,Admin workstation
+nsg-portal-api,1214,1214,Inbound,Deny,TCP,10.32.0.169/32,*,10.20.14.0/24,47808,0,security,CHG-8605,Cluster node
+nsg-portal-api,1227,1227,Inbound,Allow,TCP,10.50.0.171/32,*,10.20.14.0/24,5986,516165,platform,CHG-10712,Backup server
+nsg-portal-api,1258,1258,Inbound,Allow,TCP,10.30.0.176/32,*,10.20.14.0/24,1433,0,service-desk,CHG-10972,Build agent
+nsg-portal-api,1260,1260,Inbound,Allow,TCP,10.31.0.177/32,*,10.20.14.0/24,161,972474,data,CHG-8543,Time sync
+nsg-portal-api,1287,1287,Inbound,Allow,TCP,10.51.0.185/32,*,10.20.14.0/24,443,929707,data,CHG-10026,Monitoring agent
+nsg-portal-api,1299,1299,Inbound,Allow,TCP,10.33.0.186/32,*,10.20.14.0/24,8080,950891,platform,CHG-12750,BMS controller subnet host
+nsg-portal-api,1333,1333,Inbound,Allow,TCP,10.30.0.190/32,*,10.20.14.0/24,5986,507414,,CHG-9637,Cluster node
+nsg-portal-api,1345,1345,Inbound,Allow,TCP,10.32.0.191/32,*,10.20.14.0/24,6443,2391688,platform,CHG-9392,Admin workstation
+nsg-portal-api,1370,1370,Inbound,Allow,TCP,10.33.0.195/32,*,10.20.14.0/24,6443,429219,network,CHG-9525,Cluster node
+nsg-portal-api,1371,1371,Inbound,Allow,TCP,10.32.0.196/32,*,10.20.14.0/24,9100,659635,service-desk,CHG-8345,Monitoring agent
+nsg-portal-api,1376,1376,Inbound,Allow,TCP,10.31.0.198/32,*,10.20.14.0/24,514,853514,platform,CHG-8743,Admin workstation
+nsg-portal-api,1395,1395,Inbound,Deny,TCP,10.32.0.199/32,*,10.20.14.0/24,47808,821510,platform,CHG-8517,Log forwarder
+nsg-portal-api,1404,1404,Inbound,Allow,TCP,10.30.0.201/32,*,10.20.14.0/24,8080,284738,data,CHG-8402,Cluster node
+nsg-portal-api,1482,1482,Inbound,Allow,TCP,10.30.0.211/32,*,10.20.14.0/24,47808,1326168,platform,CHG-12665,Scanner
+nsg-portal-api,1499,1499,Inbound,Deny,TCP,10.50.0.215/32,*,10.20.14.0/24,8080,1764047,data,CHG-10009,Cluster node
+nsg-portal-api,1572,1572,Inbound,Allow,TCP,10.50.0.226/32,*,10.20.14.0/24,1433,1977236,infrastructure,CHG-11155,Build agent
+nsg-portal-api,1612,1612,Inbound,Allow,TCP,10.51.0.232/32,*,10.20.14.0/24,10250,974503,platform,CHG-11075,Scanner
+nsg-portal-api,1638,1638,Inbound,Allow,TCP,10.32.0.240/32,*,10.20.14.0/24,5986,829611,platform,CHG-12998,Monitoring agent
+nsg-portal-api,1641,1641,Inbound,Allow,TCP,10.51.0.241/32,*,10.20.14.0/24,5986,1221854,infrastructure,CHG-10538,Backup server
+nsg-portal-api,1663,1663,Inbound,Allow,TCP,10.51.0.243/32,*,10.20.14.0/24,1433,2377545,security,CHG-9530,Admin workstation
+nsg-portal-api,1674,1674,Inbound,Allow,TCP,10.50.0.244/32,*,10.20.14.0/24,1433,990062,platform,CHG-8752,Scanner
+nsg-portal-api,1729,1729,Inbound,Allow,TCP,10.32.0.250/32,*,10.20.14.0/24,22,0,infrastructure,CHG-12543,BMS controller subnet host
+nsg-portal-api,1743,1743,Inbound,Allow,TCP,10.33.1.4/32,*,10.20.14.0/24,514,527796,network,CHG-9604,BMS controller subnet host
+nsg-portal-api,1751,1751,Inbound,Allow,TCP,10.31.1.5/32,*,10.20.14.0/24,22,1938859,data,CHG-12455,Admin workstation
+nsg-portal-api,1849,1849,Inbound,Allow,TCP,10.51.1.22/32,*,10.20.14.0/24,443,2211103,data,CHG-10794,Scanner
+nsg-portal-api,1923,1923,Inbound,Allow,TCP,10.33.1.35/32,*,10.20.14.0/24,1433,1329171,infrastructure,CHG-12408,Admin workstation
+nsg-portal-api,1953,1953,Inbound,Deny,TCP,10.50.1.37/32,*,10.20.14.0/24,123,284850,,CHG-8293,BMS controller subnet host
+nsg-portal-api,2014,2014,Inbound,Allow,TCP,10.50.1.44/32,*,10.20.14.0/24,10250,0,,CHG-11624,Log forwarder
+nsg-portal-api,2093,2093,Inbound,Deny,TCP,10.50.1.54/32,*,10.20.14.0/24,47808,0,infrastructure,CHG-9884,Monitoring agent
+nsg-portal-api,2165,2165,Inbound,Allow,TCP,10.51.1.58/32,*,10.20.14.0/24,443,1036426,,CHG-12095,Backup server
+nsg-portal-api,2199,2199,Inbound,Allow,TCP,10.31.1.62/32,*,10.20.14.0/24,443,1503214,,CHG-8002,Cluster node
+nsg-portal-api,2224,2224,Inbound,Allow,TCP,10.33.1.64/32,*,10.20.14.0/24,161,22299,infrastructure,CHG-9049,Admin workstation
+nsg-portal-api,2256,2256,Inbound,Allow,TCP,10.31.1.71/32,*,10.20.14.0/24,8080,2219142,infrastructure,CHG-11993,Scanner
+nsg-portal-web,257,257,Inbound,Allow,TCP,10.33.0.2/32,*,10.20.12.0/24,22,254455,data,CHG-10653,Cluster node
+nsg-portal-web,296,296,Inbound,Allow,TCP,10.31.0.7/32,*,10.20.12.0/24,47808,433347,network,CHG-8740,Scanner
+nsg-portal-web,341,341,Inbound,Allow,TCP,10.51.0.17/32,*,10.20.12.0/24,5986,1304669,network,CHG-12312,Monitoring agent
+nsg-portal-web,359,359,Inbound,Allow,TCP,10.31.0.20/32,*,10.20.12.0/24,1433,0,network,CHG-10465,Scanner
+nsg-portal-web,362,362,Inbound,Allow,TCP,10.33.0.21/32,*,10.20.12.0/24,9100,1173045,data,CHG-8776,BMS controller subnet host
+nsg-portal-web,410,410,Inbound,Allow,TCP,10.50.0.26/32,*,10.20.12.0/24,443,2370401,,CHG-12296,Vendor support host
+nsg-portal-web,432,432,Inbound,Allow,TCP,10.33.0.32/32,*,10.20.12.0/24,10250,0,infrastructure,CHG-12328,Time sync
+nsg-portal-web,463,463,Inbound,Allow,TCP,10.50.0.37/32,*,10.20.12.0/24,514,1365680,security,CHG-8543,Monitoring agent
+nsg-portal-web,465,465,Inbound,Allow,TCP,10.32.0.38/32,*,10.20.12.0/24,123,252127,platform,CHG-11858,Backup server
+nsg-portal-web,536,536,Inbound,Allow,TCP,10.50.0.52/32,*,10.20.12.0/24,6443,840938,security,CHG-12299,BMS controller subnet host
+nsg-portal-web,555,555,Inbound,Allow,TCP,10.33.0.56/32,*,10.20.12.0/24,53,1549587,network,CHG-10947,BMS controller subnet host
+nsg-portal-web,579,579,Inbound,Allow,TCP,10.32.0.59/32,*,10.20.12.0/24,514,889786,platform,CHG-9168,Time sync
+nsg-portal-web,603,603,Inbound,Allow,TCP,10.50.0.61/32,*,10.20.12.0/24,8080,1232471,infrastructure,CHG-10742,Cluster node
+nsg-portal-web,631,631,Inbound,Allow,TCP,10.31.0.63/32,*,10.20.12.0/24,47808,678829,infrastructure,CHG-10858,Time sync
+nsg-portal-web,766,766,Inbound,Allow,TCP,10.51.0.88/32,*,10.20.12.0/24,53,0,,CHG-12771,Monitoring agent
+nsg-portal-web,812,812,Inbound,Allow,TCP,10.32.0.98/32,*,10.20.12.0/24,1433,2240907,data,CHG-11845,Admin workstation
+nsg-portal-web,863,863,Inbound,Allow,TCP,10.33.0.105/32,*,10.20.12.0/24,22,39759,platform,CHG-11615,Scanner
+nsg-portal-web,920,920,Inbound,Allow,TCP,10.51.0.116/32,*,10.20.12.0/24,161,974302,service-desk,CHG-8266,BMS controller subnet host
+nsg-portal-web,946,946,Inbound,Allow,TCP,10.30.0.123/32,*,10.20.12.0/24,6443,877700,security,CHG-10450,Log forwarder
+nsg-portal-web,983,983,Inbound,Allow,TCP,10.50.0.132/32,*,10.20.12.0/24,9100,1993652,security,CHG-8277,Scanner
+nsg-portal-web,1088,1088,Inbound,Allow,TCP,10.31.0.151/32,*,10.20.12.0/24,443,416333,infrastructure,CHG-8179,Admin workstation
+nsg-portal-web,1114,1114,Inbound,Deny,TCP,10.31.0.154/32,*,10.20.12.0/24,1433,1836958,network,CHG-9822,Cluster node
+nsg-portal-web,1182,1182,Inbound,Allow,TCP,10.32.0.165/32,*,10.20.12.0/24,514,349890,data,CHG-9553,Time sync
+nsg-portal-web,1267,1267,Inbound,Allow,TCP,10.50.0.179/32,*,10.20.12.0/24,9100,161898,security,CHG-11127,BMS controller subnet host
+nsg-portal-web,1405,1405,Inbound,Allow,TCP,10.30.0.202/32,*,10.20.12.0/24,123,50567,network,CHG-10104,Monitoring agent
+nsg-portal-web,1440,1440,Inbound,Allow,TCP,10.50.0.205/32,*,10.20.12.0/24,6443,2330208,platform,CHG-12622,Admin workstation
+nsg-portal-web,1500,1500,Inbound,Allow,TCP,10.33.0.216/32,*,10.20.12.0/24,514,2480470,platform,CHG-11629,Log forwarder
+nsg-portal-web,1732,1732,Inbound,Allow,TCP,10.50.1.2/32,*,10.20.12.0/24,5986,2265673,infrastructure,CHG-12978,Admin workstation
+nsg-portal-web,1797,1797,Inbound,Allow,TCP,10.50.1.10/32,*,10.20.12.0/24,10250,2329445,network,CHG-12017,Time sync
+nsg-portal-web,1803,1803,Inbound,Allow,TCP,10.50.1.11/32,*,10.20.12.0/24,22,785762,data,CHG-8220,Time sync
+nsg-portal-web,1816,1816,Inbound,Allow,TCP,10.33.1.15/32,*,10.20.12.0/24,123,2308176,infrastructure,CHG-12341,Backup server
+nsg-portal-web,1870,1870,Inbound,Allow,TCP,10.33.1.26/32,*,10.20.12.0/24,8080,167551,network,CHG-9515,Monitoring agent
+nsg-portal-web,1913,1913,Inbound,Allow,TCP,10.51.1.33/32,*,10.20.12.0/24,1433,1141306,security,CHG-12885,Cluster node
+nsg-portal-web,1963,1963,Inbound,Allow,TCP,10.32.1.38/32,*,10.20.12.0/24,514,383278,platform,CHG-9933,Admin workstation
+nsg-portal-web,1982,1982,Inbound,Allow,TCP,10.30.1.40/32,*,10.20.12.0/24,10250,485097,platform,CHG-8761,Build agent
+nsg-portal-web,2004,2004,Inbound,Allow,TCP,10.32.1.42/32,*,10.20.12.0/24,5986,1974739,network,CHG-12013,Log forwarder
+nsg-portal-web,2023,2023,Inbound,Allow,TCP,10.32.1.45/32,*,10.20.12.0/24,9100,2309502,platform,CHG-8256,Backup server
+nsg-portal-web,2085,2085,Inbound,Deny,TCP,10.33.1.53/32,*,10.20.12.0/24,123,2268436,security,CHG-11055,Log forwarder
+nsg-portal-web,2196,2196,Inbound,Allow,TCP,10.30.1.60/32,*,10.20.12.0/24,5986,2386948,service-desk,CHG-10223,Log forwarder
+nsg-portal-web,2211,2211,Inbound,Deny,TCP,10.31.1.63/32,*,10.20.12.0/24,5986,1825344,data,CHG-10727,Monitoring agent
+nsg-portal-web,2252,2252,Inbound,Allow,TCP,10.50.1.70/32,*,10.20.12.0/24,6443,2355578,infrastructure,CHG-10481,Time sync
