@@ -1,0 +1,22 @@
+# Masked shell history from the engineer's admin VM, 3 March 2026 (portal certificate renewal)
+# Quellmoor Group (fictional) - training exercise. Secrets replaced with <MASKED>. Not a complete record.
+  501  az login --use-device-code
+  502  az account set --subscription sub-qg-prod-01
+  503  cd ~/certs/2026
+  504  ls -l
+  505  openssl pkcs12 -info -in portal_quellmoor_example_2026.pfx -nokeys -passin pass:'<MASKED>' | grep -A2 subject
+  506  az keyvault certificate import --vault-name kv-portal-prod --name portal-tls --file portal_quellmoor_example_2026.pfx --password '<MASKED>'
+  507  az keyvault certificate show --vault-name kv-portal-prod --name portal-tls --query "{version:id, expires:attributes.expires}"
+  508  az keyvault secret download --vault-name kv-portal-prod --name portal-tls --file portal-tls.pfx --encoding base64
+  509  openssl pkcs12 -in portal-tls.pfx -nocerts -nodes -out tls.key -passin pass:
+  510  openssl pkcs12 -in portal-tls.pfx -clcerts -nokeys -out tls.crt -passin pass:
+  511  az aks get-credentials --resource-group rg-portal-prod --name aks-portal-prod
+  512  kubectl -n portal get secret portal-tls
+  513  kubectl -n portal create secret tls portal-tls --cert=tls.crt --key=tls.key --dry-run=client -o yaml | kubectl apply -f -
+  514  kubectl -n portal describe secret portal-tls
+  515  kubectl -n ingres-basic rollout restart deployment ingress-nginx-controller
+  516  kubectl -n ingress-basic rollout restart deployment ingress-nginx-controller
+  517  kubectl -n ingress-basic rollout status deployment ingress-nginx-controller
+  518  echo | openssl s_client -servername portal.quellmoor.example -connect portal.quellmoor.example:443 2>/dev/null | openssl x509 -noout -subject -enddate
+  519  shred -u tls.key portal-tls.pfx
+  520  history | tail -30
