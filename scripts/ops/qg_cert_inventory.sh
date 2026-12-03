@@ -5,7 +5,7 @@ set -euo pipefail
 source "${OPS_CONF:-$(dirname "$0")/ops.conf}"
 # shellcheck source=lib/ops_log.sh
 source "$(dirname "${BASH_SOURCE[0]}")/lib/ops_log.sh"
-ops_log_init cert_dir="$CERT_DIR"
+ops_log_init "$#" cert_dir="$CERT_DIR"
 
 echo "Certificates in $CERT_DIR:"
 for c in "$CERT_DIR"/*.crt; do

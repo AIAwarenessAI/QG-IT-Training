@@ -10,7 +10,7 @@ DRY_RUN=0
 if [ "${1:-}" = "--dry-run" ]; then DRY_RUN=1; fi
 if [ "$DRY_RUN" -eq 1 ]; then dry=true; else dry=false; fi
 # Log only non-secret settings: never the password, its file path or the whole config.
-ops_log_init dry_run:="$dry" backup_dir="$BACKUP_DIR"
+ops_log_init "$#" dry_run:="$dry" backup_dir="$BACKUP_DIR"
 
 latest=$(ls -1t "$BACKUP_DIR"/*.dump 2>/dev/null | head -n 1 || true)
 if [ -z "$latest" ]; then

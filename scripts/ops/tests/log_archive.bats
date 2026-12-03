@@ -26,7 +26,8 @@ load helpers
     [ "$status" -eq 0 ]
     [ "$output" = "Would archive $TEST_ROOT/logs/portal.log.1" ]
     assert_json_log qg_log_archive.sh
-    [ "$(json_query 'first | [.dry_run, .days]')" = '[true,14]' ]
+    [ "$(json_query 'first | [.dry_run, .arg_count]')" = '[true,2]' ]
+    [ "$(json_query '[.[] | select(has("days"))] | length')" -eq 0 ]
     [ "$(json_query '[.[] | select(.file) | [.message, .file, .dry_run]]')" = "[[\"Would archive log file\",\"$TEST_ROOT/logs/portal.log.1\",true]]" ]
 }
 

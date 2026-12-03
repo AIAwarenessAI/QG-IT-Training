@@ -23,7 +23,8 @@ load helpers
     run bash "$OPS_DIR/qg_disk_report.sh" 90
     [ "$status" -eq 0 ]
     assert_json_log qg_disk_report.sh
-    [ "$(json_query 'first.threshold_percent')" = "90" ]
+    [ "$(json_query 'first.arg_count')" -eq 1 ]
+    [ "$(json_query '[.[] | select(has("threshold_percent"))] | length')" -eq 0 ]
     [ "$(json_query '[.[] | select(.mount)] | length')" -eq 1 ]
     [ "$(json_query '.[] | select(.mount == "/var") | [.level, .device, .used_percent]')" = '["warning","/dev/sdb1",94]' ]
     [ "$(json_query 'last | [.level, .exit_code]')" = '["info",0]' ]

@@ -1,10 +1,11 @@
 #!/bin/bash
 # ops_log.sh - shared structured JSON logging for the scripts in scripts/ops
 #
-# Source this file, then call ops_log_init once near the top of the script:
+# Source this file, then call ops_log_init once near the top of the script,
+# passing the script's argument count ($#) before any shift:
 #
 #   source "$(dirname "${BASH_SOURCE[0]}")/lib/ops_log.sh"
-#   ops_log_init
+#   ops_log_init "$#"
 #   ops_log info "Something happened" key=value count:=3
 #
 # Each call appends one JSON object (one line) to the file named in OPS_JSON_LOG
@@ -21,7 +22,8 @@
 # A failure to write the log never stops the calling script; it is reported once
 # on stderr.
 #
-# Never pass secrets, secret file paths or the whole configuration to ops_log.
+# Never pass secrets, secret file paths, the whole configuration, the raw script
+# arguments or personal data (user names, home folders) to ops_log.
 
 OPS_JSON_LOG="${OPS_JSON_LOG:-/var/log/qg-ops/ops.jsonl}"
 
@@ -95,16 +97,19 @@ _ops_log_on_exit() {
     fi
 }
 
-# ops_log_init [key=value ...]
-# Records the start of the run (with any extra fields given) and arranges for
-# the end of the run, and its exit code, to be recorded too.
-# shellcheck disable=SC2120  # arguments are optional extra fields
+# ops_log_init ARG_COUNT [key=value ...]
+# Records the start of the run with the number of script arguments (never their
+# values) and any extra fields given, and arranges for the end of the run, and
+# its exit code, to be recorded too.
 ops_log_init() {
+    local arg_count=${1:-0}
+    shift || true
+    [[ $arg_count =~ ^[0-9]+$ ]] || arg_count=0
     OPS_LOG_SCRIPT=$(basename "$0")
     OPS_LOG_HOST=$(hostname 2>/dev/null || uname -n)
     OPS_LOG_RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)-$$"
     _OPS_LOG_WARNED=0
     mkdir -p "$(dirname "$OPS_JSON_LOG")" 2>/dev/null || true
     trap '_ops_log_on_exit $?' EXIT
-    ops_log info "Run started" "$@"
+    ops_log info "Run started" arg_count:="$arg_count" "$@"
 }

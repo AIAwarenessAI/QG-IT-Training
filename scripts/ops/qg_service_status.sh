@@ -6,7 +6,7 @@ source "${OPS_CONF:-$(dirname "$0")/ops.conf}"
 # shellcheck source=lib/ops_log.sh
 source "$(dirname "${BASH_SOURCE[0]}")/lib/ops_log.sh"
 SYSTEMCTL="${SYSTEMCTL:-systemctl}"
-ops_log_init
+ops_log_init "$#"
 
 for svc in $SERVICES; do
     state=$($SYSTEMCTL is-active "$svc" 2>/dev/null || true)
