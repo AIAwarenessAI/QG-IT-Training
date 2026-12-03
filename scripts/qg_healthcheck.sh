@@ -7,7 +7,7 @@ FAILED=0
 
 check() {
     local name="$1" url="$2"
-    status=$(curl -s -o /dev/null -w '%{http_code}' "$url")
+    status=$(curl -s --connect-timeout 5 --max-time 10 -o /dev/null -w '%{http_code}' "$url")
     if [ "$status" = "200" ]; then
         echo "OK    $name ($url)"
     else
