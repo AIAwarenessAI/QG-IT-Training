@@ -1,0 +1,23 @@
+# MOCK provider output for the training Codespace - Quellmoor Group (fictional).
+# Plan after replacing the zone change with a high-availability standby in zone 2 (followed later by a planned failover).
+
+Terraform will perform the following actions:
+
+  # azurerm_postgresql_flexible_server.portal will be updated in-place
+  ~ resource "azurerm_postgresql_flexible_server" "portal" {
+        id   = "/subscriptions/00000000-0000-0000-0000-000000000305/resourceGroups/rg-portal-prod/providers/Microsoft.DBforPostgreSQL/flexibleServers/pg-portal-prod-01"
+        name = "pg-portal-prod-01"
+        zone = "1"
+      ~ tags = {
+          ~ "cost_centre" = "CC-4400" -> "CC-4410"
+        }
+      + high_availability {
+          + mode                      = "ZoneRedundant"
+          + standby_availability_zone = "2"
+        }
+        # (14 unchanged attributes hidden)
+    }
+
+  # (53 other resources updated in-place and 3 created, as before; not shown)
+
+Plan: 3 to add, 54 to change, 0 to destroy.
