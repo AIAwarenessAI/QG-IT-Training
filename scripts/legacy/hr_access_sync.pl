@@ -13,7 +13,7 @@ use lib "$FindBin::Bin/lib";
 use AccessUtil;
 
 my $csv_file = shift || '/srv/hr-export/hr_staff_export.csv';
-my $db_dsn   = 'DBI:Pg:dbname=access_control;host=acs-db.int.quellmoor.example';
+my $db_dsn   = 'DBI:Pg:dbname=access_control;host=acs-db.int.quellmoor.example;connect_timeout=10';
 my $db_user  = 'acs_sync';
 my $db_pass  = $ENV{ACS_DB_PASS} || '';
 my $smtp     = 'smtp-relay-01.int.quellmoor.example';

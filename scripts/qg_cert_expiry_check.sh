@@ -7,7 +7,7 @@ WARN_DAYS=30
 HOSTS="portal.quellmoor.example portal-api.int.quellmoor.example auth.int.quellmoor.example"
 
 for host in $HOSTS; do
-    end=$(echo | openssl s_client -servername "$host" -connect "$host:443" 2>/dev/null \
+    end=$(echo | timeout 10 openssl s_client -servername "$host" -connect "$host:443" 2>/dev/null \
           | openssl x509 -noout -enddate | cut -d= -f2)
     if [ -z "$end" ]; then
         echo "ERROR $host: no certificate returned"

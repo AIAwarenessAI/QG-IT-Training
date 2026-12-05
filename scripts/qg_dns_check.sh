@@ -8,7 +8,7 @@ NAMES="portal.quellmoor.example portal-api.int.quellmoor.example db-portal.int.q
 
 for server in $SERVERS; do
     for name in $NAMES; do
-        answer=$(dig +short "@$server" "$name")
+        answer=$(dig +short +time=3 +tries=2 "@$server" "$name")
         if [ -z "$answer" ]; then
             echo "FAIL  $name on $server: no answer"
         else

@@ -20,7 +20,7 @@ Each lesson tells you which file to open. Run shell scripts with `bash <script>`
 |---|---|---|
 | `prompts/` | A test question and a reusable environment block | Section 1 |
 | `logs/` | Portal error extract, the 12 March 2027 portal log export, incident evidence pack, `correlation/` logs from four systems | Sections 1 and 2 |
-| `scripts/` | Health-check and network scripts, release clean-up script, sample data for PowerShell exercises, `legacy/` HR access sync, `ops/` operations scripts and their Bats tests | Sections 1 and 3 |
+| `scripts/` | Health-check and network scripts, release clean-up script, sample data for PowerShell exercises, `legacy/` HR access sync, `ops/` operations scripts and their Bats tests, `tests/` check that every curl call sets a timeout (`bats scripts/tests`) | Sections 1 and 3 |
 | `configs/` | Portal nginx configuration, network security group export, Azure cost and VM utilisation exports | Section 4 |
 | `terraform/` | Portal database Terraform and a saved plan | Section 4 |
 | `tickets/` | Ticket samples, priority matrix, incident facts, patch inventory, change template, knowledge and access-request data, a ticket with a prompt injection | Sections 2, 3, 4, 5 and 6 |
